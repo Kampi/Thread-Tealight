@@ -2,14 +2,14 @@
 <export version="E">
   <design>
     <source>/__w/Thread-Tealight/Thread-Tealight/tealight/Tealight.kicad_sch</source>
-    <date>2026-12-31T17:53:24</date>
+    <date>2026-12-31T17:58:37</date>
     <tool>Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1</tool>
     <textvar name="ASSEMBLY_NOTES"/>
     <textvar name="BOARD_NAME">Tealight</textvar>
     <textvar name="COMPANY">Kampis-Elektroecke</textvar>
     <textvar name="DESIGNER">Daniel Kampert</textvar>
     <textvar name="FABRICATION_NOTES"/>
-    <textvar name="GIT_HASH_PCB">6635da3</textvar>
+    <textvar name="GIT_HASH_PCB">66f6964</textvar>
     <textvar name="GIT_HASH_SCH">92c6196</textvar>
     <textvar name="GIT_URL">https://github.com/Kampi/Thread-Tealight</textvar>
     <textvar name="PCB_VARIANT">PRELIMINARY</textvar>
@@ -246,29 +246,29 @@
   </design>
   <components>
     <comp ref="C601">
-      <value>2u2</value>
-      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
-      <datasheet>https://www.murata.com/en-global/products/productdetail?partno=GRM155R61E225KE11%23</datasheet>
-      <description>2u2 25V 10% X5R</description>
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/40/X7RDielectric-2943470.pdf</datasheet>
+      <description>1u 50V 20% X7R</description>
       <fields>
         <field name="alt_manf#"/>
         <field name="alt_manf"/>
         <field name="assembly"/>
-        <field name="manf">Murata</field>
-        <field name="manf#">GRM155R61E225KE11D</field>
-        <field name="mouser#">81-GRM155R61E225KE1D</field>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">06035C105MAT2A</field>
+        <field name="mouser#">581-06035C105MAT2A</field>
         <field name="config"/>
-        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
-        <field name="Datasheet">https://www.murata.com/en-global/products/productdetail?partno=GRM155R61E225KE11%23</field>
-        <field name="Description">2u2 25V 10% X5R</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/40/X7RDielectric-2943470.pdf</field>
+        <field name="Description">1u 50V 20% X7R</field>
       </fields>
       <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
       <property name="alt_manf#" value=""/>
       <property name="alt_manf" value=""/>
       <property name="assembly" value=""/>
-      <property name="manf" value="Murata"/>
-      <property name="manf#" value="GRM155R61E225KE11D"/>
-      <property name="mouser#" value="81-GRM155R61E225KE1D"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="06035C105MAT2A"/>
+      <property name="mouser#" value="581-06035C105MAT2A"/>
       <property name="config" value=""/>
       <property name="Sheetname" value="Charger"/>
       <property name="Sheetfile" value="Charger.kicad_sch"/>
@@ -1374,21 +1374,21 @@
     </comp>
     <comp ref="R704">
       <value>0R</value>
-      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
       <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
-      <description>0R 62.5mW jumper, max. 1 A</description>
+      <description>0R 5%</description>
       <fields>
-        <field name="manf">YAGEO</field>
-        <field name="manf#">RC0402JR-070RL</field>
-        <field name="mouser#">603-RC0402JR-070RL</field>
-        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="manf">Bourns</field>
+        <field name="manf#">CR0805-J/-000ELF</field>
+        <field name="mouser#">652-CR0805-J/-000ELF</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
         <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
-        <field name="Description">0R 62.5mW jumper, max. 1 A</field>
+        <field name="Description">0R 5%</field>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
-      <property name="manf" value="YAGEO"/>
-      <property name="manf#" value="RC0402JR-070RL"/>
-      <property name="mouser#" value="603-RC0402JR-070RL"/>
+      <property name="manf" value="Bourns"/>
+      <property name="manf#" value="CR0805-J/-000ELF"/>
+      <property name="mouser#" value="652-CR0805-J/-000ELF"/>
       <property name="Sheetname" value="Power"/>
       <property name="Sheetfile" value="Power.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1896,22 +1896,22 @@
       </units>
     </comp>
     <comp ref="R901">
-      <value>100R</value>
+      <value>120R</value>
       <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
-      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
-      <description>100R 62.5mW 1%</description>
+      <datasheet>https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>120R 62.5mW 5%</description>
       <fields>
         <field name="manf">YAGEO</field>
-        <field name="manf#">RC0402FR-07100RL</field>
-        <field name="mouser#">603-RC0402FR-07100RL</field>
+        <field name="manf#">RC0402JR-07120RL</field>
+        <field name="mouser#">603-RC0402JR-07120RL</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
-        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
-        <field name="Description">100R 62.5mW 1%</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">120R 62.5mW 5%</field>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="manf" value="YAGEO"/>
-      <property name="manf#" value="RC0402FR-07100RL"/>
-      <property name="mouser#" value="603-RC0402FR-07100RL"/>
+      <property name="manf#" value="RC0402JR-07120RL"/>
+      <property name="mouser#" value="603-RC0402JR-07120RL"/>
       <property name="Sheetname" value="Light"/>
       <property name="Sheetfile" value="Light.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1928,22 +1928,22 @@
       </units>
     </comp>
     <comp ref="R902">
-      <value>100R</value>
+      <value>120R</value>
       <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
-      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
-      <description>100R 62.5mW 1%</description>
+      <datasheet>https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>120R 62.5mW 5%</description>
       <fields>
         <field name="manf">YAGEO</field>
-        <field name="manf#">RC0402FR-07100RL</field>
-        <field name="mouser#">603-RC0402FR-07100RL</field>
+        <field name="manf#">RC0402JR-07120RL</field>
+        <field name="mouser#">603-RC0402JR-07120RL</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
-        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
-        <field name="Description">100R 62.5mW 1%</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">120R 62.5mW 5%</field>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="manf" value="YAGEO"/>
-      <property name="manf#" value="RC0402FR-07100RL"/>
-      <property name="mouser#" value="603-RC0402FR-07100RL"/>
+      <property name="manf#" value="RC0402JR-07120RL"/>
+      <property name="mouser#" value="603-RC0402JR-07120RL"/>
       <property name="Sheetname" value="Light"/>
       <property name="Sheetfile" value="Light.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
@@ -1960,22 +1960,22 @@
       </units>
     </comp>
     <comp ref="R903">
-      <value>100R</value>
+      <value>120R</value>
       <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
-      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
-      <description>100R 62.5mW 1%</description>
+      <datasheet>https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>120R 62.5mW 5%</description>
       <fields>
         <field name="manf">YAGEO</field>
-        <field name="manf#">RC0402FR-07100RL</field>
-        <field name="mouser#">603-RC0402FR-07100RL</field>
+        <field name="manf#">RC0402JR-07120RL</field>
+        <field name="mouser#">603-RC0402JR-07120RL</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
-        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
-        <field name="Description">100R 62.5mW 1%</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">120R 62.5mW 5%</field>
       </fields>
       <libsource lib="Device" part="R" description="Resistor"/>
       <property name="manf" value="YAGEO"/>
-      <property name="manf#" value="RC0402FR-07100RL"/>
-      <property name="mouser#" value="603-RC0402FR-07100RL"/>
+      <property name="manf#" value="RC0402JR-07120RL"/>
+      <property name="mouser#" value="603-RC0402JR-07120RL"/>
       <property name="Sheetname" value="Light"/>
       <property name="Sheetfile" value="Light.kicad_sch"/>
       <property name="ki_keywords" value="R res resistor"/>
