@@ -1,0 +1,9 @@
+{
+    "name": "Thread-Tealight",
+    "description": "LED tealight with Thread, nRF54L15 and a rechargeable NiMH battery",
+    "hardware": true,
+    "documents": [
+        "firmware/docs/index.adoc",
+        "firmware/docs/*.adoc"
+    ]
+}
