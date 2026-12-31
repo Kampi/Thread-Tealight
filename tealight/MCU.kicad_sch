@@ -2364,7 +2364,7 @@
 	)
 	(text_box "DESIGN NOTE:\nNo external flash: Matter OTA only uses the internal memory (MCUboot image compression), so the firmware size is limited."
 		(exclude_from_sim no)
-		(at 224.8 79.8039 0)
+		(at 224.8 67.1039 0)
 		(size 80 10.3661)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
@@ -2433,7 +2433,7 @@
 	)
 	(text_box "DESIGN NOTE:\nThread sleepy end device. A full end device keeps the receiver on and drains the cell in one to two days (estimate)."
 		(exclude_from_sim no)
-		(at 224.8 51.9 0)
+		(at 134.62 74.93 0)
 		(size 80 10.3661)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
@@ -2525,7 +2525,7 @@
 	)
 	(text_box "LAYOUT NOTE:\nAntenna area (5.5 mm) over the board edge or without copper on all layers. Fanstel recommends 30 mm distance to metal, the cell is closer: test the range."
 		(exclude_from_sim no)
-		(at 224.8 64.28 0)
+		(at 224.8 51.58 0)
 		(size 80 13.19)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke

@@ -2188,14 +2188,14 @@
 		)
 		(uuid "405dfc65-6869-4a7c-a06c-9a0490bf4fe6")
 	)
-	(text_box "3.3 V Boost Converter"
+	(text_box "+3V3 Boost Converter"
 		(exclude_from_sim no)
 		(at 190.5 172.34 0)
 		(size 91.44 8)
 		(margins 1.4287 1.4287 1.4287 1.4287)
 		(stroke
 			(width -0.0001)
-			(type default)
+			(type solid)
 		)
 		(fill
 			(type none)
