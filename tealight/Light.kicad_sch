@@ -961,7 +961,7 @@
 		)
 		(uuid "b934bb92-5c22-46c4-b459-c052149d30fa")
 	)
-	(text_box "DESIGN NOTE:\nCree CLP6B-MKW, warm white, three chips with one PWM channel each. The LED is on with a high level. 100 Ohm: approx. 3 mA to 4 mA per chip. Use the high drive mode of the GPIOs, 15 mA maximum for all GPIOs."
+	(text_box "DESIGN NOTE:\nCree CLP6B-MKW, warm white, three chips with one PWM channel each. The LED is on with a high level. 120 Ohm: approx. 2.5 mA to 3.5 mA per chip. Use the high drive mode of the GPIOs, 15 mA maximum for all GPIOs."
 		(exclude_from_sim no)
 		(at 201.12 97.5242 0)
 		(size 80 17)
