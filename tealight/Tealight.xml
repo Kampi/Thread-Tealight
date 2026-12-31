@@ -1,0 +1,2730 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/__w/Thread-Tealight/Thread-Tealight/tealight/Tealight.kicad_sch</source>
+    <date>2026-12-31T17:18:54</date>
+    <tool>Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1</tool>
+    <textvar name="ASSEMBLY_NOTES"/>
+    <textvar name="BOARD_NAME">Tealight</textvar>
+    <textvar name="COMPANY">Kampis-Elektroecke</textvar>
+    <textvar name="DESIGNER">Daniel Kampert</textvar>
+    <textvar name="FABRICATION_NOTES"/>
+    <textvar name="GIT_HASH_PCB">6635da3</textvar>
+    <textvar name="GIT_HASH_SCH">92c6196</textvar>
+    <textvar name="GIT_URL">https://github.com/Kampi/Thread-Tealight</textvar>
+    <textvar name="PCB_VARIANT">PRELIMINARY</textvar>
+    <textvar name="PROJECT_NAME">Thread-Tealight</textvar>
+    <textvar name="RELEASE_BODY_..."> </textvar>
+    <textvar name="RELEASE_BODY_UNRELEASED">Version Unreleased not found.</textvar>
+    <textvar name="RELEASE_BODY_x.y.z"/>
+    <textvar name="RELEASE_DATE">2026-12-31</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-31</textvar>
+    <textvar name="RELEASE_TITLE_..."> </textvar>
+    <textvar name="RELEASE_TITLE_UNRELEASED">Version Unreleased not found.</textvar>
+    <textvar name="RELEASE_TITLE_x.y.z"/>
+    <textvar name="REVISION"/>
+    <textvar name="SHEET_NAME_1">Cover Page</textvar>
+    <textvar name="SHEET_NAME_10">Revision History</textvar>
+    <textvar name="SHEET_NAME_11">......................................</textvar>
+    <textvar name="SHEET_NAME_12">......................................</textvar>
+    <textvar name="SHEET_NAME_13">......................................</textvar>
+    <textvar name="SHEET_NAME_14">......................................</textvar>
+    <textvar name="SHEET_NAME_15">......................................</textvar>
+    <textvar name="SHEET_NAME_16">......................................</textvar>
+    <textvar name="SHEET_NAME_17">......................................</textvar>
+    <textvar name="SHEET_NAME_18">......................................</textvar>
+    <textvar name="SHEET_NAME_19">......................................</textvar>
+    <textvar name="SHEET_NAME_2">Block Diagram</textvar>
+    <textvar name="SHEET_NAME_20">......................................</textvar>
+    <textvar name="SHEET_NAME_21">......................................</textvar>
+    <textvar name="SHEET_NAME_22">......................................</textvar>
+    <textvar name="SHEET_NAME_23">......................................</textvar>
+    <textvar name="SHEET_NAME_24">......................................</textvar>
+    <textvar name="SHEET_NAME_25">......................................</textvar>
+    <textvar name="SHEET_NAME_26">......................................</textvar>
+    <textvar name="SHEET_NAME_27">......................................</textvar>
+    <textvar name="SHEET_NAME_28">......................................</textvar>
+    <textvar name="SHEET_NAME_29">......................................</textvar>
+    <textvar name="SHEET_NAME_3">Power - Topology</textvar>
+    <textvar name="SHEET_NAME_30">......................................</textvar>
+    <textvar name="SHEET_NAME_31">......................................</textvar>
+    <textvar name="SHEET_NAME_32">......................................</textvar>
+    <textvar name="SHEET_NAME_33">......................................</textvar>
+    <textvar name="SHEET_NAME_34">......................................</textvar>
+    <textvar name="SHEET_NAME_35">......................................</textvar>
+    <textvar name="SHEET_NAME_36">......................................</textvar>
+    <textvar name="SHEET_NAME_37">......................................</textvar>
+    <textvar name="SHEET_NAME_38">......................................</textvar>
+    <textvar name="SHEET_NAME_39">......................................</textvar>
+    <textvar name="SHEET_NAME_4">Interface - Tree</textvar>
+    <textvar name="SHEET_NAME_40">......................................</textvar>
+    <textvar name="SHEET_NAME_5">Project Architecture</textvar>
+    <textvar name="SHEET_NAME_6">Charger</textvar>
+    <textvar name="SHEET_NAME_7">Power</textvar>
+    <textvar name="SHEET_NAME_8">MCU</textvar>
+    <textvar name="SHEET_NAME_9">Light</textvar>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Thread-Tealight</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2025-06-05</date>
+        <source>Tealight.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Block Diagram/" tstamps="/82da9dbf-ba38-4d08-ba35-a220fa2963b1/">
+      <title_block>
+        <title>Block Diagram</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>Block Diagram.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Power - Topology/" tstamps="/d997d29b-5865-4812-975d-af678b9a12da/">
+      <title_block>
+        <title>Power - Topology</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>Power - Topology.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Interface - Tree/" tstamps="/41d90350-625c-40a5-8e73-4cf5e8e03642/">
+      <title_block>
+        <title>Interface - Tree</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>Interface - Tree.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/">
+      <title_block>
+        <title>Project Architecture</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>Project Architecture.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/">
+      <title_block>
+        <title>Charger</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>Charger.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/">
+      <title_block>
+        <title>Power</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>Power.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/">
+      <title_block>
+        <title>Microcontroller</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>MCU.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/Project Architecture/Light/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/d9e28714-903d-4db4-9a7d-4ad96c762923/">
+      <title_block>
+        <title>Light</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2026-12-31</date>
+        <source>Light.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="10" name="/Revision History/" tstamps="/6e125bd6-2f99-4e5d-b3ea-4899f4540739/">
+      <title_block>
+        <title>Revision History</title>
+        <company>Kampis-Elektroecke</company>
+        <rev/>
+        <date>2025-06-05</date>
+        <source>Revision History.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C601">
+      <value>2u2</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
+      <datasheet>https://www.murata.com/en-global/products/productdetail?partno=GRM155R61E225KE11%23</datasheet>
+      <description>2u2 25V 10% X5R</description>
+      <fields>
+        <field name="alt_manf#"/>
+        <field name="alt_manf"/>
+        <field name="assembly"/>
+        <field name="manf">Murata</field>
+        <field name="manf#">GRM155R61E225KE11D</field>
+        <field name="mouser#">81-GRM155R61E225KE1D</field>
+        <field name="config"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
+        <field name="Datasheet">https://www.murata.com/en-global/products/productdetail?partno=GRM155R61E225KE11%23</field>
+        <field name="Description">2u2 25V 10% X5R</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="alt_manf#" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="assembly" value=""/>
+      <property name="manf" value="Murata"/>
+      <property name="manf#" value="GRM155R61E225KE11D"/>
+      <property name="mouser#" value="81-GRM155R61E225KE1D"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>da513041-160a-4f75-a692-82fa941d9446</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C602">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/40/cx5r_KGM-3223198.pdf</datasheet>
+      <description>4u7 10V 10% X5R</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">0402ZD475KAT2A</field>
+        <field name="mouser#">581-0402ZD475KAT2A</field>
+        <field name="config"/>
+        <field name="Part-DB URL">https://inventory.lan/de/part/70/info</field>
+        <field name="Category">Kondensator/MLCC</field>
+        <field name="Manufacturer">KYOCERA AVX</field>
+        <field name="MPN">0402ZD475KAT2A</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">0402</field>
+        <field name="Part-DB ID">70</field>
+        <field name="Mouser SPN">581-0402ZD475KAT2A</field>
+        <field name="Mouser SPN 2">581-KGM21AR51A476MU</field>
+        <field name="Stock">14</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/40/cx5r_KGM-3223198.pdf</field>
+        <field name="Description">4u7 10V 10% X5R</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="0402ZD475KAT2A"/>
+      <property name="mouser#" value="581-0402ZD475KAT2A"/>
+      <property name="config" value=""/>
+      <property name="Part-DB URL" value="https://inventory.lan/de/part/70/info"/>
+      <property name="Category" value="Kondensator/MLCC"/>
+      <property name="Manufacturer" value="KYOCERA AVX"/>
+      <property name="MPN" value="0402ZD475KAT2A"/>
+      <property name="Manufacturing Status" value="Active"/>
+      <property name="Part-DB Footprint" value="0402"/>
+      <property name="Part-DB ID" value="70"/>
+      <property name="Mouser SPN" value="581-0402ZD475KAT2A"/>
+      <property name="Mouser SPN 2" value="581-KGM21AR51A476MU"/>
+      <property name="Stock" value="14"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>6a5e00aa-ad22-4874-ace6-28c7805fd4ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C603">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">04025C104KAT4A</field>
+        <field name="mouser#">581-04025C104KAT4A</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="04025C104KAT4A"/>
+      <property name="mouser#" value="581-04025C104KAT4A"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>1135847b-071a-4956-8151-1eb2816c099c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D601">
+      <value>1N5819HW</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/1N5819HW.pdf</datasheet>
+      <description>40V 1A Schottky diode, SOD-123</description>
+      <fields>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="manf">Diodes Incorporated</field>
+        <field name="manf#">1N5819HW-7-F</field>
+        <field name="mouser#">621-1N5819HW-F</field>
+        <field name="config"/>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/1N5819HW.pdf</field>
+        <field name="Description">40V 1A Schottky diode, SOD-123</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="manf" value="Diodes Incorporated"/>
+      <property name="manf#" value="1N5819HW-7-F"/>
+      <property name="mouser#" value="621-1N5819HW-F"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>2d3ef833-1162-4c19-8573-ccb5c945c378</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D602">
+      <value>SMF12CA</value>
+      <footprint>Diode_SMD:D_SMF</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/240/Littelfuse_TVS_Diode_SMF_Datasheet.pdf-1698977.pdf</datasheet>
+      <description>200W bidirectional Transient Voltage Suppressor, 12V standoff, SOD-123FL</description>
+      <fields>
+        <field name="mouser#">576-SMF12CA</field>
+        <field name="manf#">SMF12CA</field>
+        <field name="manf">Littelfuse</field>
+        <field name="Footprint">Diode_SMD:D_SMF</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/240/Littelfuse_TVS_Diode_SMF_Datasheet.pdf-1698977.pdf</field>
+        <field name="Description">200W bidirectional Transient Voltage Suppressor, 12V standoff, SOD-123FL</field>
+      </fields>
+      <libsource lib="Device" part="D_TVS" description="Bidirectional transient-voltage-suppression diode"/>
+      <property name="mouser#" value="576-SMF12CA"/>
+      <property name="manf#" value="SMF12CA"/>
+      <property name="manf" value="Littelfuse"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="diode TVS thyrector"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>f8f95cc3-ff46-4c26-8bd8-0f89ae356dfe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC601">
+      <value>BQ25172</value>
+      <footprint>Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/bq25172.pdf</datasheet>
+      <description>Standalone linear charger for 1 to 6 NiMH cells, 10 mA to 800 mA, 3 V to 18 V input, timer termination, NTC input, WSON-8</description>
+      <fields>
+        <field name="mouser#">595-BQ25172DSGR</field>
+        <field name="manf#">BQ25172DSGR</field>
+        <field name="manf">Texas Instruments</field>
+        <field name="Footprint">Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq25172.pdf</field>
+        <field name="Description">Standalone linear charger for 1 to 6 NiMH cells, 10 mA to 800 mA, 3 V to 18 V input, timer termination, NTC input, WSON-8</field>
+      </fields>
+      <libsource lib="Texas Instruments" part="BQ25172" description="Standalone linear charger for 1 to 6 NiMH cells, 10 mA to 800 mA, 3 V to 18 V input, timer termination, NTC input, WSON-8"/>
+      <property name="mouser#" value="595-BQ25172DSGR"/>
+      <property name="manf#" value="BQ25172DSGR"/>
+      <property name="manf" value="Texas Instruments"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="NiMH battery charger linear standalone"/>
+      <property name="ki_fp_filters" value="*DSG0008A*WSON*1EP*2x2mm*P0.5mm*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>4f4875ca-6d19-495a-9024-d74e8db0d387</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J601">
+      <value>+</value>
+      <footprint>Connector_Wire:SolderWire-0.15sqmm_1x01_D0.5mm_OD1.5mm</footprint>
+      <description>Solder pad for the wire to the pogo pin in the housing</description>
+      <fields>
+        <field name="Footprint">Connector_Wire:SolderWire-0.15sqmm_1x01_D0.5mm_OD1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder pad for the wire to the pogo pin in the housing</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x01" description="Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>ade3338c-720d-40ce-8c93-a7896325e1e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J602">
+      <value>-</value>
+      <footprint>Connector_Wire:SolderWire-0.15sqmm_1x01_D0.5mm_OD1.5mm</footprint>
+      <description>Solder pad for the wire to the pogo pin in the housing</description>
+      <fields>
+        <field name="Footprint">Connector_Wire:SolderWire-0.15sqmm_1x01_D0.5mm_OD1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Solder pad for the wire to the pogo pin in the housing</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x01" description="Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>cb9d5142-2bf3-4237-b153-42fe08beb920</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q601">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-3</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/bss138-d.pdf</datasheet>
+      <description>N-Kanal Vds 50 V Vgs ±20 V Id 220 mA</description>
+      <fields>
+        <field name="mouser#">512-BSS138</field>
+        <field name="manf#">BSS138</field>
+        <field name="manf">onsemi / Fairchild</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-3</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/bss138-d.pdf</field>
+        <field name="Description">N-Kanal Vds 50 V Vgs ±20 V Id 220 mA</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="BSS138" description="50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="mouser#" value="512-BSS138"/>
+      <property name="manf#" value="BSS138"/>
+      <property name="manf" value="onsemi / Fairchild"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>5807a1c7-07cc-485e-8ce8-407934a338ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R601">
+      <value>4k7</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/54/cr-1858361.pdf</datasheet>
+      <description>4k7 62.5mW 5%</description>
+      <fields>
+        <field name="manf">Bourns</field>
+        <field name="manf#">CR0402-JW-472GLF</field>
+        <field name="mouser#">652-CR0402JW-472GLF</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/54/cr-1858361.pdf</field>
+        <field name="Description">4k7 62.5mW 5%</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="Bourns"/>
+      <property name="manf#" value="CR0402-JW-472GLF"/>
+      <property name="mouser#" value="652-CR0402JW-472GLF"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>d7594e23-3fda-48ea-a1f0-8d4c3537950e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R602">
+      <value>62k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-0762KL</field>
+        <field name="mouser#">603-RC0402FR-0762KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-0762KL"/>
+      <property name="mouser#" value="603-RC0402FR-0762KL"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>26e5c5be-d0ed-4b10-b7ab-80e97a5d8835</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R603">
+      <value>24k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-0724KL</field>
+        <field name="mouser#">603-RC0402FR-0724KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-0724KL"/>
+      <property name="mouser#" value="603-RC0402FR-0724KL"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>e305b196-18bb-4a6e-b629-feee9d32d234</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R604">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <datasheet>https://www.mouser.com/datasheet/3/40/1/cr.pdf</datasheet>
+      <description>10k 62.5mW 5%</description>
+      <fields>
+        <field name="manf">Bourns</field>
+        <field name="manf#">CR0402-JW-103GLF</field>
+        <field name="mouser#">652-CR0402-JW-103GLF</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/3/40/1/cr.pdf</field>
+        <field name="Description">10k 62.5mW 5%</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="Bourns"/>
+      <property name="manf#" value="CR0402-JW-103GLF"/>
+      <property name="mouser#" value="652-CR0402-JW-103GLF"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>19e52104-6949-448b-a739-ae9d5d54f698</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R605">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100KL</field>
+        <field name="mouser#">603-RC0402FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100KL"/>
+      <property name="mouser#" value="603-RC0402FR-07100KL"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>0640b3c3-64bc-413f-bec6-ab5d2a071256</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R606">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100KL</field>
+        <field name="mouser#">603-RC0402FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100KL"/>
+      <property name="mouser#" value="603-RC0402FR-07100KL"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>14206308-f64b-46ac-83d5-778d2bfc9d65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R607">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100KL</field>
+        <field name="mouser#">603-RC0402FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100KL"/>
+      <property name="mouser#" value="603-RC0402FR-07100KL"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>2327132d-cbec-408b-889b-d76f74948e53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TH601">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <datasheet>https://www.mouser.com/datasheet/3/132/1/res_tx.pdf</datasheet>
+      <description>Temperature dependent resistor, negative temperature coefficient</description>
+      <fields>
+        <field name="manf">Ohmite</field>
+        <field name="manf#">TX08F103F3435ER</field>
+        <field name="mouser#">588-TX08F103F3435ER</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/3/132/1/res_tx.pdf</field>
+        <field name="Description">Temperature dependent resistor, negative temperature coefficient</field>
+      </fields>
+      <libsource lib="Device" part="Thermistor_NTC" description="Temperature dependent resistor, negative temperature coefficient"/>
+      <property name="manf" value="Ohmite"/>
+      <property name="manf#" value="TX08F103F3435ER"/>
+      <property name="mouser#" value="588-TX08F103F3435ER"/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="ki_keywords" value="thermistor NTC resistor sensor RTD"/>
+      <property name="ki_fp_filters" value="R_* RV_*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>2ecc53b4-25bd-41f8-986b-2ec6d6ace141</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X601">
+      <value>+</value>
+      <datasheet>https://www.mill-max.com/products/datasheet/0906-1-15-20-75-14-11-0</datasheet>
+      <description>Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT</description>
+      <fields>
+        <field name="assembly">Enclosed</field>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="manf">Mill-Max</field>
+        <field name="manf#">0906-1-15-20-75-14-11-0</field>
+        <field name="mouser#">575-906115</field>
+        <field name="config"/>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.mill-max.com/products/datasheet/0906-1-15-20-75-14-11-0</field>
+        <field name="Description">Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT</field>
+      </fields>
+      <libsource lib="Mill-Max" part="0906-1-15-20-75-14-11-0" description="Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT"/>
+      <property name="assembly" value="Enclosed"/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="manf" value="Mill-Max"/>
+      <property name="manf#" value="0906-1-15-20-75-14-11-0"/>
+      <property name="mouser#" value="575-906115"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="exclude_from_board"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="pogo pin spring loaded contact charging"/>
+      <property name="ki_fp_filters" value="0906*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>5b4128f7-1a71-49f6-b3f5-175d54c3790e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X602">
+      <value>-</value>
+      <datasheet>https://www.mill-max.com/products/datasheet/0906-1-15-20-75-14-11-0</datasheet>
+      <description>Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT</description>
+      <fields>
+        <field name="assembly">Enclosed</field>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="manf">Mill-Max</field>
+        <field name="manf#">0906-1-15-20-75-14-11-0</field>
+        <field name="mouser#">575-906115</field>
+        <field name="config"/>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.mill-max.com/products/datasheet/0906-1-15-20-75-14-11-0</field>
+        <field name="Description">Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT</field>
+      </fields>
+      <libsource lib="Mill-Max" part="0906-1-15-20-75-14-11-0" description="Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT"/>
+      <property name="assembly" value="Enclosed"/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="manf" value="Mill-Max"/>
+      <property name="manf#" value="0906-1-15-20-75-14-11-0"/>
+      <property name="mouser#" value="575-906115"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Charger"/>
+      <property name="Sheetfile" value="Charger.kicad_sch"/>
+      <property name="exclude_from_board"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="pogo pin spring loaded contact charging"/>
+      <property name="ki_fp_filters" value="0906*"/>
+      <sheetpath names="/Project Architecture/Charger/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/b876f798-89e2-47b5-9120-424f09d6405f/"/>
+      <tstamps>4c7a51f9-4e7c-4ccd-812b-46718244bc7b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C701">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">04025C104KAT4A</field>
+        <field name="mouser#">581-04025C104KAT4A</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="04025C104KAT4A"/>
+      <property name="mouser#" value="581-04025C104KAT4A"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>aca561f8-e1dc-477e-954c-e58bfb80ae81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C702">
+      <value>47u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</datasheet>
+      <description>47u 6.3V 20% X5R</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">KGM21AR50J476MU</field>
+        <field name="mouser#">581-KGM21AR50J476MU</field>
+        <field name="config"/>
+        <field name="Part-DB URL">https://inventory.lan/de/part/332/info</field>
+        <field name="Category">Kondensator/MLCC</field>
+        <field name="Manufacturer">KYOCERA AVX</field>
+        <field name="MPN">KGM21AR50J476MU</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">0805</field>
+        <field name="Part-DB ID">332</field>
+        <field name="Mouser SPN">581-KGM21AR50J476MU</field>
+        <field name="Mouser SPN 2">581-KGM21AR51A476MU</field>
+        <field name="Stock">0</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</field>
+        <field name="Description">47u 6.3V 20% X5R</field>
+      </fields>
+      <libsource lib="partdb" part="KGM21AR50J476MU" description="47u 6.3V 20% X5R"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="KGM21AR50J476MU"/>
+      <property name="mouser#" value="581-KGM21AR50J476MU"/>
+      <property name="config" value=""/>
+      <property name="Part-DB URL" value="https://inventory.lan/de/part/332/info"/>
+      <property name="Category" value="Kondensator/MLCC"/>
+      <property name="Manufacturer" value="KYOCERA AVX"/>
+      <property name="MPN" value="KGM21AR50J476MU"/>
+      <property name="Manufacturing Status" value="Active"/>
+      <property name="Part-DB Footprint" value="0805"/>
+      <property name="Part-DB ID" value="332"/>
+      <property name="Mouser SPN" value="581-KGM21AR50J476MU"/>
+      <property name="Mouser SPN 2" value="581-KGM21AR51A476MU"/>
+      <property name="Stock" value="0"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD:C_0805_2012Metric"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>e131a9e0-10ea-4d90-aeff-366228e782a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C703">
+      <value>4u7</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/40/cx5r_KGM-3223198.pdf</datasheet>
+      <description>4u7 10V 10% X5R</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">0402ZD475KAT2A</field>
+        <field name="mouser#">581-0402ZD475KAT2A</field>
+        <field name="config"/>
+        <field name="Part-DB URL">https://inventory.lan/de/part/70/info</field>
+        <field name="Category">Kondensator/MLCC</field>
+        <field name="Manufacturer">KYOCERA AVX</field>
+        <field name="MPN">0402ZD475KAT2A</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">0402</field>
+        <field name="Part-DB ID">70</field>
+        <field name="Mouser SPN">581-0402ZD475KAT2A</field>
+        <field name="Stock">14</field>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/40/cx5r_KGM-3223198.pdf</field>
+        <field name="Description">4u7 10V 10% X5R</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="0402ZD475KAT2A"/>
+      <property name="mouser#" value="581-0402ZD475KAT2A"/>
+      <property name="config" value=""/>
+      <property name="Part-DB URL" value="https://inventory.lan/de/part/70/info"/>
+      <property name="Category" value="Kondensator/MLCC"/>
+      <property name="Manufacturer" value="KYOCERA AVX"/>
+      <property name="MPN" value="0402ZD475KAT2A"/>
+      <property name="Manufacturing Status" value="Active"/>
+      <property name="Part-DB Footprint" value="0402"/>
+      <property name="Part-DB ID" value="70"/>
+      <property name="Mouser SPN" value="581-0402ZD475KAT2A"/>
+      <property name="Stock" value="14"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>a8703ce1-1de8-4b6d-841a-cbf2d29fabb6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C704">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</datasheet>
+      <description>10u 25V 10% X6S</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">KGM21FS61E106KU</field>
+        <field name="mouser#">581-KGM21FS61E106KU</field>
+        <field name="config"/>
+        <field name="Part-DB URL">https://inventory.lan/de/part/393/info</field>
+        <field name="Category">Kondensator/MLCC</field>
+        <field name="Manufacturer">KYOCERA AVX</field>
+        <field name="MPN">KGM21FS61E106KU</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">0805</field>
+        <field name="Part-DB ID">393</field>
+        <field name="Mouser SPN">581-KGM21FS61E106KU</field>
+        <field name="Stock">0</field>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</field>
+        <field name="Description">10u 25V 10% X6S</field>
+      </fields>
+      <libsource lib="partdb" part="KGM21FS61E106KU" description="10u 25V 10% X6S"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="KGM21FS61E106KU"/>
+      <property name="mouser#" value="581-KGM21FS61E106KU"/>
+      <property name="config" value=""/>
+      <property name="Part-DB URL" value="https://inventory.lan/de/part/393/info"/>
+      <property name="Category" value="Kondensator/MLCC"/>
+      <property name="Manufacturer" value="KYOCERA AVX"/>
+      <property name="MPN" value="KGM21FS61E106KU"/>
+      <property name="Manufacturing Status" value="Active"/>
+      <property name="Part-DB Footprint" value="0805"/>
+      <property name="Part-DB ID" value="393"/>
+      <property name="Mouser SPN" value="581-KGM21FS61E106KU"/>
+      <property name="Stock" value="0"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD:C_0805_2012Metric"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>a03a03df-674f-4a6a-81e0-5803f885713d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C705">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <datasheet>https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</datasheet>
+      <description>10u 25V 10% X6S</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">KGM21FS61E106KU</field>
+        <field name="mouser#">581-KGM21FS61E106KU</field>
+        <field name="config"/>
+        <field name="Part-DB URL">https://inventory.lan/de/part/393/info</field>
+        <field name="Category">Kondensator/MLCC</field>
+        <field name="Manufacturer">KYOCERA AVX</field>
+        <field name="MPN">KGM21FS61E106KU</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">0805</field>
+        <field name="Part-DB ID">393</field>
+        <field name="Mouser SPN">581-KGM21FS61E106KU</field>
+        <field name="Stock">0</field>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</field>
+        <field name="Description">10u 25V 10% X6S</field>
+      </fields>
+      <libsource lib="partdb" part="KGM21FS61E106KU" description="10u 25V 10% X6S"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="KGM21FS61E106KU"/>
+      <property name="mouser#" value="581-KGM21FS61E106KU"/>
+      <property name="config" value=""/>
+      <property name="Part-DB URL" value="https://inventory.lan/de/part/393/info"/>
+      <property name="Category" value="Kondensator/MLCC"/>
+      <property name="Manufacturer" value="KYOCERA AVX"/>
+      <property name="MPN" value="KGM21FS61E106KU"/>
+      <property name="Manufacturing Status" value="Active"/>
+      <property name="Part-DB Footprint" value="0805"/>
+      <property name="Part-DB ID" value="393"/>
+      <property name="Mouser SPN" value="581-KGM21FS61E106KU"/>
+      <property name="Stock" value="0"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_fp_filters" value="Capacitor_SMD:C_0805_2012Metric"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>7b60df9a-b658-48ee-a7fc-3ba1beaaea6e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC701">
+      <value>MCP16251</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>https://ww1.microchip.com/downloads/en/DeviceDoc/20005173B.pdf</datasheet>
+      <description>Synchronous boost converter, 0.82 V start-up voltage, 650 mA peak input current, adjustable 1.8 V to 5.5 V output, 4 uA quiescent current, true output disconnect, SOT-23-6</description>
+      <fields>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="manf">Microchip</field>
+        <field name="manf#">MCP16251T-I/CH</field>
+        <field name="mouser#">579-MCP16251T-I/CH</field>
+        <field name="config"/>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://ww1.microchip.com/downloads/en/DeviceDoc/20005173B.pdf</field>
+        <field name="Description">Synchronous boost converter, 0.82 V start-up voltage, 650 mA peak input current, adjustable 1.8 V to 5.5 V output, 4 uA quiescent current, true output disconnect, SOT-23-6</field>
+      </fields>
+      <libsource lib="Microchip" part="MCP16251" description="Synchronous boost converter, 0.82 V start-up voltage, 650 mA peak input current, adjustable 1.8 V to 5.5 V output, 4 uA quiescent current, true output disconnect, SOT-23-6"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="manf" value="Microchip"/>
+      <property name="manf#" value="MCP16251T-I/CH"/>
+      <property name="mouser#" value="579-MCP16251T-I/CH"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="boost step-up converter synchronous low voltage battery"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>275f5f75-8ea5-4a90-95a6-182c91c1629b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="6"/>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L701">
+      <value>4u7</value>
+      <footprint>Inductor_SMD:L_Murata_DFE201610P</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="manf">Murata</field>
+        <field name="manf#">DFE201612E-4R7M=P2</field>
+        <field name="mouser#">81-DFE201612E-4R7MP2</field>
+        <field name="config"/>
+        <field name="Footprint">Inductor_SMD:L_Murata_DFE201610P</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="Device" part="L" description="Inductor"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="manf" value="Murata"/>
+      <property name="manf#" value="DFE201612E-4R7M=P2"/>
+      <property name="mouser#" value="81-DFE201612E-4R7MP2"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>348faf0a-acf1-44ef-aba9-911c491f3f37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q701">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-3</footprint>
+      <datasheet>https://www.onsemi.com/pdf/datasheet/bss138-d.pdf</datasheet>
+      <description>N-Kanal Vds 50 V Vgs ±20 V Id 220 mA</description>
+      <fields>
+        <field name="mouser#">512-BSS138</field>
+        <field name="manf#">BSS138</field>
+        <field name="manf">onsemi / Fairchild</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-3</field>
+        <field name="Datasheet">https://www.onsemi.com/pdf/datasheet/bss138-d.pdf</field>
+        <field name="Description">N-Kanal Vds 50 V Vgs ±20 V Id 220 mA</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="BSS138" description="50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"/>
+      <property name="mouser#" value="512-BSS138"/>
+      <property name="manf#" value="BSS138"/>
+      <property name="manf" value="onsemi / Fairchild"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="N-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>4a377178-d09f-4175-a7b9-504a70fe3788</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R701">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100KL</field>
+        <field name="mouser#">603-RC0402FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100KL"/>
+      <property name="mouser#" value="603-RC0402FR-07100KL"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>ed9bcfdc-2479-4f3f-aca8-427c2381c17d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R702">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100KL</field>
+        <field name="mouser#">603-RC0402FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100KL"/>
+      <property name="mouser#" value="603-RC0402FR-07100KL"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>d9958472-111c-4a38-9cb8-d9c362d0f412</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R703">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100KL</field>
+        <field name="mouser#">603-RC0402FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100KL"/>
+      <property name="mouser#" value="603-RC0402FR-07100KL"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>c9960cfa-a3d2-4e87-b04a-5109d1a7210d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R704">
+      <value>0R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>0R 62.5mW jumper, max. 1 A</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402JR-070RL</field>
+        <field name="mouser#">603-RC0402JR-070RL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">0R 62.5mW jumper, max. 1 A</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402JR-070RL"/>
+      <property name="mouser#" value="603-RC0402JR-070RL"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>a02cb4d7-d7df-4771-9a63-e80ceaa10fc3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R705">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>1M 62.5mW 1%</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-071ML</field>
+        <field name="mouser#">603-RC0402FR-071ML</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">1M 62.5mW 1%</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-071ML"/>
+      <property name="mouser#" value="603-RC0402FR-071ML"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>609a529e-c907-49c9-87a1-d407884b4125</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R706">
+      <value>590k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07590KL</field>
+        <field name="mouser#">603-RC0402FR-07590KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07590KL"/>
+      <property name="mouser#" value="603-RC0402FR-07590KL"/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>21ce2cfd-6bec-40d6-b508-8b36209bfce8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X701">
+      <value>+</value>
+      <footprint>Keystone:82</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p11.pdf</datasheet>
+      <description>Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell</description>
+      <fields>
+        <field name="manf">Keystone Electronics</field>
+        <field name="manf#">82</field>
+        <field name="mouser#">534-082</field>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="config"/>
+        <field name="Footprint">Keystone:82</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p11.pdf</field>
+        <field name="Description">Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell</field>
+      </fields>
+      <libsource lib="Mechanical_Kampi" part="Keystone_82" description="Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell"/>
+      <property name="manf" value="Keystone Electronics"/>
+      <property name="manf#" value="82"/>
+      <property name="mouser#" value="534-082"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="battery clip contact holder AAA N 2/3AAA"/>
+      <property name="ki_fp_filters" value="82"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>d85bab1b-014a-42ab-be61-cb4691c3fdea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X702">
+      <value>-</value>
+      <footprint>Keystone:82</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p11.pdf</datasheet>
+      <description>Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell</description>
+      <fields>
+        <field name="manf">Keystone Electronics</field>
+        <field name="manf#">82</field>
+        <field name="mouser#">534-082</field>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="config"/>
+        <field name="Footprint">Keystone:82</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p11.pdf</field>
+        <field name="Description">Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell</field>
+      </fields>
+      <libsource lib="Mechanical_Kampi" part="Keystone_82" description="Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell"/>
+      <property name="manf" value="Keystone Electronics"/>
+      <property name="manf#" value="82"/>
+      <property name="mouser#" value="534-082"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Power"/>
+      <property name="Sheetfile" value="Power.kicad_sch"/>
+      <property name="ki_keywords" value="battery clip contact holder AAA N 2/3AAA"/>
+      <property name="ki_fp_filters" value="82"/>
+      <sheetpath names="/Project Architecture/Power/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/864d7e34-52bd-4369-b9f0-3dc3c7454447/"/>
+      <tstamps>5616e536-fe87-4ba7-bc54-efe675dca0fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C801">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">04025C104KAT4A</field>
+        <field name="mouser#">581-04025C104KAT4A</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="04025C104KAT4A"/>
+      <property name="mouser#" value="581-04025C104KAT4A"/>
+      <property name="Sheetname" value="MCU"/>
+      <property name="Sheetfile" value="MCU.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/"/>
+      <tstamps>d2dff778-949d-4bce-89d8-46da483f1a20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C802">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">04025C104KAT4A</field>
+        <field name="mouser#">581-04025C104KAT4A</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/40/KGM_X7R-3223212.pdf</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="manf" value="KYOCERA AVX"/>
+      <property name="manf#" value="04025C104KAT4A"/>
+      <property name="mouser#" value="581-04025C104KAT4A"/>
+      <property name="Sheetname" value="MCU"/>
+      <property name="Sheetfile" value="MCU.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/"/>
+      <tstamps>a18028fb-d5dc-4611-9aa0-57294d64c39c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="M801">
+      <value>BM15C</value>
+      <footprint>Fanstel:BM15C</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/915/BM15C_2bProduct_2bSpecifications-3555318.pdf</datasheet>
+      <description>Bluetooth-Module – 802.15.1 nRF54L15 BLE 6.0 module with a chip antenna</description>
+      <fields>
+        <field name="manf">Fanstel</field>
+        <field name="manf#">BM15C</field>
+        <field name="mouser#">308-BM15C</field>
+        <field name="Part-DB URL">https://inventory.lan/de/part/52/info</field>
+        <field name="Category">Modul/Fanstel</field>
+        <field name="Manufacturer">Fanstel</field>
+        <field name="MPN">BM15C</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">BM15C</field>
+        <field name="Part-DB ID">52</field>
+        <field name="Mouser SPN">308-BM15C</field>
+        <field name="Stock">2</field>
+        <field name="Storage Location">Sortierregal</field>
+        <field name="Footprint">Fanstel:BM15C</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/915/BM15C_2bProduct_2bSpecifications-3555318.pdf</field>
+        <field name="Description">Bluetooth-Module – 802.15.1 nRF54L15 BLE 6.0 module with a chip antenna</field>
+      </fields>
+      <libsource lib="partdb" part="BM15C" description="Bluetooth-Module – 802.15.1 nRF54L15 BLE 6.0 module with a chip antenna"/>
+      <property name="manf" value="Fanstel"/>
+      <property name="manf#" value="BM15C"/>
+      <property name="mouser#" value="308-BM15C"/>
+      <property name="Part-DB URL" value="https://inventory.lan/de/part/52/info"/>
+      <property name="Category" value="Modul/Fanstel"/>
+      <property name="Manufacturer" value="Fanstel"/>
+      <property name="MPN" value="BM15C"/>
+      <property name="Manufacturing Status" value="Active"/>
+      <property name="Part-DB Footprint" value="BM15C"/>
+      <property name="Part-DB ID" value="52"/>
+      <property name="Mouser SPN" value="308-BM15C"/>
+      <property name="Stock" value="2"/>
+      <property name="Storage Location" value="Sortierregal"/>
+      <property name="Sheetname" value="MCU"/>
+      <property name="Sheetfile" value="MCU.kicad_sch"/>
+      <property name="ki_fp_filters" value="Fanstel:BM15C"/>
+      <sheetpath names="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/"/>
+      <tstamps>7ac95c9f-b0b5-4f19-b89e-9049c0b0abf0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="G2"/>
+            <pin num="K3"/>
+            <pin num="J3"/>
+            <pin num="E8"/>
+            <pin num="D9"/>
+            <pin num="J4"/>
+            <pin num="K4"/>
+            <pin num="K2"/>
+            <pin num="J2"/>
+            <pin num="H2"/>
+            <pin num="B8"/>
+            <pin num="C8"/>
+            <pin num="D1"/>
+            <pin num="H8"/>
+            <pin num="F1"/>
+            <pin num="E1"/>
+            <pin num="B9"/>
+            <pin num="B7"/>
+            <pin num="B1"/>
+            <pin num="A9"/>
+            <pin num="A1"/>
+            <pin num="D8"/>
+            <pin num="C9"/>
+            <pin num="E9"/>
+            <pin num="F8"/>
+            <pin num="F9"/>
+            <pin num="G9"/>
+            <pin num="G8"/>
+            <pin num="A3"/>
+            <pin num="B2"/>
+            <pin num="B3"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="H9"/>
+            <pin num="J9"/>
+            <pin num="J8"/>
+            <pin num="J7"/>
+            <pin num="K9"/>
+            <pin num="K8"/>
+            <pin num="K7"/>
+            <pin num="J6"/>
+            <pin num="K6"/>
+            <pin num="J5"/>
+            <pin num="K5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R801">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100KL</field>
+        <field name="mouser#">603-RC0402FR-07100KL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100KL"/>
+      <property name="mouser#" value="603-RC0402FR-07100KL"/>
+      <property name="Sheetname" value="MCU"/>
+      <property name="Sheetfile" value="MCU.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/"/>
+      <tstamps>cd8eb4d8-5cea-4a2c-a588-3da99b4b2def</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW801">
+      <value>Button</value>
+      <footprint>Omron:B3U-3000P</footprint>
+      <datasheet>https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf</datasheet>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="manf">Omron</field>
+        <field name="manf#">B3U-3000P</field>
+        <field name="mouser#">653-B3U-3000P</field>
+        <field name="config"/>
+        <field name="Footprint">Omron:B3U-3000P</field>
+        <field name="Datasheet">https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf</field>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="manf" value="Omron"/>
+      <property name="manf#" value="B3U-3000P"/>
+      <property name="mouser#" value="653-B3U-3000P"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="MCU"/>
+      <property name="Sheetfile" value="MCU.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/"/>
+      <tstamps>5dd6663a-e34d-4f94-9401-e2bfcdc3cbfc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X801">
+      <value>Debug</value>
+      <footprint>Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical</footprint>
+      <datasheet>http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</datasheet>
+      <description>Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</description>
+      <fields>
+        <field name="manf">Samtec</field>
+        <field name="manf#">SHF-105-01-L-D-TH-TR</field>
+        <field name="mouser#">200-SHF-105-01-L-D-TH-TR</field>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="config"/>
+        <field name="Footprint">Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical</field>
+        <field name="Datasheet">http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</field>
+        <field name="Description">Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</field>
+      </fields>
+      <libsource lib="Connector" part="Conn_ARM_JTAG_SWD_10" description="Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface"/>
+      <property name="manf" value="Samtec"/>
+      <property name="manf#" value="SHF-105-01-L-D-TH-TR"/>
+      <property name="mouser#" value="200-SHF-105-01-L-D-TH-TR"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="MCU"/>
+      <property name="Sheetfile" value="MCU.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="Cortex Debug Connector ARM SWD JTAG"/>
+      <property name="ki_fp_filters" value="PinHeader?2x05?P1.27mm*"/>
+      <sheetpath names="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/"/>
+      <tstamps>a273a1a9-734a-42c1-a67c-ebfe82cbde83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="10"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y801">
+      <value>32 kHz</value>
+      <footprint>Crystal:Crystal_SMD_MicroCrystal_CC7V-T1A-2Pin_3.2x1.5mm</footprint>
+      <datasheet>https://abracon.com/Resonators/ABS07.pdf</datasheet>
+      <description>Crystal 32.768 kHz, 7 pF, 20 ppm, max. 70 kOhm, 3.2 x 1.5 mm</description>
+      <fields>
+        <field name="manf">Abracon</field>
+        <field name="manf#">ABS07-32.768KHZ-7-T</field>
+        <field name="mouser#">815-ABS07-32.768K7T</field>
+        <field name="Footprint">Crystal:Crystal_SMD_MicroCrystal_CC7V-T1A-2Pin_3.2x1.5mm</field>
+        <field name="Datasheet">https://abracon.com/Resonators/ABS07.pdf</field>
+        <field name="Description">Crystal 32.768 kHz, 7 pF, 20 ppm, max. 70 kOhm, 3.2 x 1.5 mm</field>
+      </fields>
+      <libsource lib="Device" part="Crystal" description="Two pin crystal"/>
+      <property name="manf" value="Abracon"/>
+      <property name="manf#" value="ABS07-32.768KHZ-7-T"/>
+      <property name="mouser#" value="815-ABS07-32.768K7T"/>
+      <property name="Sheetname" value="MCU"/>
+      <property name="Sheetfile" value="MCU.kicad_sch"/>
+      <property name="ki_keywords" value="quartz ceramic resonator oscillator"/>
+      <property name="ki_fp_filters" value="Crystal*"/>
+      <sheetpath names="/Project Architecture/MCU/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/60abb3a0-a5f8-4a9a-a771-7a3dc51e1961/"/>
+      <tstamps>6868fbae-2275-48c7-a4e2-1debdad424ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="LED901">
+      <value>Light</value>
+      <footprint>Cree:CLP6B-MKW</footprint>
+      <datasheet>https://downloads.cree-led.com/files/ds/h/HB-CLP6B-WKW-MKW.pdf</datasheet>
+      <description>Warm white LED with three separate chips, 2500 K to 3500 K, 50 mA per chip, PLCC-6, same pinout as the RGB LED CLP6C-FKB</description>
+      <fields>
+        <field name="assembly"/>
+        <field name="alt_manf"/>
+        <field name="alt_manf#"/>
+        <field name="manf">Cree LED</field>
+        <field name="manf#">CLP6B-MKW-CC0E0233</field>
+        <field name="mouser#">941-CLP6BMKWCC0E0233</field>
+        <field name="config"/>
+        <field name="Footprint">Cree:CLP6B-MKW</field>
+        <field name="Datasheet">https://downloads.cree-led.com/files/ds/h/HB-CLP6B-WKW-MKW.pdf</field>
+        <field name="Description">Warm white LED with three separate chips, 2500 K to 3500 K, 50 mA per chip, PLCC-6, same pinout as the RGB LED CLP6C-FKB</field>
+      </fields>
+      <libsource lib="Cree" part="CLP6B-MKW" description="Warm white LED with three separate chips, 2500 K to 3500 K, 50 mA per chip, PLCC-6, same pinout as the RGB LED CLP6C-FKB"/>
+      <property name="assembly" value=""/>
+      <property name="alt_manf" value=""/>
+      <property name="alt_manf#" value=""/>
+      <property name="manf" value="Cree LED"/>
+      <property name="manf#" value="CLP6B-MKW-CC0E0233"/>
+      <property name="mouser#" value="941-CLP6BMKWCC0E0233"/>
+      <property name="config" value=""/>
+      <property name="Sheetname" value="Light"/>
+      <property name="Sheetfile" value="Light.kicad_sch"/>
+      <property name="ki_keywords" value="LED warm white candle RGB CLP6C-FKB"/>
+      <property name="ki_fp_filters" value="CLP6B* LED*Cree*PLCC*6*6x5mm*"/>
+      <sheetpath names="/Project Architecture/Light/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/d9e28714-903d-4db4-9a7d-4ad96c762923/"/>
+      <tstamps>0e70e71d-0c4e-4cf2-810b-089e7d862f3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R901">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100R 62.5mW 1%</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100RL</field>
+        <field name="mouser#">603-RC0402FR-07100RL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100R 62.5mW 1%</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100RL"/>
+      <property name="mouser#" value="603-RC0402FR-07100RL"/>
+      <property name="Sheetname" value="Light"/>
+      <property name="Sheetfile" value="Light.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Light/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/d9e28714-903d-4db4-9a7d-4ad96c762923/"/>
+      <tstamps>673e0eda-ee20-4a70-a6e8-b5f9b6ce1a36</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R902">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100R 62.5mW 1%</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100RL</field>
+        <field name="mouser#">603-RC0402FR-07100RL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100R 62.5mW 1%</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100RL"/>
+      <property name="mouser#" value="603-RC0402FR-07100RL"/>
+      <property name="Sheetname" value="Light"/>
+      <property name="Sheetfile" value="Light.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Light/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/d9e28714-903d-4db4-9a7d-4ad96c762923/"/>
+      <tstamps>1d2fa60b-6a3b-42c7-8f15-9a97c813e038</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R903">
+      <value>100R</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</footprint>
+      <datasheet>https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</datasheet>
+      <description>100R 62.5mW 1%</description>
+      <fields>
+        <field name="manf">YAGEO</field>
+        <field name="manf#">RC0402FR-07100RL</field>
+        <field name="mouser#">603-RC0402FR-07100RL</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder</field>
+        <field name="Datasheet">https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf</field>
+        <field name="Description">100R 62.5mW 1%</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="manf" value="YAGEO"/>
+      <property name="manf#" value="RC0402FR-07100RL"/>
+      <property name="mouser#" value="603-RC0402FR-07100RL"/>
+      <property name="Sheetname" value="Light"/>
+      <property name="Sheetfile" value="Light.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Project Architecture/Light/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/d9e28714-903d-4db4-9a7d-4ad96c762923/"/>
+      <tstamps>6f52c14b-d0ac-4995-9c72-aaeaa54fd130</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="Conn_ARM_JTAG_SWD_10">
+      <description>Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</description>
+      <docs>http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</docs>
+      <footprints>
+        <fp>PinHeader?2x05?P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_ARM_JTAG_SWD_10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://infocenter.arm.com/help/topic/com.arm.doc.ddi0314h/DDI0314H_coresight_components_trm.pdf</field>
+        <field name="Description">Cortex Debug Connector, standard ARM Cortex-M SWD and JTAG interface</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VTref" type="power_in"/>
+        <pin num="2" name="SWDIO/TMS" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="SWCLK/TCK" type="output"/>
+        <pin num="5" name="GND" type="passive"/>
+        <pin num="6" name="SWO/TDO" type="input"/>
+        <pin num="7" name="KEY" type="no_connect"/>
+        <pin num="8" name="NC/TDI" type="output"/>
+        <pin num="9" name="GNDDetect" type="passive"/>
+        <pin num="10" name="~{RESET}" type="open_collector"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x01">
+      <description>Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x01</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Cree" part="CLP6B-MKW">
+      <description>Warm white LED with three separate chips, 2500 K to 3500 K, 50 mA per chip, PLCC-6, same pinout as the RGB LED CLP6C-FKB</description>
+      <docs>https://downloads.cree-led.com/files/ds/h/HB-CLP6B-WKW-MKW.pdf</docs>
+      <footprints>
+        <fp>CLP6B*</fp>
+        <fp>LED*Cree*PLCC*6*6x5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">LED</field>
+        <field name="Value">CLP6B-MKW</field>
+        <field name="Footprint">Cree:CLP6B-MKW</field>
+        <field name="Datasheet">https://downloads.cree-led.com/files/ds/h/HB-CLP6B-WKW-MKW.pdf</field>
+        <field name="Description">Warm white LED with three separate chips, 2500 K to 3500 K, 50 mA per chip, PLCC-6, same pinout as the RGB LED CLP6C-FKB</field>
+        <field name="manf">Cree LED</field>
+        <field name="manf#">CLP6B-MKW-CC0E0233</field>
+        <field name="mouser#">941-CLP6BMKWCC0E0233</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+        <pin num="3" name="A3" type="passive"/>
+        <pin num="4" name="K3" type="passive"/>
+        <pin num="5" name="K2" type="passive"/>
+        <pin num="6" name="K1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Crystal">
+      <description>Two pin crystal</description>
+      <footprints>
+        <fp>Crystal*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Two pin crystal</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_TVS">
+      <description>Bidirectional transient-voltage-suppression diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_TVS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Bidirectional transient-voltage-suppression diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Thermistor_NTC">
+      <description>Temperature dependent resistor, negative temperature coefficient</description>
+      <footprints>
+        <fp>R_*</fp>
+        <fp>RV_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TH</field>
+        <field name="Value">Thermistor_NTC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Temperature dependent resistor, negative temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical_Kampi" part="Keystone_82">
+      <description>Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell</description>
+      <docs>https://www.keyelco.com/userAssets/file/M65p11.pdf</docs>
+      <footprints>
+        <fp>82</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">Keystone_82</field>
+        <field name="Footprint">Keystone:82</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p11.pdf</field>
+        <field name="Description">Battery clip for AAA, N and 2/3 AAA cells, diameter 9.5 mm to 11.7 mm, snap-in, THT, two clips per cell</field>
+        <field name="manf">Keystone Electronics</field>
+        <field name="manf#">82</field>
+        <field name="mouser#">534-082</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Microchip" part="MCP16251">
+      <description>Synchronous boost converter, 0.82 V start-up voltage, 650 mA peak input current, adjustable 1.8 V to 5.5 V output, 4 uA quiescent current, true output disconnect, SOT-23-6</description>
+      <docs>https://ww1.microchip.com/downloads/en/DeviceDoc/20005173B.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">MCP16251</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://ww1.microchip.com/downloads/en/DeviceDoc/20005173B.pdf</field>
+        <field name="Description">Synchronous boost converter, 0.82 V start-up voltage, 650 mA peak input current, adjustable 1.8 V to 5.5 V output, 4 uA quiescent current, true output disconnect, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="SW" type="passive"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="VFB" type="input"/>
+        <pin num="5" name="VOUT" type="power_out"/>
+        <pin num="6" name="VIN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mill-Max" part="0906-1-15-20-75-14-11-0">
+      <description>Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT</description>
+      <docs>https://www.mill-max.com/products/datasheet/0906-1-15-20-75-14-11-0</docs>
+      <footprints>
+        <fp>0906*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">0906-1-15-20-75-14-11-0</field>
+        <field name="Footprint">Mill-Max:0906-1-15-20-75-14-11-0</field>
+        <field name="Datasheet">https://www.mill-max.com/products/datasheet/0906-1-15-20-75-14-11-0</field>
+        <field name="Description">Spring loaded pin (pogo pin), 4.5 mm above the board, 1.4 mm stroke (0.7 mm mid stroke), 60 g, THT</field>
+        <field name="manf">Mill-Max</field>
+        <field name="manf#">0906-1-15-20-75-14-11-0</field>
+        <field name="mouser#">575-906115</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Texas Instruments" part="BQ25172">
+      <description>Standalone linear charger for 1 to 6 NiMH cells, 10 mA to 800 mA, 3 V to 18 V input, timer termination, NTC input, WSON-8</description>
+      <docs>https://www.ti.com/lit/ds/symlink/bq25172.pdf</docs>
+      <footprints>
+        <fp>*DSG0008A*WSON*1EP*2x2mm*P0.5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">BQ25172</field>
+        <field name="Footprint">Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq25172.pdf</field>
+        <field name="Description">Standalone linear charger for 1 to 6 NiMH cells, 10 mA to 800 mA, 3 V to 18 V input, timer termination, NTC input, WSON-8</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="ISET" type="passive"/>
+        <pin num="3" name="TS" type="passive"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="STAT" type="open_collector"/>
+        <pin num="6" name="TMR" type="passive"/>
+        <pin num="7" name="VSET" type="passive"/>
+        <pin num="8" name="OUT" type="power_out"/>
+        <pin num="9" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="BSS138">
+      <description>50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23</description>
+      <docs>https://www.onsemi.com/pub/Collateral/BSS138-D.PDF</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BSS138</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.onsemi.com/pub/Collateral/BSS138-D.PDF</field>
+        <field name="Description">50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="partdb" part="BM15C">
+      <description>Bluetooth-Module – 802.15.1 nRF54L15 BLE 6.0 module with a chip antenna</description>
+      <docs>https://www.mouser.com/datasheet/2/915/BM15C_2bProduct_2bSpecifications-3555318.pdf</docs>
+      <footprints>
+        <fp>Fanstel:BM15C</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BM15C</field>
+        <field name="Footprint">Fanstel:BM15C</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/915/BM15C_2bProduct_2bSpecifications-3555318.pdf</field>
+        <field name="Description">Bluetooth-Module – 802.15.1 nRF54L15 BLE 6.0 module with a chip antenna</field>
+        <field name="Part-DB URL">https://inventory.lan/de/part/52/info</field>
+        <field name="Category">Modul/Fanstel</field>
+        <field name="Manufacturer">Fanstel</field>
+        <field name="MPN">BM15C</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">BM15C</field>
+        <field name="Part-DB ID">52</field>
+        <field name="manf">Fanstel</field>
+        <field name="manf#">BM15C</field>
+        <field name="Mouser SPN">308-BM15C</field>
+        <field name="mouser#">308-BM15C</field>
+        <field name="Stock">2</field>
+        <field name="Storage Location">Sortierregal</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A3" name="P1.09" type="bidirectional"/>
+        <pin num="A9" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B2" name="P1.10" type="bidirectional"/>
+        <pin num="B3" name="P1.11/AIN4" type="bidirectional"/>
+        <pin num="B4" name="P1.12/AIN5" type="bidirectional"/>
+        <pin num="B5" name="P1.13/AIN6" type="bidirectional"/>
+        <pin num="B6" name="P1.14/AIN7" type="bidirectional"/>
+        <pin num="B7" name="GND" type="passive"/>
+        <pin num="B8" name="VDD" type="power_in"/>
+        <pin num="B9" name="GND" type="passive"/>
+        <pin num="C8" name="VDD" type="passive"/>
+        <pin num="C9" name="P1.01/32K" type="bidirectional"/>
+        <pin num="D1" name="GND" type="passive"/>
+        <pin num="D8" name="P1.00/32K" type="bidirectional"/>
+        <pin num="D9" name="P1.02/NFC1" type="bidirectional"/>
+        <pin num="E1" name="GND" type="passive"/>
+        <pin num="E8" name="P1.03/NFC2" type="bidirectional"/>
+        <pin num="E9" name="P1.04/AIN0" type="bidirectional"/>
+        <pin num="F1" name="GND" type="passive"/>
+        <pin num="F8" name="P1.05/AIN1" type="bidirectional"/>
+        <pin num="F9" name="P1.06/AIN2" type="bidirectional"/>
+        <pin num="G2" name="~{RESET}" type="bidirectional"/>
+        <pin num="G8" name="P1.08" type="bidirectional"/>
+        <pin num="G9" name="P1.07/AIN3" type="bidirectional"/>
+        <pin num="H2" name="P0.04" type="bidirectional"/>
+        <pin num="H8" name="GND" type="passive"/>
+        <pin num="H9" name="P2.00" type="bidirectional"/>
+        <pin num="J2" name="P0.03" type="bidirectional"/>
+        <pin num="J3" name="SWDIO" type="bidirectional"/>
+        <pin num="J4" name="P0.00" type="bidirectional"/>
+        <pin num="J5" name="P2.09" type="bidirectional"/>
+        <pin num="J6" name="P2.07" type="bidirectional"/>
+        <pin num="J7" name="P2.03" type="bidirectional"/>
+        <pin num="J8" name="P2.02" type="bidirectional"/>
+        <pin num="J9" name="P2.01" type="bidirectional"/>
+        <pin num="K2" name="P0.02" type="bidirectional"/>
+        <pin num="K3" name="SWDCLK" type="bidirectional"/>
+        <pin num="K4" name="P0.01" type="bidirectional"/>
+        <pin num="K5" name="P2.10" type="bidirectional"/>
+        <pin num="K6" name="P2.08" type="bidirectional"/>
+        <pin num="K7" name="P2.06" type="bidirectional"/>
+        <pin num="K8" name="P2.05" type="bidirectional"/>
+        <pin num="K9" name="P2.04" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="partdb" part="KGM21AR50J476MU">
+      <description>47u 6.3V 20% X5R</description>
+      <docs>https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</docs>
+      <footprints>
+        <fp>Capacitor_SMD:C_0805_2012Metric</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">47u</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</field>
+        <field name="Description">47u 6.3V 20% X5R</field>
+        <field name="Part-DB URL">https://inventory.lan/de/part/332/info</field>
+        <field name="Category">Kondensator/MLCC</field>
+        <field name="Manufacturer">KYOCERA AVX</field>
+        <field name="MPN">KGM21AR50J476MU</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">0805</field>
+        <field name="Part-DB ID">332</field>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">KGM21AR50J476MU</field>
+        <field name="Mouser SPN">581-KGM21AR50J476MU</field>
+        <field name="mouser#">581-KGM21AR51A476MU</field>
+        <field name="Mouser SPN 2">581-KGM21AR51A476MU</field>
+        <field name="Stock">0</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="partdb" part="KGM21FS61E106KU">
+      <description>10u 25V 10% X6S</description>
+      <docs>https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</docs>
+      <footprints>
+        <fp>Capacitor_SMD:C_0805_2012Metric</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10u</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/3/5926/1/KGM_Series_e.pdf</field>
+        <field name="Description">10u 25V 10% X6S</field>
+        <field name="Part-DB URL">https://inventory.lan/de/part/393/info</field>
+        <field name="Category">Kondensator/MLCC</field>
+        <field name="Manufacturer">KYOCERA AVX</field>
+        <field name="MPN">KGM21FS61E106KU</field>
+        <field name="Manufacturing Status">Active</field>
+        <field name="Part-DB Footprint">0805</field>
+        <field name="Part-DB ID">393</field>
+        <field name="manf">KYOCERA AVX</field>
+        <field name="manf#">KGM21FS61E106KU</field>
+        <field name="Mouser SPN">581-KGM21FS61E106KU</field>
+        <field name="mouser#">581-KGM21FS61E106KU</field>
+        <field name="Stock">0</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>${KICAD10_SYMBOL_DIR}/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C704" pin="1" pintype="passive"/>
+      <node ref="C705" pin="1" pintype="passive"/>
+      <node ref="C802" pin="1" pintype="passive"/>
+      <node ref="IC701" pin="5" pinfunction="VOUT_5" pintype="power_out"/>
+      <node ref="M801" pin="B8" pinfunction="VDD_B8" pintype="power_in"/>
+      <node ref="M801" pin="C8" pinfunction="VDD_C8" pintype="passive"/>
+      <node ref="R604" pin="1" pintype="passive"/>
+      <node ref="R705" pin="2" pintype="passive"/>
+      <node ref="R801" pin="1" pintype="passive"/>
+      <node ref="X801" pin="1" pinfunction="VTref_1" pintype="power_in"/>
+    </net>
+    <net code="2" name="/Project Architecture/Charger/Charge-Disable" class="Default">
+      <node ref="M801" pin="J2" pinfunction="P0.03_J2" pintype="bidirectional"/>
+      <node ref="Q601" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R605" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/Project Architecture/Charger/Pad-Sense" class="Default">
+      <node ref="C603" pin="1" pintype="passive"/>
+      <node ref="M801" pin="B6" pinfunction="P1.14/AIN7_B6" pintype="bidirectional"/>
+      <node ref="R606" pin="1" pintype="passive"/>
+      <node ref="R607" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/Project Architecture/Charger/V_{Batt}" class="Default">
+      <node ref="C602" pin="1" pintype="passive"/>
+      <node ref="C702" pin="1" pintype="passive"/>
+      <node ref="C703" pin="1" pintype="passive"/>
+      <node ref="IC601" pin="8" pinfunction="OUT_8" pintype="power_out"/>
+      <node ref="IC701" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="IC701" pin="6" pinfunction="VIN_6" pintype="power_in"/>
+      <node ref="L701" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R702" pin="2" pintype="passive"/>
+      <node ref="R704" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="/Project Architecture/Charger/V_{Pad}" class="Default">
+      <node ref="C601" pin="1" pintype="passive"/>
+      <node ref="D601" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="IC601" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="R606" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="/Project Architecture/Charger/~{Charge-Status}" class="Default">
+      <node ref="IC601" pin="5" pinfunction="STAT_5" pintype="open_collector"/>
+      <node ref="M801" pin="E9" pinfunction="P1.04/AIN0_E9" pintype="bidirectional"/>
+      <node ref="R604" pin="2" pintype="passive"/>
+    </net>
+    <net code="7" name="/Project Architecture/Light/LED-B" class="Default">
+      <node ref="M801" pin="B2" pinfunction="P1.10_B2" pintype="bidirectional"/>
+      <node ref="R903" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/Project Architecture/Light/LED-G" class="Default">
+      <node ref="M801" pin="A3" pinfunction="P1.09_A3" pintype="bidirectional"/>
+      <node ref="R902" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/Project Architecture/Light/LED-R" class="Default">
+      <node ref="M801" pin="G8" pinfunction="P1.08_G8" pintype="bidirectional"/>
+      <node ref="R901" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="/Project Architecture/MCU/Battery-Enable" class="Default">
+      <node ref="M801" pin="K8" pinfunction="P2.05_K8" pintype="bidirectional"/>
+      <node ref="Q701" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R701" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="/Project Architecture/MCU/Battery-Sense" class="Default">
+      <node ref="C701" pin="1" pintype="passive"/>
+      <node ref="M801" pin="B4" pinfunction="P1.12/AIN5_B4" pintype="bidirectional"/>
+      <node ref="R702" pin="1" pintype="passive"/>
+      <node ref="R703" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="GND" class="Default">
+      <node ref="C601" pin="2" pintype="passive"/>
+      <node ref="C602" pin="2" pintype="passive"/>
+      <node ref="C603" pin="2" pintype="passive"/>
+      <node ref="C701" pin="2" pintype="passive"/>
+      <node ref="C702" pin="2" pintype="passive"/>
+      <node ref="C703" pin="2" pintype="passive"/>
+      <node ref="C704" pin="2" pintype="passive"/>
+      <node ref="C705" pin="2" pintype="passive"/>
+      <node ref="C801" pin="2" pintype="passive"/>
+      <node ref="C802" pin="2" pintype="passive"/>
+      <node ref="D602" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="IC601" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="IC601" pin="9" pinfunction="EP_9" pintype="passive"/>
+      <node ref="IC701" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="J602" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="LED901" pin="4" pinfunction="K3_4" pintype="passive"/>
+      <node ref="LED901" pin="5" pinfunction="K2_5" pintype="passive"/>
+      <node ref="LED901" pin="6" pinfunction="K1_6" pintype="passive"/>
+      <node ref="M801" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="M801" pin="A9" pinfunction="GND_A9" pintype="passive"/>
+      <node ref="M801" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="M801" pin="B7" pinfunction="GND_B7" pintype="passive"/>
+      <node ref="M801" pin="B9" pinfunction="GND_B9" pintype="passive"/>
+      <node ref="M801" pin="D1" pinfunction="GND_D1" pintype="passive"/>
+      <node ref="M801" pin="E1" pinfunction="GND_E1" pintype="passive"/>
+      <node ref="M801" pin="F1" pinfunction="GND_F1" pintype="passive"/>
+      <node ref="M801" pin="H8" pinfunction="GND_H8" pintype="passive"/>
+      <node ref="Q601" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q701" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R601" pin="2" pintype="passive"/>
+      <node ref="R602" pin="2" pintype="passive"/>
+      <node ref="R603" pin="2" pintype="passive"/>
+      <node ref="R605" pin="2" pintype="passive"/>
+      <node ref="R607" pin="2" pintype="passive"/>
+      <node ref="R701" pin="1" pintype="passive"/>
+      <node ref="R706" pin="1" pintype="passive"/>
+      <node ref="SW801" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TH601" pin="2" pintype="passive"/>
+      <node ref="X602" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X702" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="X801" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="X801" pin="5" pinfunction="GND_5" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(D601-A)" class="Default">
+      <node ref="D601" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D602" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="J601" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="X601" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(IC601-ISET)" class="Default">
+      <node ref="IC601" pin="2" pinfunction="ISET_2" pintype="passive"/>
+      <node ref="R601" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(IC601-TMR)" class="Default">
+      <node ref="IC601" pin="6" pinfunction="TMR_6" pintype="passive"/>
+      <node ref="R603" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(IC601-TS)" class="Default">
+      <node ref="IC601" pin="3" pinfunction="TS_3" pintype="passive"/>
+      <node ref="Q601" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="TH601" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(IC601-VSET)" class="Default">
+      <node ref="IC601" pin="7" pinfunction="VSET_7" pintype="passive"/>
+      <node ref="R602" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(IC701-SW)" class="Default">
+      <node ref="IC701" pin="1" pinfunction="SW_1" pintype="passive"/>
+      <node ref="L701" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(IC701-VFB)" class="Default">
+      <node ref="IC701" pin="4" pinfunction="VFB_4" pintype="input"/>
+      <node ref="R705" pin="1" pintype="passive"/>
+      <node ref="R706" pin="2" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(LED901-A1)" class="Default">
+      <node ref="LED901" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="R901" pin="2" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(LED901-A2)" class="Default">
+      <node ref="LED901" pin="2" pinfunction="A2_2" pintype="passive"/>
+      <node ref="R902" pin="2" pintype="passive"/>
+    </net>
+    <net code="22" name="Net-(LED901-A3)" class="Default">
+      <node ref="LED901" pin="3" pinfunction="A3_3" pintype="passive"/>
+      <node ref="R903" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="Net-(M801-P0.00)" class="Default">
+      <node ref="M801" pin="J4" pinfunction="P0.00_J4" pintype="bidirectional"/>
+      <node ref="SW801" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="24" name="Net-(M801-P1.00/32K)" class="Default">
+      <node ref="M801" pin="D8" pinfunction="P1.00/32K_D8" pintype="bidirectional"/>
+      <node ref="Y801" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="25" name="Net-(M801-P1.01/32K)" class="Default">
+      <node ref="M801" pin="C9" pinfunction="P1.01/32K_C9" pintype="bidirectional"/>
+      <node ref="Y801" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="26" name="Net-(Q701-D)" class="Default">
+      <node ref="Q701" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R703" pin="2" pintype="passive"/>
+    </net>
+    <net code="27" name="Net-(R704-Pad1)" class="Default">
+      <node ref="R704" pin="1" pintype="passive"/>
+      <node ref="X701" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="28" name="SWDCLK" class="Default">
+      <node ref="M801" pin="K3" pinfunction="SWDCLK_K3" pintype="bidirectional"/>
+      <node ref="X801" pin="4" pinfunction="SWCLK/TCK_4" pintype="output"/>
+    </net>
+    <net code="29" name="SWDIO" class="Default">
+      <node ref="M801" pin="J3" pinfunction="SWDIO_J3" pintype="bidirectional"/>
+      <node ref="X801" pin="2" pinfunction="SWDIO/TMS_2" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="unconnected-(M801-P0.01-PadK4)" class="Default">
+      <node ref="M801" pin="K4" pinfunction="P0.01_K4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(M801-P0.02-PadK2)" class="Default">
+      <node ref="M801" pin="K2" pinfunction="P0.02_K2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(M801-P0.04-PadH2)" class="Default">
+      <node ref="M801" pin="H2" pinfunction="P0.04_H2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(M801-P1.02/NFC1-PadD9)" class="Default">
+      <node ref="M801" pin="D9" pinfunction="P1.02/NFC1_D9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(M801-P1.03/NFC2-PadE8)" class="Default">
+      <node ref="M801" pin="E8" pinfunction="P1.03/NFC2_E8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(M801-P1.05/AIN1-PadF8)" class="Default">
+      <node ref="M801" pin="F8" pinfunction="P1.05/AIN1_F8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(M801-P1.06/AIN2-PadF9)" class="Default">
+      <node ref="M801" pin="F9" pinfunction="P1.06/AIN2_F9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(M801-P1.07/AIN3-PadG9)" class="Default">
+      <node ref="M801" pin="G9" pinfunction="P1.07/AIN3_G9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(M801-P1.11/AIN4-PadB3)" class="Default">
+      <node ref="M801" pin="B3" pinfunction="P1.11/AIN4_B3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(M801-P1.13/AIN6-PadB5)" class="Default">
+      <node ref="M801" pin="B5" pinfunction="P1.13/AIN6_B5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(M801-P2.00-PadH9)" class="Default">
+      <node ref="M801" pin="H9" pinfunction="P2.00_H9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(M801-P2.01-PadJ9)" class="Default">
+      <node ref="M801" pin="J9" pinfunction="P2.01_J9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(M801-P2.02-PadJ8)" class="Default">
+      <node ref="M801" pin="J8" pinfunction="P2.02_J8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(M801-P2.03-PadJ7)" class="Default">
+      <node ref="M801" pin="J7" pinfunction="P2.03_J7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(M801-P2.04-PadK9)" class="Default">
+      <node ref="M801" pin="K9" pinfunction="P2.04_K9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(M801-P2.06-PadK7)" class="Default">
+      <node ref="M801" pin="K7" pinfunction="P2.06_K7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(M801-P2.07-PadJ6)" class="Default">
+      <node ref="M801" pin="J6" pinfunction="P2.07_J6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(M801-P2.08-PadK6)" class="Default">
+      <node ref="M801" pin="K6" pinfunction="P2.08_K6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(M801-P2.09-PadJ5)" class="Default">
+      <node ref="M801" pin="J5" pinfunction="P2.09_J5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(M801-P2.10-PadK5)" class="Default">
+      <node ref="M801" pin="K5" pinfunction="P2.10_K5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(X801-GNDDetect-Pad9)" class="Default">
+      <node ref="X801" pin="9" pinfunction="GNDDetect_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(X801-KEY-Pad7)" class="Default">
+      <node ref="X801" pin="7" pinfunction="KEY_7" pintype="no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(X801-NC/TDI-Pad8)" class="Default">
+      <node ref="X801" pin="8" pinfunction="NC/TDI_8" pintype="output+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(X801-SWO/TDO-Pad6)" class="Default">
+      <node ref="X801" pin="6" pinfunction="SWO/TDO_6" pintype="input+no_connect"/>
+    </net>
+    <net code="54" name="~{RESET}" class="Default">
+      <node ref="C801" pin="1" pintype="passive"/>
+      <node ref="M801" pin="G2" pinfunction="~{RESET}_G2" pintype="bidirectional"/>
+      <node ref="R801" pin="2" pintype="passive"/>
+      <node ref="X801" pin="10" pinfunction="~{RESET}_10" pintype="open_collector"/>
+    </net>
+  </nets>
+</export>
