@@ -1,37 +1,683 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "e4072e16-76e5-4cb7-b600-1ae14a69f117") (paper "A3") (title_block (title "Power - Topology") (date "2026-12-31") (rev "${REVISION}") (company "${COMPANY}")) (lib_symbols)
-(text_box "[${#}] ${TITLE}" (exclude_from_sim no) (at 12.7 12.7 0) (size 394.97 20.32) (margins 5.9999 5.9999 5.9999 5.9999) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 8 8) (thickness 1.2) (bold yes) (color 162 22 34 1))) (uuid "c24f5226-1bca-45e3-ba65-e4f970faf25c"))
-(table (column_count 5) (border (external yes) (header yes) (stroke (width 0) (type solid))) (separators (rows yes) (cols yes) (stroke (width 0) (type solid))) (column_widths 25.4 91.44 38.1 100.33 104.14) (row_heights 6.35 5.08 5.08 5.08) (uuid "9bf7cb10-00f9-40c7-aca9-66bdf0f8bb09") (cells
-(table_cell "Rail" (exclude_from_sim no) (at 30.48 60.96 0) (size 25.4 6.35) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 2.54 2.54) (thickness 0.3387) (bold yes)) (justify left top)) (uuid "72869342-1329-4d69-9ae7-56a836855afa"))
-(table_cell "Source" (exclude_from_sim no) (at 55.88 60.96 0) (size 91.44 6.35) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 2.54 2.54) (thickness 0.3387) (bold yes)) (justify left top)) (uuid "e25e4434-7c60-49e8-b69d-37399d562c77"))
-(table_cell "Voltage" (exclude_from_sim no) (at 147.32 60.96 0) (size 38.1 6.35) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 2.54 2.54) (thickness 0.3387) (bold yes)) (justify left top)) (uuid "14c7ad64-d249-4dfc-bdcd-19ed044f7d8a"))
-(table_cell "Current" (exclude_from_sim no) (at 185.42 60.96 0) (size 100.33 6.35) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 2.54 2.54) (thickness 0.3387) (bold yes)) (justify left top)) (uuid "d6d14a75-6bab-4b53-a124-27d10b8d23d0"))
-(table_cell "Loads" (exclude_from_sim no) (at 285.75 60.96 0) (size 104.14 6.35) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 2.54 2.54) (thickness 0.3387) (bold yes)) (justify left top)) (uuid "9027c178-6532-46f2-9938-7f4100aa396d"))
-(table_cell "V_{Pad}" (exclude_from_sim no) (at 30.48 67.31 0) (size 25.4 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "4689deef-3c9a-4948-b5d9-3b32c3b7e4f0"))
-(table_cell "IKEA charging pad, two contacts" (exclude_from_sim no) (at 55.88 67.31 0) (size 91.44 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "77bdcc43-c629-4ac5-a2e3-0d4c0a328f40"))
-(table_cell "TBD, 5 V assumed" (exclude_from_sim no) (at 147.32 67.31 0) (size 38.1 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "a6febf79-f69a-4126-98d3-ce16717be8f5"))
-(table_cell "40 mA default, 65 mA with Charge-Boost" (exclude_from_sim no) (at 185.42 67.31 0) (size 100.33 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "0e6827cb-c70e-44bf-bbda-2566988e9d7c"))
-(table_cell "Charger" (exclude_from_sim no) (at 285.75 67.31 0) (size 104.14 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "4ca552af-9a71-467d-b02d-b3d04cd0dd5b"))
-(table_cell "V_{Batt}" (exclude_from_sim no) (at 30.48 72.39 0) (size 25.4 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "63bce6ce-9e34-4350-9f10-0e66656964ef"))
-(table_cell "NiMH cell 2/3 AAA, 400 mAh, replaceable" (exclude_from_sim no) (at 55.88 72.39 0) (size 91.44 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "295fc9f7-02a7-4d93-b60e-f170ca1f0300"))
-(table_cell "1.0 V to 1.5 V" (exclude_from_sim no) (at 147.32 72.39 0) (size 38.1 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "555f483d-999c-49d2-9467-100f9c35ffee"))
-(table_cell "Approx. 15 mA with the LEDs on (estimate)" (exclude_from_sim no) (at 185.42 72.39 0) (size 100.33 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "6292517b-4d08-4a95-8af9-eed1ea96d97a"))
-(table_cell "TPS61099" (exclude_from_sim no) (at 285.75 72.39 0) (size 104.14 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "fe9e3e48-6e06-41fd-a592-9a37c5715710"))
-(table_cell "+3V3" (exclude_from_sim no) (at 30.48 77.47 0) (size 25.4 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "a8d94adc-e504-45bd-ad10-41419cff027a"))
-(table_cell "TPS61099 from V_{Batt}" (exclude_from_sim no) (at 55.88 77.47 0) (size 91.44 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "b6ecf96c-d781-4007-bea7-b93d01383ce6"))
-(table_cell "3.3 V" (exclude_from_sim no) (at 147.32 77.47 0) (size 38.1 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "77124970-947d-4e1b-9100-5c3b54baf8c6"))
-(table_cell "Approx. 4 mA average, 25 mA peak (estimate)" (exclude_from_sim no) (at 185.42 77.47 0) (size 100.33 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "ada62be0-2d85-47e6-b234-182e2e770ec3"))
-(table_cell "BL54L15, LEDs" (exclude_from_sim no) (at 285.75 77.47 0) (size 104.14 5.08) (margins 1.4 1.4 1.4 1.4) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905)) (justify left top)) (uuid "de51f0da-b850-494b-965f-d58d88434bf2"))))
-(text_box "DESIGN NOTE:\nThe output of the pad is not measured yet. Fit the 0R bypass (assembly option B) only if the pad limits the current itself (approx. 1.4 V to 1.6 V). With 5 V at the pad, the bypass overcharges the cell." (exclude_from_sim no) (at 30.48 95 0) (size 95 24) (margins 1.4287 1.4287 1.4287 1.4287) (stroke (width 1) (type solid) (color 255 0 0 1)) (fill (type none)) (effects (font (face "Arial") (size 1.905 1.905) (bold yes) (color 255 0 0 1)) (justify left top)) (uuid "2554f6ca-c0c3-4ec9-b609-ccbb934ff3b4"))
-(text_box "DESIGN NOTE:\nThe charge current without firmware is 40 mA (C/10), so an empty cell charges while the module is off. The firmware ends the charge by time and temperature. LEDs off below 1.0 V cell voltage." (exclude_from_sim no) (at 133 95 0) (size 95 24) (margins 1.4287 1.4287 1.4287 1.4287) (stroke (width 1) (type solid) (color 200 200 200 1)) (fill (type none)) (effects (font (face "Arial") (size 1.905 1.905)  (color 0 0 0 1)) (justify left top)) (uuid "cca1b280-43ac-40f2-addb-01315f85c33b"))
-(text_box "Target specifications:" (exclude_from_sim no) (at 329 199.4 0) (size 50 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048) (bold yes) (color 0 0 0 1)) (justify left top)) (uuid "66619daa-bc5b-4eb7-8417-d7a0fbb01a62"))
-(polyline (pts (xy 334 207.4) (xy 405 207.4)) (stroke (width 0.762) (type solid) (color 0 0 0 1)) (fill (type none)) (uuid "a0c7efc5-40e5-4387-b0b3-54274404eb78"))
-(polyline (pts (xy 334 240.4) (xy 405 240.4)) (stroke (width 0.762) (type solid) (color 0 0 0 1)) (fill (type none)) (uuid "ac87ac8b-0a60-4393-a36c-9cdd78be2bed"))
-(text_box "Input voltage:" (exclude_from_sim no) (at 335.28 208.28 0) (size 50 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048) (bold yes) (color 0 0 0 1)) (justify left top)) (uuid "f3a9abf0-1b33-43fb-9acf-553f3607f0c2"))
-(text_box "TBD (5 V)" (exclude_from_sim no) (at 371 208.28 0) (size 34 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048)  (color 0 0 0 1)) (justify left top)) (uuid "5f86225d-8179-4dad-b35e-8b591f5ba875"))
-(text_box "+3V3:" (exclude_from_sim no) (at 335.28 215.9 0) (size 50 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048) (bold yes) (color 0 0 0 1)) (justify left top)) (uuid "5a9f8c06-e9c7-4cbb-9e57-f20c354467cf"))
-(text_box "3.3 V" (exclude_from_sim no) (at 371 215.9 0) (size 34 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048)  (color 0 0 0 1)) (justify left top)) (uuid "96aff0f1-0bc6-4468-8cc6-5648152e0041"))
-(text_box "Runtime:" (exclude_from_sim no) (at 335.28 223.52 0) (size 50 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048) (bold yes) (color 0 0 0 1)) (justify left top)) (uuid "621a63a7-a433-4a89-9605-26417cb8fcd3"))
-(text_box "> 35 h" (exclude_from_sim no) (at 371 223.52 0) (size 34 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048)  (color 0 0 0 1)) (justify left top)) (uuid "6367236e-a091-464d-b99c-e47177a1434f"))
-(text_box "Charge time:" (exclude_from_sim no) (at 335.28 231.14 0) (size 50 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048) (bold yes) (color 0 0 0 1)) (justify left top)) (uuid "2b39380e-4d26-46dd-aa98-ac6d7c068b45"))
-(text_box "< 10 h" (exclude_from_sim no) (at 371 231.14 0) (size 34 7.62) (margins 1.6 1.6 1.6 1.6) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 3.048 3.048)  (color 0 0 0 1)) (justify left top)) (uuid "9604d80d-b73b-420c-9366-fe1b66cd635c"))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e4072e16-76e5-4cb7-b600-1ae14a69f117")
+	(paper "A3")
+	(title_block
+		(title "Power - Topology")
+		(date "2026-12-31")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+	)
+	(lib_symbols)
+	(text_box "Runtime:"
+		(exclude_from_sim no)
+		(at 335.28 223.52 0)
+		(size 50 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0ad690e9-045e-4ee8-8313-3b2a6c959b6d")
+	)
+	(text_box "> 35 h"
+		(exclude_from_sim no)
+		(at 371 223.52 0)
+		(size 34 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "43399b9e-172f-4fdd-b04f-7b79408fd9c0")
+	)
+	(text_box "Target specifications:"
+		(exclude_from_sim no)
+		(at 329 199.4 0)
+		(size 50 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "45510f79-209a-4c60-ba3b-e3a6f894855d")
+	)
+	(text_box "8 h"
+		(exclude_from_sim no)
+		(at 371 231.14 0)
+		(size 34 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "520bbb52-c366-4a8d-b687-ae8061ed3516")
+	)
+	(text_box "+3V3:"
+		(exclude_from_sim no)
+		(at 335.28 215.9 0)
+		(size 50 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "6042bccd-8322-47d2-8cd5-c08b83062a52")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 12.7 12.7 0)
+		(size 394.97 20.32)
+		(margins 5.9999 5.9999 5.9999 5.9999)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "70ce2ef4-d202-475f-8f71-c5c3c41fe639")
+	)
+	(text_box "3.3 V"
+		(exclude_from_sim no)
+		(at 371 215.9 0)
+		(size 34 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "77075beb-c0d9-48f0-95d0-f45c5c022700")
+	)
+	(text_box "Charge time:"
+		(exclude_from_sim no)
+		(at 335.28 231.14 0)
+		(size 50 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "85999edd-f8ae-465e-96ba-f9ee806bb7c4")
+	)
+	(text_box "DESIGN NOTE:\nThe BQ25172 charges with 65 mA and ends the charge by its 8 h timer or by the cell temperature. It works without firmware, so an empty cell charges while the module is off. LED off below 1.0 V cell voltage."
+		(exclude_from_sim no)
+		(at 133 95 0)
+		(size 95 24)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 200 200 200 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.905 1.905)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "a519e91a-bbff-47b6-abb2-18fd531f4e6d")
+	)
+	(text_box "Input voltage:"
+		(exclude_from_sim no)
+		(at 335.28 208.28 0)
+		(size 50 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b36f2bee-9925-4f90-834d-c0b3277ed05d")
+	)
+	(text_box "DESIGN NOTE:\nThe pad supplies 5 V. The BQ25172 needs at least 3.15 V at its input."
+		(exclude_from_sim no)
+		(at 30.48 95 0)
+		(size 95 24)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.905 1.905)
+				(bold yes)
+				(color 255 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "fae6ca2d-f59f-4820-9596-c5822c2aac0c")
+	)
+	(text_box "5 V"
+		(exclude_from_sim no)
+		(at 371 208.28 0)
+		(size 34 7.62)
+		(margins 1.6 1.6 1.6 1.6)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 3.048 3.048)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "fba83c87-6ff8-40b7-9dcb-b22020ce7468")
+	)
+	(polyline
+		(pts
+			(xy 334 207.4) (xy 405 207.4)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "91ec81db-f4bd-4cc8-a313-083d46c8fbcc")
+	)
+	(polyline
+		(pts
+			(xy 334 240.4) (xy 405 240.4)
+		)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(uuid "9c4211ee-e4c4-4650-a2ee-92c092682835")
+	)
+	(table
+		(column_count 5)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 25.4 91.44 38.1 100.33 104.14)
+		(row_heights 6.35 5.08 5.08 5.08)
+		(uuid "0f09215b-ef47-45dc-b833-773922747699")
+		(cells
+			(table_cell "Rail"
+				(exclude_from_sim no)
+				(at 30.48 60.96 0)
+				(size 25.4 6.35)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.3387)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "2987696b-693a-468f-bead-1b700b00451c")
+			)
+			(table_cell "Source"
+				(exclude_from_sim no)
+				(at 55.88 60.96 0)
+				(size 91.44 6.35)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.3387)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "79b7ef6c-6137-4ecc-bc2b-b58b8781f4f5")
+			)
+			(table_cell "Voltage"
+				(exclude_from_sim no)
+				(at 147.32 60.96 0)
+				(size 38.1 6.35)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.3387)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "5e615ce4-0dc4-45a3-bac5-ae439b8b09c5")
+			)
+			(table_cell "Current"
+				(exclude_from_sim no)
+				(at 185.42 60.96 0)
+				(size 100.33 6.35)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.3387)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "f50b3743-2925-41b8-91eb-84a59da0c4d6")
+			)
+			(table_cell "Loads"
+				(exclude_from_sim no)
+				(at 285.75 60.96 0)
+				(size 104.14 6.35)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 2.54 2.54)
+						(thickness 0.3387)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "b0dca632-2da2-4037-93fd-9b9e3fd54eb2")
+			)
+			(table_cell "V_{Pad}"
+				(exclude_from_sim no)
+				(at 30.48 67.31 0)
+				(size 25.4 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "6bcfd6cc-5fa4-4125-860a-fa7eb8c19525")
+			)
+			(table_cell "IKEA charging pad, two contacts"
+				(exclude_from_sim no)
+				(at 55.88 67.31 0)
+				(size 91.44 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "f1dac2d9-aa0a-4923-a19e-b69875e202ab")
+			)
+			(table_cell "5 V, min. 3.15 V"
+				(exclude_from_sim no)
+				(at 147.32 67.31 0)
+				(size 38.1 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "977240e5-0da0-4602-862c-aaecbeda15c2")
+			)
+			(table_cell "Approx. 65 mA (ISET = 4.7 kOhm)"
+				(exclude_from_sim no)
+				(at 185.42 67.31 0)
+				(size 100.33 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "cc675340-0ef9-45c1-9798-5eb988b6cf6f")
+			)
+			(table_cell "BQ25172"
+				(exclude_from_sim no)
+				(at 285.75 67.31 0)
+				(size 104.14 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "9c463012-6e51-445b-b643-24d4defc09a6")
+			)
+			(table_cell "V_{Batt}"
+				(exclude_from_sim no)
+				(at 30.48 72.39 0)
+				(size 25.4 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "0950a544-14ef-4f33-8995-d93c9d5aa28b")
+			)
+			(table_cell "NiMH cell 2/3 AAA, 400 mAh, replaceable"
+				(exclude_from_sim no)
+				(at 55.88 72.39 0)
+				(size 91.44 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "471526f6-4e75-4766-9f42-66286575c7fc")
+			)
+			(table_cell "1.0 V to 1.5 V"
+				(exclude_from_sim no)
+				(at 147.32 72.39 0)
+				(size 38.1 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "78984da6-a4ff-4a10-a95e-d9530390b1ed")
+			)
+			(table_cell "Approx. 15 mA with the LED on (estimate)"
+				(exclude_from_sim no)
+				(at 185.42 72.39 0)
+				(size 100.33 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "3579e18c-1297-4d36-8317-c854afc5d389")
+			)
+			(table_cell "MCP16251"
+				(exclude_from_sim no)
+				(at 285.75 72.39 0)
+				(size 104.14 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "039d6e9b-d977-4df3-a1d2-df486977a081")
+			)
+			(table_cell "+3V3"
+				(exclude_from_sim no)
+				(at 30.48 77.47 0)
+				(size 25.4 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "a556639c-a6f3-47b0-97ea-b291aaa3d940")
+			)
+			(table_cell "MCP16251 from V_{Batt}"
+				(exclude_from_sim no)
+				(at 55.88 77.47 0)
+				(size 91.44 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "bdec499b-77e8-4231-b22e-b17a4dc0662f")
+			)
+			(table_cell "3.3 V"
+				(exclude_from_sim no)
+				(at 147.32 77.47 0)
+				(size 38.1 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "699fe692-d141-482f-b978-22d2e3e4af06")
+			)
+			(table_cell "Approx. 4 mA average, 25 mA peak (estimate)"
+				(exclude_from_sim no)
+				(at 185.42 77.47 0)
+				(size 100.33 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "faf1d548-65a2-4634-9f45-5ebe0aa5a9e7")
+			)
+			(table_cell "BM15C, LED"
+				(exclude_from_sim no)
+				(at 285.75 77.47 0)
+				(size 104.14 5.08)
+				(margins 1.4 1.4 1.4 1.4)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+					)
+					(justify left top)
+				)
+				(uuid "d9016fa8-b990-49af-a85a-c0441947fdf1")
+			)
+		)
+	)
 )

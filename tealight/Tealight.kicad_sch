@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "${PROJECT_NAME}")
-		(date "2025-06-05")
+		(date "2026-12-31")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)

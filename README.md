@@ -16,7 +16,7 @@
 
 ## About
 
-LED tealight with Thread (Ezurio BL54L15 with the nRF54L15) and a replaceable NiMH cell (2/3 AAA, 1.2 V, 400 mAh). The goal is to charge it on the charging pad of the IKEA SKATGÅS tealight set.
+LED tealight with Thread (Fanstel BM15C with the nRF54L15) and a replaceable NiMH cell (2/3 AAA, 1.2 V, 400 mAh). The goal is to charge it on the charging pad of the IKEA SKATGÅS tealight set.
 
 **Status:** Concept. The charging circuit is not final, because the output of the pad and the position of its contacts are not measured yet.
 
@@ -35,7 +35,6 @@ Please check the [wiki](https://github.com/Kampi/Thread-Tealight/wiki) for more 
 ## Directory Breakdown
 
 - **`.github`**: GitHub related files
-- **`.gitlab`**: GitLab related files
 - **`.gitignore`**: Ignored files list
 - **`3d-print`**: Project related files for 3D printer
 - **`cad`**: Project related CAD files

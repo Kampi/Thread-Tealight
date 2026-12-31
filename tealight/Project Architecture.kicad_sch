@@ -1,22 +1,575 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "07236397-3ba4-47af-9809-3faac3a2aa49") (paper "A3") (title_block (title "Project Architecture") (date "2026-12-31") (rev "${REVISION}") (company "${COMPANY}")) (lib_symbols)
-(text_box "[${#}] ${TITLE}" (exclude_from_sim no) (at 12.7 12.7 0) (size 394.97 20.32) (margins 5.9999 5.9999 5.9999 5.9999) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 8 8) (thickness 1.2) (bold yes) (color 162 22 34 1))) (uuid "e4b91412-f5e2-4a42-a45e-de1c897a2bda"))
-(sheet (at 111.76 63.5) (size 36.83 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 255 200 0 0.5)) (uuid "b876f798-89e2-47b5-9120-424f09d6405f") (property "Sheetname" "Charger" (at 111.76 62.47 0) (effects (font (size 1.905 1.905) (bold yes)) (justify left bottom))) (property "Sheetfile" "Charger.kicad_sch" (at 111.76 89.48 0) (effects (font (face "Arial") (size 1.27 1.27)) (justify left top))) (pin "V_{Batt}" output (at 111.76 68.58 180) (uuid "5318a058-ec94-481f-b2a6-6d03b83c1626") (effects (font (size 1.27 1.27)) (justify left))) (pin "Charge-Boost" input (at 148.59 68.58 0) (uuid "e9c0c8f7-5382-4b48-9280-0b5e08a17613") (effects (font (size 1.27 1.27)) (justify right))) (pin "Charge-Disable" input (at 148.59 71.12 0) (uuid "66236dde-f628-403d-a48a-786f0585e00c") (effects (font (size 1.27 1.27)) (justify right))) (pin "Pad-Sense" output (at 148.59 73.66 0) (uuid "b997e2ce-62f1-4125-b8e1-42a6b0e9864c") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "Tealight" (path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e" (page "6")))))
-(text "Page 6" (exclude_from_sim no) (at 147.59 87.9 0) (effects (font (size 2.54 2.54) (bold yes) (color 100 70 50 1)) (justify right bottom) (href "#6")) (uuid "ce4f6856-0732-4491-8765-78a7fd770094"))
-(sheet (at 111.76 104.14) (size 36.83 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 128 255 128 0.5)) (uuid "864d7e34-52bd-4369-b9f0-3dc3c7454447") (property "Sheetname" "Power" (at 111.76 103.11 0) (effects (font (size 1.905 1.905) (bold yes)) (justify left bottom))) (property "Sheetfile" "Power.kicad_sch" (at 111.76 130.12 0) (effects (font (face "Arial") (size 1.27 1.27)) (justify left top))) (pin "V_{Batt}" input (at 111.76 109.22 180) (uuid "9fbb74ed-5d4d-46f0-8405-f991d712c289") (effects (font (size 1.27 1.27)) (justify left))) (pin "Battery-Sense" output (at 148.59 109.22 0) (uuid "cb69b6ee-29a1-402a-928b-e8acfb301906") (effects (font (size 1.27 1.27)) (justify right))) (pin "NTC-Sense" output (at 148.59 111.76 0) (uuid "cacddf3a-a10f-47f7-876a-72b8246a12ad") (effects (font (size 1.27 1.27)) (justify right))) (pin "NTC-Bias" input (at 148.59 114.3 0) (uuid "b71c93f3-ae6e-4d7d-8c5c-667847b466bc") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "Tealight" (path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e" (page "7")))))
-(text "Page 7" (exclude_from_sim no) (at 147.59 128.54 0) (effects (font (size 2.54 2.54) (bold yes) (color 20 60 40 1)) (justify right bottom) (href "#7")) (uuid "6b8770b4-3a2e-4add-a1b7-6085024fcf71"))
-(sheet (at 186.69 63.5) (size 49.53 66.04) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 72 148 255 0.5)) (uuid "60abb3a0-a5f8-4a9a-a771-7a3dc51e1961") (property "Sheetname" "MCU" (at 186.69 62.47 0) (effects (font (size 1.905 1.905) (bold yes)) (justify left bottom))) (property "Sheetfile" "MCU.kicad_sch" (at 186.69 130.12 0) (effects (font (face "Arial") (size 1.27 1.27)) (justify left top))) (pin "Charge-Boost" output (at 186.69 68.58 180) (uuid "9288852f-dc1e-451e-b1f6-1c135d59995b") (effects (font (size 1.27 1.27)) (justify left))) (pin "Charge-Disable" output (at 186.69 71.12 180) (uuid "82047ad9-ee2f-4920-9802-d44b7ce1114a") (effects (font (size 1.27 1.27)) (justify left))) (pin "Pad-Sense" input (at 186.69 73.66 180) (uuid "a20b5dcf-3899-4dcc-9c43-4e60c9403e39") (effects (font (size 1.27 1.27)) (justify left))) (pin "Battery-Sense" input (at 186.69 109.22 180) (uuid "3cd8538e-0190-400a-b752-542b74039f38") (effects (font (size 1.27 1.27)) (justify left))) (pin "NTC-Sense" input (at 186.69 111.76 180) (uuid "cc2bafa3-8b11-4d5e-b4b6-7826fc98b841") (effects (font (size 1.27 1.27)) (justify left))) (pin "NTC-Bias" output (at 186.69 114.3 180) (uuid "a36b20d0-528a-45c8-9e97-db1140d44e68") (effects (font (size 1.27 1.27)) (justify left))) (pin "LED-1" output (at 236.22 68.58 0) (uuid "d6241c9e-5dd5-434c-95c8-fa977a87dc81") (effects (font (size 1.27 1.27)) (justify right))) (pin "LED-2" output (at 236.22 71.12 0) (uuid "2d2bc140-0e27-45e3-8713-1dfd7ad25c8f") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "Tealight" (path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e" (page "8")))))
-(text "Page 8" (exclude_from_sim no) (at 235.22 128.54000000000002 0) (effects (font (size 2.54 2.54) (bold yes) (color 20 40 80 1)) (justify right bottom) (href "#8")) (uuid "f7acdc17-658c-4507-9a37-9313747141a2"))
-(sheet (at 274.32 63.5) (size 36.83 25.4) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 255 128 0 0.5)) (uuid "d9e28714-903d-4db4-9a7d-4ad96c762923") (property "Sheetname" "Light" (at 274.32 62.47 0) (effects (font (size 1.905 1.905) (bold yes)) (justify left bottom))) (property "Sheetfile" "Light.kicad_sch" (at 274.32 89.48 0) (effects (font (face "Arial") (size 1.27 1.27)) (justify left top))) (pin "LED-1" input (at 274.32 68.58 180) (uuid "4efbe204-b04e-45df-89aa-395bf4a4b3ad") (effects (font (size 1.27 1.27)) (justify left))) (pin "LED-2" input (at 274.32 71.12 180) (uuid "ac7ab0bf-a6da-4c39-88fb-3805bab8df1f") (effects (font (size 1.27 1.27)) (justify left))) (instances (project "Tealight" (path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e" (page "9")))))
-(text "Page 9" (exclude_from_sim no) (at 310.15 87.9 0) (effects (font (size 2.54 2.54) (bold yes) (color 100 50 20 1)) (justify right bottom) (href "#9")) (uuid "ca57db16-8bc2-4ad0-bcf6-9089aa97f6cf"))
-(wire (pts (xy 148.59 68.58) (xy 186.69 68.58)) (stroke (width 0) (type default)) (uuid "f97bbcf1-2ee2-4b62-a0a7-810581bbf7c4"))
-(wire (pts (xy 148.59 71.12) (xy 186.69 71.12)) (stroke (width 0) (type default)) (uuid "c2149791-b6b2-4778-9c1c-095da2d1d611"))
-(wire (pts (xy 148.59 73.66) (xy 186.69 73.66)) (stroke (width 0) (type default)) (uuid "9af369c3-9e1c-418c-86c8-21cab8baa4f3"))
-(wire (pts (xy 148.59 109.22) (xy 186.69 109.22)) (stroke (width 0) (type default)) (uuid "acb60cc8-127d-435d-babd-e6ceb2008aa1"))
-(wire (pts (xy 148.59 111.76) (xy 186.69 111.76)) (stroke (width 0) (type default)) (uuid "e1d00509-1211-4dcc-847d-47c4552c3894"))
-(wire (pts (xy 148.59 114.3) (xy 186.69 114.3)) (stroke (width 0) (type default)) (uuid "649094cd-06f7-4812-ab14-f52205094b75"))
-(wire (pts (xy 236.22 68.58) (xy 274.32 68.58)) (stroke (width 0) (type default)) (uuid "fc212587-d20c-49c2-9388-d065281ffed8"))
-(wire (pts (xy 236.22 71.12) (xy 274.32 71.12)) (stroke (width 0) (type default)) (uuid "63829fd4-60d8-47bc-8b5e-1bcbb3f47658"))
-(wire (pts (xy 111.76 68.58) (xy 104.14 68.58)) (stroke (width 0) (type default)) (uuid "f926c153-c0c3-4e78-9c7e-508d9305155c"))
-(wire (pts (xy 104.14 68.58) (xy 104.14 109.22)) (stroke (width 0) (type default)) (uuid "32be81bd-ab28-4418-a9a4-5689876823d8"))
-(wire (pts (xy 104.14 109.22) (xy 111.76 109.22)) (stroke (width 0) (type default)) (uuid "c8423f89-5690-444a-ae09-522e0edce1bc"))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "07236397-3ba4-47af-9809-3faac3a2aa49")
+	(paper "A3")
+	(title_block
+		(title "Project Architecture")
+		(date "2026-12-31")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+	)
+	(lib_symbols)
+	(text "Page 6"
+		(exclude_from_sim no)
+		(at 161.56 124.73 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+				(color 100 70 50 1)
+			)
+			(justify right bottom)
+			(href "#6")
+		)
+		(uuid "09f4824b-6277-4264-a392-0627e4212f5b")
+	)
+	(text "Page 9"
+		(exclude_from_sim no)
+		(at 324.12 124.73 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+				(color 100 50 20 1)
+			)
+			(justify right bottom)
+			(href "#9")
+		)
+		(uuid "917c54e9-ed34-4453-97df-5cb11ebd97ba")
+	)
+	(text "Page 8"
+		(exclude_from_sim no)
+		(at 249.19 165.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+				(color 20 40 80 1)
+			)
+			(justify right bottom)
+			(href "#8")
+		)
+		(uuid "c0d16e35-aaee-4153-95d9-4a310d307c36")
+	)
+	(text "Page 7"
+		(exclude_from_sim no)
+		(at 161.56 165.37 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+				(color 20 60 40 1)
+			)
+			(justify right bottom)
+			(href "#7")
+		)
+		(uuid "fe3a9d4a-ef93-4ef3-a8ac-b5850a7e4f0f")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 12.7 12.7 0)
+		(size 394.97 20.32)
+		(margins 5.9999 5.9999 5.9999 5.9999)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "ad6a07af-2c33-4c3d-a16b-8ec2c5a96ab6")
+	)
+	(wire
+		(pts
+			(xy 250.19 107.95) (xy 288.29 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0defce8b-d71b-4730-ab5c-3814d6d52233")
+	)
+	(wire
+		(pts
+			(xy 118.11 146.05) (xy 125.73 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2987cbb8-726c-4cfa-a749-dc5d4d7c3e90")
+	)
+	(wire
+		(pts
+			(xy 250.19 110.49) (xy 288.29 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32385d5b-0f3c-49da-bdb6-78f31301c201")
+	)
+	(wire
+		(pts
+			(xy 162.56 105.41) (xy 200.66 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6994224e-3205-411c-aa5b-8fac3d5219ba")
+	)
+	(wire
+		(pts
+			(xy 118.11 105.41) (xy 118.11 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d5d8c76-9f94-456e-a2ce-29b64b5a3914")
+	)
+	(wire
+		(pts
+			(xy 162.56 148.59) (xy 200.66 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ee69cb6-134d-44fd-ad8f-723e5acac761")
+	)
+	(wire
+		(pts
+			(xy 162.56 107.95) (xy 200.66 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9362b5f0-4808-4ab4-89f0-a94ffb040dc1")
+	)
+	(wire
+		(pts
+			(xy 162.56 110.49) (xy 200.66 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99c3f69d-5473-4543-a655-65df4e8116f5")
+	)
+	(wire
+		(pts
+			(xy 125.73 105.41) (xy 118.11 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c39a4de-f482-437e-98f1-6dcbeda8de8e")
+	)
+	(wire
+		(pts
+			(xy 162.56 146.05) (xy 200.66 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc52a1fb-5887-4a5a-9086-94ed6215f520")
+	)
+	(wire
+		(pts
+			(xy 250.19 105.41) (xy 288.29 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5e11eb1-eeb9-4fc8-9f33-5645317e1f12")
+	)
+	(sheet
+		(at 200.66 100.33)
+		(size 49.53 66.04)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 72 148 255 0.5)
+		)
+		(uuid "60abb3a0-a5f8-4a9a-a771-7a3dc51e1961")
+		(property "Sheetname" "MCU"
+			(at 200.66 99.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 200.66 166.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Charge-Disable" output
+			(at 200.66 105.41 180)
+			(uuid "6ec82447-96eb-4149-8688-5d425962c9e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{Charge-Status}" input
+			(at 200.66 107.95 180)
+			(uuid "d7232fdf-beca-45ec-9d54-2f82646e1200")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Pad-Sense" input
+			(at 200.66 110.49 180)
+			(uuid "40e52bb5-2544-47f5-ac20-cdc305ef687f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Battery-Sense" input
+			(at 200.66 146.05 180)
+			(uuid "4e9a81c4-7707-4f15-93d1-a68888e70f8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED-R" output
+			(at 250.19 105.41 0)
+			(uuid "edf88ae0-ffa4-4bf7-9e2e-94aadb14ce11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED-G" output
+			(at 250.19 107.95 0)
+			(uuid "b978af21-68dc-429e-b9ed-2250bebec5b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED-B" output
+			(at 250.19 110.49 0)
+			(uuid "58305952-1b72-4267-be5c-0a963e1ded93")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Battery-Enable" output
+			(at 200.66 148.59 180)
+			(uuid "217b3a2d-c5f5-4aa8-ace4-3e0eb006d12d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Tealight"
+				(path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125.73 140.97)
+		(size 36.83 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 128 255 128 0.5)
+		)
+		(uuid "864d7e34-52bd-4369-b9f0-3dc3c7454447")
+		(property "Sheetname" "Power"
+			(at 125.73 139.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 125.73 166.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V_{Batt}" input
+			(at 125.73 146.05 180)
+			(uuid "ab3517f4-e1a7-48b1-bb44-79eeb4d4c531")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Battery-Sense" output
+			(at 162.56 146.05 0)
+			(uuid "8722412c-de82-4e7b-862f-54bdd2691e16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Battery-Enable" input
+			(at 162.56 148.59 0)
+			(uuid "5c080bf4-37ac-4f95-aca9-f85398255bf3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Tealight"
+				(path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125.73 100.33)
+		(size 36.83 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 200 0 0.5)
+		)
+		(uuid "b876f798-89e2-47b5-9120-424f09d6405f")
+		(property "Sheetname" "Charger"
+			(at 125.73 99.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Charger.kicad_sch"
+			(at 125.73 126.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V_{Batt}" output
+			(at 125.73 105.41 180)
+			(uuid "040b3faf-2540-4f02-8093-574ae474a9b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Charge-Disable" input
+			(at 162.56 105.41 0)
+			(uuid "0d4c2eac-e544-4ff6-83fd-1e66751d8a23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{Charge-Status}" output
+			(at 162.56 107.95 0)
+			(uuid "ea753430-3a5a-4e37-b8f7-b50fddc8bc37")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Pad-Sense" output
+			(at 162.56 110.49 0)
+			(uuid "3679371d-7d5e-48f5-bfbf-1e2d9b9fc862")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Tealight"
+				(path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 288.29 100.33)
+		(size 36.83 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 128 0 0.5)
+		)
+		(uuid "d9e28714-903d-4db4-9a7d-4ad96c762923")
+		(property "Sheetname" "Light"
+			(at 288.29 99.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.905 1.905)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Light.kicad_sch"
+			(at 288.29 126.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Arial")
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED-R" input
+			(at 288.29 105.41 180)
+			(uuid "c91165ea-ee4a-4509-a828-01eadab0a569")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED-G" input
+			(at 288.29 107.95 180)
+			(uuid "1612adba-45bc-49cd-9603-cbaa1c9935b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED-B" input
+			(at 288.29 110.49 180)
+			(uuid "f4be6218-ecdd-4d2e-bd14-1dbf689c3017")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Tealight"
+				(path "/d5742f03-3b1a-42e5-a384-018bd4b919aa/c5103ceb-5325-4a84-a025-9638a412984e"
+					(page "9")
+				)
+			)
+		)
+	)
 )

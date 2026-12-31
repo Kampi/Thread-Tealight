@@ -1,53 +1,798 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "e4072e16-76e5-4cb7-b600-1ae14a69f117") (paper "A3") (title_block (title "Interface - Tree") (date "2026-12-31") (rev "${REVISION}") (company "${COMPANY}")) (lib_symbols)
-(text_box "[${#}] ${TITLE}" (exclude_from_sim no) (at 12.7 12.7 0) (size 394.97 20.32) (margins 5.9999 5.9999 5.9999 5.9999) (stroke (width -0.0001) (type default)) (fill (type none)) (effects (font (face "Times New Roman") (size 8 8) (thickness 1.2) (bold yes) (color 162 22 34 1))) (uuid "08d5b8d2-95d1-4a2c-8d1c-19ebf9a595f1"))
-(table (column_count 2) (border (external yes) (header yes) (stroke (width 0) (type solid))) (separators (rows yes) (cols yes) (stroke (width 0) (type solid))) (column_widths 35.56 45.72) (row_heights 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81) (uuid "7b314eaf-96d1-48de-b04c-32fd23c9dc79") (cells
-(table_cell "Netname" (exclude_from_sim no) (at 13.97 58.42 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905) (thickness 0.254) (bold yes)) (justify left top)) (uuid "2c18cd99-c937-41dd-a8a0-5dca42ebc706"))
-(table_cell "BL54L15 Pin" (exclude_from_sim no) (at 49.53 58.42 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905) (thickness 0.254) (bold yes)) (justify left top)) (uuid "42f1a5a2-b405-4d0e-8a32-6ce53dc17f11"))
-(table_cell "LED-1" (exclude_from_sim no) (at 13.97 62.23 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "8bd33c08-df3d-4563-a2b8-9598a7d5c3fe"))
-(table_cell "30 (P1.08)" (exclude_from_sim no) (at 49.53 62.23 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "fb03d602-3e98-48b9-b7a7-c3e470165de7"))
-(table_cell "LED-2" (exclude_from_sim no) (at 13.97 66.04 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "1bb72313-f9d0-4874-bfc2-ffd80112fa38"))
-(table_cell "28 (P1.10)" (exclude_from_sim no) (at 49.53 66.04 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "b380eef5-d02e-40d9-a98b-06b1dbda3b6f"))
-(table_cell "NTC-Bias" (exclude_from_sim no) (at 13.97 69.85 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "6bbb1023-9135-4ed6-9d58-d1ba39a43196"))
-(table_cell "29 (P1.09)" (exclude_from_sim no) (at 49.53 69.85 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "8e7b0e1d-ce19-418d-a8cb-ac96f9cdd0cb"))
-(table_cell "Battery-Sense" (exclude_from_sim no) (at 13.97 73.66 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "630ccf81-3802-405d-b267-e66fcc2551b3"))
-(table_cell "34 (P1.12/AIN5)" (exclude_from_sim no) (at 49.53 73.66 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "be0412c9-824e-4c84-8206-8ea654b8af4a"))
-(table_cell "NTC-Sense" (exclude_from_sim no) (at 13.97 77.47 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "7ab551d5-58cc-4736-a938-80795d376c0f"))
-(table_cell "33 (P1.13/AIN6)" (exclude_from_sim no) (at 49.53 77.47 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "6fb9972b-fd51-449f-954d-0e3bcf99cb7d"))
-(table_cell "Pad-Sense" (exclude_from_sim no) (at 13.97 81.28 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "7cf0c2b0-f88c-46ff-910b-fd0577f5f3fe"))
-(table_cell "32 (P1.14/AIN7)" (exclude_from_sim no) (at 49.53 81.28 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "834cc500-1a6d-45e5-b8eb-5a4a4a2e323e"))
-(table_cell "Console-TxD" (exclude_from_sim no) (at 13.97 85.09 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "336340c1-b5d7-4b4e-9f81-72ae06c00ec3"))
-(table_cell "17 (P0.00)" (exclude_from_sim no) (at 49.53 85.09 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "39da8303-145f-4832-bf9f-ad01777e6917"))
-(table_cell "Console-RxD" (exclude_from_sim no) (at 13.97 88.9 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "c47270e5-e601-42ce-baba-0d3eaca9a22a"))
-(table_cell "18 (P0.01)" (exclude_from_sim no) (at 49.53 88.9 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "38f3a61a-6e3c-42c7-88cc-ca776d5946da"))
-(table_cell "Charge-Boost" (exclude_from_sim no) (at 13.97 92.71 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "ee96a062-7368-4e53-8f2d-35fe66bb84c8"))
-(table_cell "19 (P0.02)" (exclude_from_sim no) (at 49.53 92.71 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "563146d0-385b-4ebb-8155-d3dacd6cd9e4"))
-(table_cell "Charge-Disable" (exclude_from_sim no) (at 13.97 96.52 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "46499566-3d6c-4ccb-b667-70be41aa0415"))
-(table_cell "36 (P0.03)" (exclude_from_sim no) (at 49.53 96.52 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "0edfd7d7-b655-4858-b9c2-cc544ae8cd88"))
-(table_cell "~{Button}" (exclude_from_sim no) (at 13.97 100.33 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "7322fa8d-4d83-49be-9ae7-9e051ec46a9c"))
-(table_cell "31 (P0.04)" (exclude_from_sim no) (at 49.53 100.33 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "8f8bd52a-31f0-4d43-a67a-09ef49cd0889"))
-(table_cell "XTAL-32K" (exclude_from_sim no) (at 13.97 104.14 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "798c5b04-43c0-4cee-99e2-b29f1f11fcfe"))
-(table_cell "25 (P1.00), 24 (P1.01)" (exclude_from_sim no) (at 49.53 104.14 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "4b0a74a8-6508-4a1d-ac1d-1de8421059ca"))
-(table_cell "SWDIO" (exclude_from_sim no) (at 13.97 107.95 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "3dfcf032-133a-4bf2-a02d-1c934c4d2d79"))
-(table_cell "5" (exclude_from_sim no) (at 49.53 107.95 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "a7fb2a66-8aaa-41ac-8b90-cc5e88b70c25"))
-(table_cell "SWDCLK" (exclude_from_sim no) (at 13.97 111.76 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "b25ef067-a4d3-4af7-91d8-4c577be84cee"))
-(table_cell "6" (exclude_from_sim no) (at 49.53 111.76 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "eb9901c8-dc78-4568-b216-fdcc5c0eb32f"))
-(table_cell "~{RESET}" (exclude_from_sim no) (at 13.97 115.57 0) (size 35.56 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "ec2939b9-be99-480a-8e61-e287095b3f3b"))
-(table_cell "7" (exclude_from_sim no) (at 49.53 115.57 0) (size 45.72 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "011cf2fc-6c73-479a-a5b0-d585de96be90"))))
-(table (column_count 2) (border (external yes) (header yes) (stroke (width 0) (type solid))) (separators (rows yes) (cols yes) (stroke (width 0) (type solid))) (column_widths 27.94 83.82) (row_heights 3.81 3.81 3.81 3.81 3.81 3.81 3.81) (uuid "4bb70be9-d50f-4749-bbe5-06cfd8340f6e") (cells
-(table_cell "Interface" (exclude_from_sim no) (at 110.49 58.42 0) (size 27.94 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905) (thickness 0.254) (bold yes)) (justify left top)) (uuid "c89d05bc-735b-4e49-a1a5-234a4355171c"))
-(table_cell "Description" (exclude_from_sim no) (at 138.43 58.42 0) (size 83.82 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.905 1.905) (thickness 0.254) (bold yes)) (justify left top)) (uuid "cb4d1228-0694-4c5e-9aad-adddab4f1ef8"))
-(table_cell "PWM20" (exclude_from_sim no) (at 110.49 62.23 0) (size 27.94 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "8ed630a4-c557-43fb-86a6-c915654cc54f"))
-(table_cell "LED-1, LED-2 (PWM is only available on port 1)" (exclude_from_sim no) (at 138.43 62.23 0) (size 83.82 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "d279565b-78c6-425c-b287-7d34f13e8f9e"))
-(table_cell "SAADC" (exclude_from_sim no) (at 110.49 66.04 0) (size 27.94 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "a1324bb6-8104-4958-936a-b11fa7fd6034"))
-(table_cell "Battery-Sense, NTC-Sense, Pad-Sense" (exclude_from_sim no) (at 138.43 66.04 0) (size 83.82 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "7e914c97-379a-4884-a617-6082f0f73ec9"))
-(table_cell "UARTE30" (exclude_from_sim no) (at 110.49 69.85 0) (size 27.94 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "a72eea9b-1da7-4d2f-b3be-001f977065c6"))
-(table_cell "Console" (exclude_from_sim no) (at 138.43 69.85 0) (size 83.82 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "45c7f210-aeb0-4fe6-8945-29ac1f7359e4"))
-(table_cell "IEEE 802.15.4" (exclude_from_sim no) (at 110.49 73.66 0) (size 27.94 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "eede5be0-5083-437b-9df5-0b661a5e1599"))
-(table_cell "Thread, sleepy end device" (exclude_from_sim no) (at 138.43 73.66 0) (size 83.82 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "3031eb3d-c2b0-4e86-81fa-6560932a4d2b"))
-(table_cell "Bluetooth LE" (exclude_from_sim no) (at 110.49 77.47 0) (size 27.94 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "8ded5f39-63cd-42d3-9657-6c366771ccee"))
-(table_cell "Matter commissioning" (exclude_from_sim no) (at 138.43 77.47 0) (size 83.82 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "37fe9847-33c0-4a78-85d5-2150e5667966"))
-(table_cell "SWD" (exclude_from_sim no) (at 110.49 81.28 0) (size 27.94 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "da63b250-a1ef-485b-9e82-df784579b250"))
-(table_cell "Programming and debugging" (exclude_from_sim no) (at 138.43 81.28 0) (size 83.82 3.81) (margins 0.9525 0.9525 0.9525 0.9525) (span 1 1) (fill (type none)) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "5e346030-a268-4479-877a-b31ad6eca48a"))))
-(text_box "DESIGN NOTE:\nnRF54L15 errata 100: P1.04 to P1.07 and P1.11 to P1.14 might be shorted together, and P1.09 / P1.10 to ground, for up to 10 µs after power-on reset. Use series resistors on all sense inputs. The charge control is on port 0 for this reason." (exclude_from_sim no) (at 110.49 98 0) (size 111.76 22) (margins 1.4287 1.4287 1.4287 1.4287) (stroke (width 1) (type solid) (color 255 165 0 1)) (fill (type none)) (effects (font (face "Arial") (size 1.905 1.905)  (color 0 0 0 1)) (justify left top)) (uuid "2c53b31f-4a0f-4894-a117-7517aca50727"))
-(text_box "DESIGN NOTE:\nPreliminary pin assignment. Check it against the datasheet before the layout." (exclude_from_sim no) (at 110.49 125 0) (size 111.76 13) (margins 1.4287 1.4287 1.4287 1.4287) (stroke (width 1) (type solid) (color 200 200 200 1)) (fill (type none)) (effects (font (face "Arial") (size 1.905 1.905)  (color 0 0 0 1)) (justify left top)) (uuid "fdf5fe40-47e5-4bfa-81a9-8c86a7c3e8f2"))
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e4072e16-76e5-4cb7-b600-1ae14a69f117")
+	(paper "A3")
+	(title_block
+		(title "Interface - Tree")
+		(date "2026-12-31")
+		(rev "${REVISION}")
+		(company "${COMPANY}")
+	)
+	(lib_symbols)
+	(text_box "DESIGN NOTE:\nnRF54L15 errata 100: P1.04 to P1.07 and P1.11 to P1.14 might be shorted together, and P1.09 / P1.10 to ground, for up to 10 µs after power-on reset. Use series resistors on all sense inputs. The charge control is on port 0 for this reason."
+		(exclude_from_sim no)
+		(at 110.49 98 0)
+		(size 111.76 22)
+		(margins 1.4287 1.4287 1.4287 1.4287)
+		(stroke
+			(width 1)
+			(type solid)
+			(color 255 165 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.905 1.905)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "375025db-9cbf-4d7e-ad7a-fc258b12968d")
+	)
+	(text_box "[${#}] ${TITLE}"
+		(exclude_from_sim no)
+		(at 12.7 12.7 0)
+		(size 394.97 20.32)
+		(margins 5.9999 5.9999 5.9999 5.9999)
+		(stroke
+			(width -0.0001)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Times New Roman")
+				(size 8 8)
+				(thickness 1.2)
+				(bold yes)
+				(color 162 22 34 1)
+			)
+		)
+		(uuid "f3e8cef4-861b-4ec2-8d79-18f21ce89b5f")
+	)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 35.56 45.72)
+		(row_heights 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81 3.81
+			3.81 3.81
+		)
+		(uuid "624bd3c5-3d7b-41f4-910c-0ccbc4ff8071")
+		(cells
+			(table_cell "Netname"
+				(exclude_from_sim no)
+				(at 13.97 58.42 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "08cd7415-21da-4961-9a8f-ad0f84539761")
+			)
+			(table_cell "BM15C Pin"
+				(exclude_from_sim no)
+				(at 49.53 58.42 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "419909da-bfd7-45b6-9c58-59884251e346")
+			)
+			(table_cell "LED-R"
+				(exclude_from_sim no)
+				(at 13.97 62.23 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "95fc4494-f775-4252-a725-470aa80643d5")
+			)
+			(table_cell "G8 (P1.08)"
+				(exclude_from_sim no)
+				(at 49.53 62.23 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "8208fc75-b9ff-475a-97f6-a04c4ffd3021")
+			)
+			(table_cell "LED-G"
+				(exclude_from_sim no)
+				(at 13.97 66.04 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "253ba40c-bf2b-4265-b069-6cbcde07d4a4")
+			)
+			(table_cell "A3 (P1.09)"
+				(exclude_from_sim no)
+				(at 49.53 66.04 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "f9549b9b-ef50-4bc7-81a8-495126106a1d")
+			)
+			(table_cell "LED-B"
+				(exclude_from_sim no)
+				(at 13.97 69.85 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "fc88078d-b37b-40cd-82c1-f74f739f9880")
+			)
+			(table_cell "B2 (P1.10)"
+				(exclude_from_sim no)
+				(at 49.53 69.85 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "9c553e67-314a-4201-a8aa-ba92b8d66353")
+			)
+			(table_cell "Battery-Sense"
+				(exclude_from_sim no)
+				(at 13.97 73.66 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "2a97512a-2eb6-4fe3-a705-d2ed8917e798")
+			)
+			(table_cell "B4 (P1.12/AIN5)"
+				(exclude_from_sim no)
+				(at 49.53 73.66 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "5449bc06-f908-4eba-8fa6-c6fbc889934d")
+			)
+			(table_cell "Battery-Enable"
+				(exclude_from_sim no)
+				(at 13.97 77.47 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "f016aa2a-c2e9-4ea7-a3cc-6b340760945f")
+			)
+			(table_cell "K8 (P2.05)"
+				(exclude_from_sim no)
+				(at 49.53 77.47 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "2d234f43-4b08-4847-bb3d-1d83421b1f50")
+			)
+			(table_cell "Pad-Sense"
+				(exclude_from_sim no)
+				(at 13.97 81.28 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "e1b5f189-cf3a-4cb1-9203-fa1c05211e01")
+			)
+			(table_cell "B6 (P1.14/AIN7)"
+				(exclude_from_sim no)
+				(at 49.53 81.28 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "d8b811b3-d0f2-43d2-be6c-c54cd44a08e7")
+			)
+			(table_cell "~{Charge-Status}"
+				(exclude_from_sim no)
+				(at 13.97 85.09 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "92e1473f-2bb4-4843-9779-2df0b3fc2600")
+			)
+			(table_cell "E9 (P1.04/AIN0)"
+				(exclude_from_sim no)
+				(at 49.53 85.09 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "a217aff2-7669-4a2e-9511-853baf09a4bb")
+			)
+			(table_cell "Charge-Disable"
+				(exclude_from_sim no)
+				(at 13.97 88.9 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "96eeee27-1e53-478c-a7a8-cb787fb1b9eb")
+			)
+			(table_cell "J2 (P0.03)"
+				(exclude_from_sim no)
+				(at 49.53 88.9 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "2bb4be91-b09a-4883-8959-a31845e6ff80")
+			)
+			(table_cell "~{Button}"
+				(exclude_from_sim no)
+				(at 13.97 92.71 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "c4b1d0ce-6d02-461a-b0c0-56aa77c4a915")
+			)
+			(table_cell "J4 (P0.00)"
+				(exclude_from_sim no)
+				(at 49.53 92.71 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "daae1a7d-9dc5-42a0-a098-e3552b159ada")
+			)
+			(table_cell "XTAL-32K"
+				(exclude_from_sim no)
+				(at 13.97 96.52 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "7d730dc8-d1e0-41ad-ba45-93f59567ae75")
+			)
+			(table_cell "D8 (P1.00), C9 (P1.01)"
+				(exclude_from_sim no)
+				(at 49.53 96.52 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "125da44e-9731-420c-8096-5d68488726b8")
+			)
+			(table_cell "SWDIO"
+				(exclude_from_sim no)
+				(at 13.97 100.33 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "1ccd99bd-1368-4a02-a8bc-f86a6d0df44e")
+			)
+			(table_cell "J3"
+				(exclude_from_sim no)
+				(at 49.53 100.33 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "67dd0c85-4ec3-49fc-b94d-d09b15b6b78b")
+			)
+			(table_cell "SWDCLK"
+				(exclude_from_sim no)
+				(at 13.97 104.14 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "a442f4b2-52ec-421f-b31d-3b6ed8275149")
+			)
+			(table_cell "K3"
+				(exclude_from_sim no)
+				(at 49.53 104.14 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "0589d689-67d0-407f-a119-4e93be276b97")
+			)
+			(table_cell "~{RESET}"
+				(exclude_from_sim no)
+				(at 13.97 107.95 0)
+				(size 35.56 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "b73b1793-2386-493d-9353-577c5b1e4a22")
+			)
+			(table_cell "G2"
+				(exclude_from_sim no)
+				(at 49.53 107.95 0)
+				(size 45.72 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "b0014b2e-c3ce-4028-bc9d-b2fcbfa1e11e")
+			)
+		)
+	)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 27.94 83.82)
+		(row_heights 3.81 3.81 3.81 3.81 3.81 3.81)
+		(uuid "e0c3df08-5807-4638-b895-73f8d8d2a0ac")
+		(cells
+			(table_cell "Interface"
+				(exclude_from_sim no)
+				(at 110.49 58.42 0)
+				(size 27.94 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "e3987f73-6b96-4ed5-80f2-46ab2b4ed826")
+			)
+			(table_cell "Description"
+				(exclude_from_sim no)
+				(at 138.43 58.42 0)
+				(size 83.82 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.905 1.905)
+						(thickness 0.254)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "90c5f365-d90a-46fd-b4b6-48ea5a663443")
+			)
+			(table_cell "PWM20"
+				(exclude_from_sim no)
+				(at 110.49 62.23 0)
+				(size 27.94 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "219afa28-5b9a-4f60-98f0-53379809f30b")
+			)
+			(table_cell "LED-R, LED-G, LED-B (PWM is only on port 1)"
+				(exclude_from_sim no)
+				(at 138.43 62.23 0)
+				(size 83.82 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "f75a26ce-a46f-4013-899d-46cd8d7f9319")
+			)
+			(table_cell "SAADC"
+				(exclude_from_sim no)
+				(at 110.49 66.04 0)
+				(size 27.94 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "d3af8157-94bc-4f3e-b961-444a420f88e9")
+			)
+			(table_cell "Battery-Sense, Pad-Sense"
+				(exclude_from_sim no)
+				(at 138.43 66.04 0)
+				(size 83.82 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "eec7b743-397f-4663-95b6-d1977bcb5985")
+			)
+			(table_cell "IEEE 802.15.4"
+				(exclude_from_sim no)
+				(at 110.49 69.85 0)
+				(size 27.94 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "a5194e06-4857-479d-bff5-680bd9f64589")
+			)
+			(table_cell "Thread, sleepy end device"
+				(exclude_from_sim no)
+				(at 138.43 69.85 0)
+				(size 83.82 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "353b62bc-e6a9-4914-86c3-402f87857971")
+			)
+			(table_cell "Bluetooth LE"
+				(exclude_from_sim no)
+				(at 110.49 73.66 0)
+				(size 27.94 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "1bc9320d-5ba9-44e8-8e09-6db770223e77")
+			)
+			(table_cell "Matter commissioning"
+				(exclude_from_sim no)
+				(at 138.43 73.66 0)
+				(size 83.82 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "51704c25-efbf-45b3-a431-ef404495de1d")
+			)
+			(table_cell "SWD"
+				(exclude_from_sim no)
+				(at 110.49 77.47 0)
+				(size 27.94 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "7d6f43a7-d680-4fda-a4ac-a0c9d970e77a")
+			)
+			(table_cell "Programming and debugging"
+				(exclude_from_sim no)
+				(at 138.43 77.47 0)
+				(size 83.82 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+					(justify left top)
+				)
+				(uuid "fe5a59ae-8d9b-4496-9907-26ba634ab2a1")
+			)
+		)
+	)
 )
