@@ -16,7 +16,9 @@
 
 ## About
 
-...
+LED tealight with Thread (Ezurio BL54L15 with the nRF54L15) and a replaceable NiMH cell (2/3 AAA, 1.2 V, 400 mAh). The goal is to charge it on the charging pad of the IKEA SKATGÅS tealight set.
+
+**Status:** Concept. The charging circuit is not final, because the output of the pad and the position of its contacts are not measured yet.
 
 It is built with **KiCad** and integrates a full **CI/CD pipeline** using **KiBot**, ensuring reproducible outputs for documentation, manufacturing, and releases.
 
