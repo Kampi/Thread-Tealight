@@ -2979,7 +2979,7 @@
 		(at 199.39 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4d512481-0e60-4409-bf87-14ad7921e6d3")
+		(uuid "44dcad40-a53d-4268-9737-af0b23eece98")
 	)
 	(junction
 		(at 246.38 153.67)
@@ -3221,7 +3221,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 139.7) (xy 199.39 138.43)
+			(xy 199.39 144.78) (xy 199.39 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3331,7 +3331,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 147.32) (xy 199.39 153.67)
+			(xy 199.39 152.4) (xy 199.39 153.67)
 		)
 		(stroke
 			(width 0)
@@ -3725,7 +3725,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 199.39 143.51 0)
+		(at 199.39 148.59 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3736,7 +3736,7 @@
 		(dnp no)
 		(uuid "0640b3c3-64bc-413f-bec6-ab5d2a071256")
 		(property "Reference" "R605"
-			(at 196.85 142.24 0)
+			(at 196.85 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3747,7 +3747,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 196.85 144.78 0)
+			(at 196.85 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3758,7 +3758,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 201.168 143.51 90)
+			(at 201.168 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3769,7 +3769,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.mouser.de/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf"
-			(at 199.39 143.51 0)
+			(at 199.39 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3780,7 +3780,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 199.39 143.51 0)
+			(at 199.39 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3791,7 +3791,7 @@
 			)
 		)
 		(property "manf" "YAGEO"
-			(at 199.39 143.51 0)
+			(at 199.39 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3802,7 +3802,7 @@
 			)
 		)
 		(property "manf#" "RC0402FR-07100KL"
-			(at 199.39 143.51 0)
+			(at 199.39 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3813,7 +3813,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0402FR-07100KL"
-			(at 199.39 143.51 0)
+			(at 199.39 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6632,7 +6632,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2u2"
+		(property "Value" "1u"
 			(at 270.51 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6643,7 +6643,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 275.2852 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6654,7 +6654,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-global/products/productdetail?partno=GRM155R61E225KE11%23"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/40/X7RDielectric-2943470.pdf"
 			(at 274.32 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6665,7 +6665,7 @@
 				)
 			)
 		)
-		(property "Description" "2u2 25V 10% X5R"
+		(property "Description" "1u 50V 20% X7R"
 			(at 274.32 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6709,7 +6709,7 @@
 				)
 			)
 		)
-		(property "manf" "Murata"
+		(property "manf" "KYOCERA AVX"
 			(at 274.32 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6720,7 +6720,7 @@
 				)
 			)
 		)
-		(property "manf#" "GRM155R61E225KE11D"
+		(property "manf#" "06035C105MAT2A"
 			(at 274.32 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6731,7 +6731,7 @@
 				)
 			)
 		)
-		(property "mouser#" "81-GRM155R61E225KE1D"
+		(property "mouser#" "581-06035C105MAT2A"
 			(at 274.32 120.65 0)
 			(hide yes)
 			(show_name no)

@@ -1340,7 +1340,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "120R"
 			(at 161.29 127 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1361,7 +1361,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf"
 			(at 161.29 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -1372,7 +1372,7 @@
 				)
 			)
 		)
-		(property "Description" "100R 62.5mW 1%"
+		(property "Description" "120R 62.5mW 5%"
 			(at 161.29 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -1394,7 +1394,7 @@
 				)
 			)
 		)
-		(property "manf#" "RC0402FR-07100RL"
+		(property "manf#" "RC0402JR-07120RL"
 			(at 161.29 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -1405,7 +1405,7 @@
 				)
 			)
 		)
-		(property "mouser#" "603-RC0402FR-07100RL"
+		(property "mouser#" "603-RC0402JR-07120RL"
 			(at 161.29 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -1453,7 +1453,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "120R"
 			(at 154.94 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1474,7 +1474,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf"
 			(at 154.94 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -1485,7 +1485,7 @@
 				)
 			)
 		)
-		(property "Description" "100R 62.5mW 1%"
+		(property "Description" "120R 62.5mW 5%"
 			(at 154.94 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -1507,7 +1507,7 @@
 				)
 			)
 		)
-		(property "manf#" "RC0402FR-07100RL"
+		(property "manf#" "RC0402JR-07120RL"
 			(at 154.94 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -1518,7 +1518,7 @@
 				)
 			)
 		)
-		(property "mouser#" "603-RC0402FR-07100RL"
+		(property "mouser#" "603-RC0402JR-07120RL"
 			(at 154.94 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -1566,7 +1566,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "120R"
 			(at 168.91 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1587,7 +1587,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/upload/media/product/products/datasheet/rchip/PYu-RC_Group_51_RoHS_L_12.pdf"
+		(property "Datasheet" "https://www.mouser.com/datasheet/2/447/YAGEO_PYu_RC_Group_51_RoHS_L_12-3313492.pdf"
 			(at 168.91 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -1598,7 +1598,7 @@
 				)
 			)
 		)
-		(property "Description" "100R 62.5mW 1%"
+		(property "Description" "120R 62.5mW 5%"
 			(at 168.91 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -1620,7 +1620,7 @@
 				)
 			)
 		)
-		(property "manf#" "RC0402FR-07100RL"
+		(property "manf#" "RC0402JR-07120RL"
 			(at 168.91 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -1631,7 +1631,7 @@
 				)
 			)
 		)
-		(property "mouser#" "603-RC0402FR-07100RL"
+		(property "mouser#" "603-RC0402JR-07120RL"
 			(at 168.91 135.89 0)
 			(hide yes)
 			(show_name no)

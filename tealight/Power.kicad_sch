@@ -4565,7 +4565,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 116.84 192.278 90)
 			(hide yes)
 			(show_name no)
@@ -4587,7 +4587,7 @@
 				)
 			)
 		)
-		(property "Description" "0R 62.5mW jumper, max. 1 A"
+		(property "Description" "0R 5%"
 			(at 116.84 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4598,7 +4598,7 @@
 				)
 			)
 		)
-		(property "manf" "YAGEO"
+		(property "manf" "Bourns"
 			(at 116.84 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4609,7 +4609,7 @@
 				)
 			)
 		)
-		(property "manf#" "RC0402JR-070RL"
+		(property "manf#" "CR0805-J/-000ELF"
 			(at 116.84 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4620,7 +4620,7 @@
 				)
 			)
 		)
-		(property "mouser#" "603-RC0402JR-070RL"
+		(property "mouser#" "652-CR0805-J/-000ELF"
 			(at 116.84 190.5 0)
 			(hide yes)
 			(show_name no)
