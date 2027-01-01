@@ -1,0 +1,229 @@
+/*
+ * This file is part of the Thread-Tealight project <https://github.com/Kampi/Thread-Tealight>.
+ * Copyright (c) 2027 Daniel Kampert.
+ *
+ * SPDX-License-Identifier: GPL-3.0-only
+ */
+
+/dts-v1/;
+
+#include <nordic/nrf54l15_cpuapp.dtsi>
+#include "tealight_nrf54l15_cpuapp-pinctrl.dtsi"
+
+/ {
+    model = "Thread-Tealight";
+    compatible = "kampi,tealight";
+
+    chosen {
+        zephyr,sram = &cpuapp_sram;
+        zephyr,flash = &cpuapp_rram;
+        zephyr,flash-controller = &rram_controller;
+        zephyr,code-partition = &slot0_partition;
+        zephyr,ieee802154 = &ieee802154;
+    };
+
+    aliases {
+        led-r = &led_r;
+        led-g = &led_g;
+        led-b = &led_b;
+        sw0 = &button0;
+        watchdog0 = &wdt31;
+    };
+
+    /* LED901: warm white LED with three chips or RGB LED */
+    pwmleds {
+        compatible = "pwm-leds";
+
+        led_r: led_r {
+            pwms = <&pwm20 0 PWM_MSEC(1) PWM_POLARITY_NORMAL>;
+            label = "LED-R";
+        };
+
+        led_g: led_g {
+            pwms = <&pwm20 1 PWM_MSEC(1) PWM_POLARITY_NORMAL>;
+            label = "LED-G";
+        };
+
+        led_b: led_b {
+            pwms = <&pwm20 2 PWM_MSEC(1) PWM_POLARITY_NORMAL>;
+            label = "LED-B";
+        };
+    };
+
+    buttons {
+        compatible = "gpio-keys";
+
+        button0: button_0 {
+            gpios = <&gpio0 0 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;
+            label = "SW801";
+        };
+    };
+
+    /* R702, R703 and Q701: half of the cell voltage, only if Battery-Enable is high */
+    battery_sense: battery-sense {
+        compatible = "voltage-divider";
+        io-channels = <&adc 0>;
+        output-ohms = <100000>;
+        full-ohms = <200000>;
+        power-gpios = <&gpio2 5 GPIO_ACTIVE_HIGH>;
+        power-on-sample-delay-us = <30000>;
+    };
+
+    /* R606 and R607: half of the pad voltage */
+    pad_sense: pad-sense {
+        compatible = "voltage-divider";
+        io-channels = <&adc 1>;
+        output-ohms = <100000>;
+        full-ohms = <200000>;
+    };
+
+    /* IC601: BQ25172 */
+    zephyr,user {
+        charge-status-gpios = <&gpio1 4 GPIO_ACTIVE_LOW>;
+        charge-disable-gpios = <&gpio0 3 GPIO_ACTIVE_HIGH>;
+    };
+};
+
+/* The FLPR core is not used, the application gets the whole memory */
+&cpuapp_rram {
+    reg = <0x0 DT_SIZE_K(1524)>;
+
+    /* Only used by tools that need the devicetree partitions. The layout is defined in pm_static.yml */
+    partitions {
+        compatible = "fixed-partitions";
+        #address-cells = <1>;
+        #size-cells = <1>;
+
+        boot_partition: partition@0 {
+            label = "mcuboot";
+            reg = <0x0 DT_SIZE_K(52)>;
+        };
+
+        slot0_partition: partition@d000 {
+            label = "image-0";
+            reg = <0xd000 DT_SIZE_K(864)>;
+        };
+
+        slot1_partition: partition@e5000 {
+            label = "image-1";
+            reg = <0xe5000 DT_SIZE_K(564)>;
+        };
+
+        storage_partition: partition@173000 {
+            label = "storage";
+            reg = <0x173000 DT_SIZE_K(40)>;
+        };
+    };
+};
+
+&cpuapp_sram {
+    status = "okay";
+    reg = <0x20000000 DT_SIZE_K(256)>;
+    ranges = <0x0 0x20000000 0x40000>;
+};
+
+/* Y801: Abracon ABS07 with CL = 7 pF. 2 x 7 pF minus approx. 2.5 pF for the PCB, calculated, not measured */
+&lfxo {
+    load-capacitors = "internal";
+    load-capacitance-femtofarad = <11500>;
+};
+
+/* Value from the datasheet of the BM15C */
+&hfxo {
+    load-capacitors = "internal";
+    load-capacitance-femtofarad = <17000>;
+};
+
+&regulators {
+    status = "okay";
+};
+
+&vregmain {
+    status = "okay";
+    regulator-initial-mode = <NRF5X_REG_MODE_DCDC>;
+};
+
+&grtc {
+    owned-channels = <0 1 2 3 4 5 6 7 8 9 10 11>;
+    /* Channels 7 to 11 are reserved for zero latency interrupts, 3 and 4 for the FLPR core */
+    child-owned-channels = <3 4 7 8 9 10 11>;
+    status = "okay";
+};
+
+/* Use the low power sense mechanism for the edge interrupts of the button and of the charger */
+&gpio0 {
+    status = "okay";
+    sense-edge-mask = <0xffffffff>;
+};
+
+&gpio1 {
+    status = "okay";
+    sense-edge-mask = <0xffffffff>;
+};
+
+&gpio2 {
+    status = "okay";
+};
+
+&gpiote20 {
+    status = "okay";
+};
+
+&gpiote30 {
+    status = "okay";
+};
+
+&radio {
+    status = "okay";
+};
+
+&ieee802154 {
+    status = "okay";
+};
+
+&temp {
+    status = "okay";
+};
+
+&clock {
+    status = "okay";
+};
+
+&wdt31 {
+    status = "okay";
+};
+
+&pwm20 {
+    status = "okay";
+    pinctrl-0 = <&pwm20_default>;
+    pinctrl-1 = <&pwm20_sleep>;
+    pinctrl-names = "default", "sleep";
+};
+
+&adc {
+    status = "okay";
+    #address-cells = <1>;
+    #size-cells = <0>;
+
+    /* Battery-Sense: 0 V to 0.9 V */
+    channel@0 {
+        reg = <0>;
+        zephyr,gain = "ADC_GAIN_1";
+        zephyr,reference = "ADC_REF_INTERNAL";
+        zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_MICROSECONDS, 40)>;
+        zephyr,input-positive = <NRF_SAADC_AIN5>;
+        zephyr,resolution = <12>;
+        zephyr,oversampling = <4>;
+    };
+
+    /* Pad-Sense: 0 V to 3.6 V */
+    channel@1 {
+        reg = <1>;
+        zephyr,gain = "ADC_GAIN_1_4";
+        zephyr,reference = "ADC_REF_INTERNAL";
+        zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_MICROSECONDS, 40)>;
+        zephyr,input-positive = <NRF_SAADC_AIN7>;
+        zephyr,resolution = <12>;
+        zephyr,oversampling = <4>;
+    };
+};

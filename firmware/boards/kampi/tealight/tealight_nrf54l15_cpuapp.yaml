@@ -1,0 +1,16 @@
+identifier: tealight/nrf54l15/cpuapp
+name: Thread-Tealight
+vendor: kampi
+type: mcu
+arch: arm
+toolchain:
+  - gnuarmemb
+  - zephyr
+sysbuild: true
+ram: 256
+flash: 1524
+supported:
+  - adc
+  - gpio
+  - pwm
+  - watchdog

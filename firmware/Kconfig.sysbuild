@@ -1,0 +1,17 @@
+choice BOOTLOADER
+    default BOOTLOADER_MCUBOOT
+endchoice
+
+config DFU_MULTI_IMAGE_PACKAGE_BUILD
+    default y
+
+config DFU_MULTI_IMAGE_PACKAGE_APP
+    default y
+
+config PM_MCUBOOT_PAD
+    default 0x800
+
+config MATTER_FACTORY_DATA_GENERATE
+    default y
+
+source "share/sysbuild/Kconfig"

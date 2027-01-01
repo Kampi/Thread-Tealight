@@ -1,0 +1,30 @@
+{
+    "version": 2,
+    "cmakeMinimumRequired": {
+        "major": 3,
+        "minor": 20
+    },
+    "configurePresets": [
+        {
+            "name": "release",
+            "displayName": "Release",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build_release",
+            "cacheVariables": {
+                "BOARD": "tealight/nrf54l15/cpuapp",
+                "BOARD_ROOT": "${sourceDir}"
+            }
+        },
+        {
+            "name": "debug",
+            "displayName": "Debug (log output over RTT)",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build_debug",
+            "cacheVariables": {
+                "BOARD": "tealight/nrf54l15/cpuapp",
+                "BOARD_ROOT": "${sourceDir}",
+                "EXTRA_CONF_FILE": "${sourceDir}/debug.conf"
+            }
+        }
+    ]
+}

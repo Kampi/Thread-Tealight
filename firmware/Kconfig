@@ -1,0 +1,65 @@
+mainmenu "Thread-Tealight"
+
+menu "Tealight"
+
+config TEALIGHT_RGB_LED
+    bool "RGB LED instead of the warm white LED"
+    help
+      Enable it if the RGB LED (Cree CLP6C-FKB) is fitted. The three channels are mixed to a candle
+      color then. The warm white LED uses the three chips independently for the candle effect.
+
+config TEALIGHT_BATTERY_INTERVAL_S
+    int "Interval of the battery measurement in seconds"
+    default 300
+
+config TEALIGHT_BATTERY_PAD_INTERVAL_S
+    int "Interval of the battery measurement on the charging pad in seconds"
+    default 30
+
+config TEALIGHT_BATTERY_EMPTY_MV
+    int "Cell voltage in mV that switches the light off"
+    default 1000
+    help
+      Protects the NiMH cell against deep discharge.
+
+config TEALIGHT_BATTERY_RECOVERED_MV
+    int "Cell voltage in mV that allows the light again"
+    default 1200
+
+config TEALIGHT_BATTERY_CHARGE_LIMIT_MV
+    int "Cell voltage in mV that stops the charger"
+    default 1600
+    help
+      A NiMH cell stays below this voltage with the charge current of 65 mA. A higher voltage means that there is
+      no NiMH cell (e.g. an alkaline cell) or a bad contact. The charger stays off until the tealight
+      leaves the pad.
+
+config TEALIGHT_PAD_PRESENT_MV
+    int "Input voltage in mV that is detected as charging pad"
+    default 3000
+
+endmenu
+
+# Sleepy end device: polls its parent once per second while it is idle
+choice OPENTHREAD_NORDIC_LIBRARY_CONFIGURATION
+    default OPENTHREAD_NORDIC_LIBRARY_MTD
+endchoice
+
+choice OPENTHREAD_DEVICE_TYPE
+    default OPENTHREAD_MTD
+endchoice
+
+config CHIP_ENABLE_ICD_SUPPORT
+    default y
+
+config CHIP_ICD_SLOW_POLL_INTERVAL
+    default 1000
+
+config OPENTHREAD_DEFAULT_TX_POWER
+    int
+    default 4
+
+source "${ZEPHYR_CONNECTEDHOMEIP_MODULE_DIR}/config/nrfconnect/chip-module/Kconfig.features"
+source "${ZEPHYR_CONNECTEDHOMEIP_MODULE_DIR}/config/nrfconnect/chip-module/Kconfig.defaults"
+source "${ZEPHYR_NRF_MODULE_DIR}/samples/matter/common/src/Kconfig"
+source "Kconfig.zephyr"

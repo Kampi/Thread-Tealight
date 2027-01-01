@@ -1,0 +1,12 @@
+/*
+ * This file is part of the Thread-Tealight project <https://github.com/Kampi/Thread-Tealight>.
+ * Copyright (c) 2027 Daniel Kampert.
+ *
+ * SPDX-License-Identifier: GPL-3.0-only
+ */
+
+/ {
+    chosen {
+        zephyr,code-partition = &boot_partition;
+    };
+};

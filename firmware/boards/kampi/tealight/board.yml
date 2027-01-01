@@ -1,0 +1,6 @@
+board:
+  name: tealight
+  full_name: Thread-Tealight
+  vendor: kampi
+  socs:
+  - name: nrf54l15

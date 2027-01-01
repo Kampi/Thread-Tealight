@@ -39,7 +39,7 @@ Please check the [wiki](https://github.com/Kampi/Thread-Tealight/wiki) for more 
 - **`3d-print`**: Project related files for 3D printer
 - **`cad`**: Project related CAD files
 - **`docs`**: Configuration of the project website (`pages.json`)
-- **`firmware`**: Firmware directory
+- **`firmware`**: Matter over Thread firmware for the nRF Connect SDK, see [firmware/README.md](firmware/README.md)
 - **`tealight`**: KiCad project for the PCB
 - **`scripts`**: Additional scripts for CI/CD etc.
 - **`LICENSE`**: Project license
