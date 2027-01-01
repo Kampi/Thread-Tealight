@@ -24,17 +24,17 @@
 namespace Battery
 {
 enum class Charge : uint8_t {
-    NotCharging,    /**< The tealight is not on the pad or the charger is off */
-    Charging,       /**< The charger is active */
-    Full,           /**< On the pad, the charger is finished */
-    Fault,          /**< The charger or the firmware detected a fault */
+    NotCharging, /**< The tealight is not on the pad or the charger is off */
+    Charging, /**< The charger is active */
+    Full, /**< On the pad, the charger is finished */
+    Fault, /**< The charger or the firmware detected a fault */
 };
 
 struct Status {
-    uint16_t voltage;   /**< Cell voltage in mV */
-    uint8_t percent;    /**< Estimated state of charge */
-    bool empty;         /**< The cell is empty, the light must be off */
-    bool onPad;         /**< The tealight is on the charging pad */
+    uint16_t voltage; /**< Cell voltage in mV */
+    uint8_t percent; /**< Estimated state of charge */
+    bool empty; /**< The cell is empty, the light must be off */
+    bool onPad; /**< The tealight is on the charging pad */
     Charge charge;
 };
 
@@ -48,4 +48,4 @@ using Callback = void (*)(const Status &status);
  *  @return         0 when successful
  */
 int Init(Callback callback);
-}
+} // namespace Battery

@@ -21,8 +21,7 @@
 
 /** @brief Application of the tealight. Connects the Matter stack with the light, the battery and the button.
  */
-class AppTask
-{
+class AppTask {
 public:
     static constexpr chip::EndpointId kRootEndpoint = 0;
     static constexpr chip::EndpointId kLightEndpoint = 1;

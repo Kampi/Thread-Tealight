@@ -115,8 +115,8 @@ void Write(size_t channel, int32_t brightness)
 {
     /* The eye has a nonlinear sensitivity: square the brightness to get the duty cycle */
     const uint64_t duty = (static_cast<uint64_t>(brightness) * brightness) / kBrightnessMax;
-    const uint32_t pulse = static_cast<uint32_t>((sChannels[channel].period * duty * kChannelScale[channel]) /
-                                                 (100ULL * kBrightnessMax));
+    const uint32_t pulse =
+        static_cast<uint32_t>((sChannels[channel].period * duty * kChannelScale[channel]) / (100ULL * kBrightnessMax));
 
     if (pulse == sPulses[channel]) {
         return;
@@ -144,24 +144,24 @@ bool UpdateIndication(Light::Indication indication)
     const uint32_t tick = sIndicationTick++;
 
     switch (indication) {
-        case Light::Indication::Pairing: {
-            const int32_t position = tick % kBreathingTicks;
-            const int32_t half = kBreathingTicks / 2;
+    case Light::Indication::Pairing: {
+        const int32_t position = tick % kBreathingTicks;
+        const int32_t half = kBreathingTicks / 2;
 
-            WriteAll((kPairingMax * ((position < half) ? position : (2 * half - position))) / half);
-            return true;
-        }
-        case Light::Indication::Identify:
-            WriteAll(((tick % kIdentifyTicks) < (kIdentifyTicks / 2)) ? kBlinkMax : 0);
-            return true;
-        case Light::Indication::Reset:
-            WriteAll(((tick % kResetTicks) < (kResetTicks / 2)) ? kBlinkMax : 0);
-            return true;
-        case Light::Indication::BatteryEmpty:
-            WriteAll(((tick % kBatteryEmptyTicks) < (kBatteryEmptyTicks / 3)) ? kBatteryEmptyMax : 0);
-            return tick < (kBatteryEmptyFlashes * kBatteryEmptyTicks);
-        default:
-            return false;
+        WriteAll((kPairingMax * ((position < half) ? position : (2 * half - position))) / half);
+        return true;
+    }
+    case Light::Indication::Identify:
+        WriteAll(((tick % kIdentifyTicks) < (kIdentifyTicks / 2)) ? kBlinkMax : 0);
+        return true;
+    case Light::Indication::Reset:
+        WriteAll(((tick % kResetTicks) < (kResetTicks / 2)) ? kBlinkMax : 0);
+        return true;
+    case Light::Indication::BatteryEmpty:
+        WriteAll(((tick % kBatteryEmptyTicks) < (kBatteryEmptyTicks / 3)) ? kBatteryEmptyMax : 0);
+        return tick < (kBatteryEmptyFlashes * kBatteryEmptyTicks);
+    default:
+        return false;
     }
 }
 
@@ -169,7 +169,8 @@ bool UpdateIndication(Light::Indication indication)
 bool UpdateLight(bool on)
 {
     const int32_t level = atomic_get(&sLevel);
-    const int32_t target = on ? kBrightnessMin + ((level - 1) * (kBrightnessMax - kBrightnessMin)) / (kLevelMax - 1) : 0;
+    const int32_t target =
+        on ? kBrightnessMin + ((level - 1) * (kBrightnessMax - kBrightnessMin)) / (kLevelMax - 1) : 0;
     const int32_t difference = target - sBrightness;
 
     /* Fade to the new brightness */
@@ -232,7 +233,7 @@ void Update()
 {
     k_work_reschedule(&sUpdateWork, K_NO_WAIT);
 }
-}
+} // namespace
 
 namespace Light
 {
@@ -282,4 +283,4 @@ void SetIndication(Indication indication)
     atomic_set(&sIndication, static_cast<atomic_val_t>(indication));
     Update();
 }
-}
+} // namespace Light

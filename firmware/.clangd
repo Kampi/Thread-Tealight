@@ -1,0 +1,5 @@
+# GCC options that clangd does not know. clang defines _GNU_SOURCE for C++, GCC does not do that here
+CompileFlags:
+  CompilationDatabase: build_release/firmware
+  Add: [-U_GNU_SOURCE, -Wno-reserved-user-defined-literal]
+  Remove: [-fno-reorder-functions, -mfp16-format=*, -fno-printf-return-value, --param=*, -fno-freestanding, -mabi=*, -specs=*]

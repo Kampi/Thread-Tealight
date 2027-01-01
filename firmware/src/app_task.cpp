@@ -49,13 +49,11 @@ bool sResetWarning;
 
 ::Identify sIdentifyLight = {
     AppTask::kLightEndpoint,
-    [](::Identify *)
-    {
+    [](::Identify *) {
         sIdentify = true;
         Light::SetIndication(Light::Indication::Identify);
     },
-    [](::Identify *)
-    {
+    [](::Identify *) {
         sIdentify = false;
         Light::SetIndication(Light::Indication::None);
     },
@@ -109,31 +107,31 @@ void OpenPairingWindow()
 void HandleButton(Button::Event event)
 {
     switch (event) {
-        case Button::Event::Click:
-            if (sBatteryEmpty) {
-                Light::SetIndication(Light::Indication::BatteryEmpty);
-            } else {
-                OnOffServer::Instance().setOnOffValue(AppTask::kLightEndpoint, OnOff::Commands::Toggle::Id, false);
-            }
-            break;
-        case Button::Event::DoubleClick:
-            OnOffServer::Instance().setOnOffValue(AppTask::kCandleEndpoint, OnOff::Commands::Toggle::Id, false);
-            break;
-        case Button::Event::PairingHold:
-            OpenPairingWindow();
-            break;
-        case Button::Event::ResetWarning:
-            sResetWarning = true;
-            UpdateIndication();
-            break;
-        case Button::Event::ResetCancel:
-            sResetWarning = false;
-            UpdateIndication();
-            break;
-        case Button::Event::Reset:
-            LOG_INF("Factory reset");
-            Server::GetInstance().ScheduleFactoryReset();
-            break;
+    case Button::Event::Click:
+        if (sBatteryEmpty) {
+            Light::SetIndication(Light::Indication::BatteryEmpty);
+        } else {
+            OnOffServer::Instance().setOnOffValue(AppTask::kLightEndpoint, OnOff::Commands::Toggle::Id, false);
+        }
+        break;
+    case Button::Event::DoubleClick:
+        OnOffServer::Instance().setOnOffValue(AppTask::kCandleEndpoint, OnOff::Commands::Toggle::Id, false);
+        break;
+    case Button::Event::PairingHold:
+        OpenPairingWindow();
+        break;
+    case Button::Event::ResetWarning:
+        sResetWarning = true;
+        UpdateIndication();
+        break;
+    case Button::Event::ResetCancel:
+        sResetWarning = false;
+        UpdateIndication();
+        break;
+    case Button::Event::Reset:
+        LOG_INF("Factory reset");
+        Server::GetInstance().ScheduleFactoryReset();
+        break;
     }
 }
 
@@ -186,7 +184,7 @@ void OnBattery(const Battery::Status &status)
 {
     SystemLayer().ScheduleLambda([status] { HandleBattery(status); });
 }
-}
+} // namespace
 
 CHIP_ERROR AppTask::Init()
 {
@@ -194,17 +192,19 @@ CHIP_ERROR AppTask::Init()
     VerifyOrReturnError(Light::Init() == 0, CHIP_ERROR_INCORRECT_STATE, LOG_ERR("Cannot initialize the light"));
 
     ReturnErrorOnFailure(Nrf::Matter::PrepareServer(Nrf::Matter::InitData{ .mPostServerInitClbk = [] {
-            static EndpointId sPoweredEndpoints[] = { kRootEndpoint, kLightEndpoint, kCandleEndpoint };
+        static EndpointId sPoweredEndpoints[] = { kRootEndpoint, kLightEndpoint, kCandleEndpoint };
 
-            SetAttributePersistenceProvider(&sPersistenceProvider);
+        SetAttributePersistenceProvider(&sPersistenceProvider);
 
-            return PowerSourceServer::Instance().SetEndpointList(kRootEndpoint, Span<EndpointId>(sPoweredEndpoints));
-        } }));
+        return PowerSourceServer::Instance().SetEndpointList(kRootEndpoint, Span<EndpointId>(sPoweredEndpoints));
+    } }));
     ReturnErrorOnFailure(Nrf::Matter::RegisterEventHandler(OnMatterEvent, 0));
     ReturnErrorOnFailure(Nrf::Matter::StartServer());
 
-    VerifyOrReturnError(Button::Init(OnButton) == 0, CHIP_ERROR_INCORRECT_STATE, LOG_ERR("Cannot initialize the button"));
-    VerifyOrReturnError(Battery::Init(OnBattery) == 0, CHIP_ERROR_INCORRECT_STATE, LOG_ERR("Cannot initialize the ADC"));
+    VerifyOrReturnError(Button::Init(OnButton) == 0, CHIP_ERROR_INCORRECT_STATE,
+                        LOG_ERR("Cannot initialize the button"));
+    VerifyOrReturnError(Battery::Init(OnBattery) == 0, CHIP_ERROR_INCORRECT_STATE,
+                        LOG_ERR("Cannot initialize the ADC"));
 
     return CHIP_NO_ERROR;
 }

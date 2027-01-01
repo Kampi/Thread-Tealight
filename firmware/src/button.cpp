@@ -113,7 +113,7 @@ void OnEdge(const device *port, gpio_callback *callback, gpio_port_pins_t pins)
 {
     k_work_reschedule(&sDebounceWork, kDebounce);
 }
-}
+} // namespace
 
 namespace Button
 {
@@ -138,4 +138,4 @@ int Init(Callback callback)
 
     return gpio_pin_interrupt_configure_dt(&sButton, GPIO_INT_EDGE_BOTH);
 }
-}
+} // namespace Button

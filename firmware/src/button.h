@@ -24,12 +24,12 @@
 namespace Button
 {
 enum class Event : uint8_t {
-    Click,          /**< Short press */
-    DoubleClick,    /**< Two short presses */
-    PairingHold,    /**< Released after at least 3 s */
-    ResetWarning,   /**< Pressed for 7 s, the reset follows if the button stays pressed */
-    ResetCancel,    /**< Released after the warning */
-    Reset,          /**< Pressed for 10 s */
+    Click, /**< Short press */
+    DoubleClick, /**< Two short presses */
+    PairingHold, /**< Released after at least 3 s */
+    ResetWarning, /**< Pressed for 7 s, the reset follows if the button stays pressed */
+    ResetCancel, /**< Released after the warning */
+    Reset, /**< Pressed for 10 s */
 };
 
 /** @brief          Called by the system work queue.
@@ -42,4 +42,4 @@ using Callback = void (*)(Event event);
  *  @return         0 when successful
  */
 int Init(Callback callback);
-}
+} // namespace Button

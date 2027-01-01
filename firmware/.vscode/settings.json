@@ -4,5 +4,18 @@
     ],
     "nrf-connect.boardRoots": [
         "${workspaceFolder}"
+    ],
+    "[c]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        "editor.formatOnSave": true
+    },
+    "[cpp]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        "editor.formatOnSave": true
+    },
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.arguments": [
+        "--query-driver=**/arm-zephyr-eabi-*",
+        "--header-insertion=never"
     ]
 }

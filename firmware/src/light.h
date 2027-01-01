@@ -27,11 +27,11 @@ namespace Light
 /** @brief Indications that replace the normal light.
  */
 enum class Indication : uint8_t {
-    None,           /**< Normal light */
-    Pairing,        /**< Slow breathing, only visible while the light is off */
-    Identify,       /**< Slow blinking */
-    Reset,          /**< Fast blinking, the factory reset follows */
-    BatteryEmpty,   /**< Three short and dim flashes */
+    None, /**< Normal light */
+    Pairing, /**< Slow breathing, only visible while the light is off */
+    Identify, /**< Slow blinking */
+    Reset, /**< Fast blinking, the factory reset follows */
+    BatteryEmpty, /**< Three short and dim flashes */
 };
 
 /** @brief  Initialize the PWM and switch the LED off.
@@ -63,4 +63,4 @@ void SetBlocked(bool block);
  *  @param indication   Indication or 'None' for the normal light
  */
 void SetIndication(Indication indication);
-}
+} // namespace Light

@@ -1,5 +1,5 @@
 # =============================================================================
-# Workflow: Code Style Check (AStyle)
+# Workflow: Code Style Check (clang-format)
 # =============================================================================
 #
 # Trigger:
@@ -9,9 +9,9 @@
 #   Pull requests and pushes only when C/C++ sources, the scripts or this file change
 #
 # Function:
-#   Checks the code style of the repository using AStyle. AStyle is built from
-#   source and the repository's 'scripts/bash/check-format.sh' script is executed in
-#   dry-run mode to report style violations without modifying any files.
+#   Checks the code style of the repository using clang-format. The repository's
+#   'scripts/bash/check-clang-format.sh' script is executed in dry-run mode to
+#   report style violations without modifying any files.
 #
 # Variables:
 #   source_dirs         - Directories with the C/C++ sources, separated by spaces
@@ -32,6 +32,7 @@ on:
       - '**.h'
       - '**.cpp'
       - '**.hpp'
+      - 'firmware/.clang-format'
       - 'scripts/**'
       - '.github/workflows/fw-format.yaml'
   push:
@@ -44,6 +45,7 @@ on:
       - '**.h'
       - '**.cpp'
       - '**.hpp'
+      - 'firmware/.clang-format'
       - 'scripts/**'
       - '.github/workflows/fw-format.yaml'
 
@@ -56,26 +58,18 @@ permissions:
   pull-requests: write
 
 jobs:
-  astyle-check:
+  clang-format-check:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Install AStyle
+      - name: Install clang-format
         run: |
-          sudo apt-get update
-          sudo apt-get install -y lbzip2 build-essential cmake pkg-config
-          wget https://sourceforge.net/projects/astyle/files/astyle/astyle%203.6/astyle-3.6.13.tar.bz2/download -O astyle.tar.bz2
-          tar -xf astyle.tar.bz2
-          cd astyle-3.6.13/
-          mkdir -p build
-          cd build
-          cmake ../
-          make
-          sudo make install
+          # The version must match the one used to format the code
+          PIP_BREAK_SYSTEM_PACKAGES=1 pip3 install 'clang-format==23.1.*'
 
       - name: Check code style
         run: |
-          chmod +x ./scripts/bash/check-format.sh
-          ./scripts/bash/check-format.sh ${{ env.source_dirs }}
+          chmod +x ./scripts/bash/check-clang-format.sh
+          ./scripts/bash/check-clang-format.sh ${{ env.source_dirs }}

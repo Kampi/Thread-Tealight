@@ -28,9 +28,9 @@
 
 LOG_MODULE_DECLARE(app, CONFIG_CHIP_APP_LOG_LEVEL);
 
-#define BATTERY_NODE    DT_NODELABEL(battery_sense)
-#define PAD_NODE        DT_NODELABEL(pad_sense)
-#define CHARGER_NODE    DT_PATH(zephyr_user)
+#define BATTERY_NODE DT_NODELABEL(battery_sense)
+#define PAD_NODE DT_NODELABEL(pad_sense)
+#define CHARGER_NODE DT_PATH(zephyr_user)
 
 namespace
 {
@@ -50,10 +50,15 @@ struct Point {
 };
 
 /** Discharge curve of a NiMH cell with a small load. It is flat, so the result is only an estimation */
-constexpr std::array<Point, 7> kDischargeCurve = {{
-        { 1000, 0 }, { 1100, 5 }, { 1180, 20 }, { 1220, 40 }, { 1250, 60 }, { 1290, 80 }, { 1350, 100 },
-    }
-};
+constexpr std::array<Point, 7> kDischargeCurve = { {
+    { 1000, 0 },
+    { 1100, 5 },
+    { 1180, 20 },
+    { 1220, 40 },
+    { 1250, 60 },
+    { 1290, 80 },
+    { 1350, 100 },
+} };
 
 Battery::Callback sCallback;
 Battery::Status sStatus;
@@ -81,7 +86,8 @@ uint8_t GetPercent(int32_t voltage)
         const Point &high = kDischargeCurve[i];
 
         if (voltage < high.voltage) {
-            return low.percent + ((voltage - low.voltage) * (high.percent - low.percent)) / (high.voltage - low.voltage);
+            return low.percent +
+                   ((voltage - low.voltage) * (high.percent - low.percent)) / (high.voltage - low.voltage);
         }
     }
 
@@ -192,7 +198,7 @@ void MeasureHandler(k_work *work)
     }
 
     k_work_schedule(&sStartWork, K_SECONDS(sStatus.onPad ? CONFIG_TEALIGHT_BATTERY_PAD_INTERVAL_S :
-                                           CONFIG_TEALIGHT_BATTERY_INTERVAL_S));
+                                                           CONFIG_TEALIGHT_BATTERY_INTERVAL_S));
 }
 
 void StatusHandler(k_work *work)
@@ -208,7 +214,7 @@ void OnStatusEdge(const device *port, gpio_callback *callback, gpio_port_pins_t 
     /* Counts all edges in the window, because a pending work isn't moved */
     k_work_schedule(&sStatusWork, K_MSEC(kStatusWindowMs));
 }
-}
+} // namespace
 
 namespace Battery
 {
@@ -216,8 +222,8 @@ int Init(Callback callback)
 {
     sCallback = callback;
 
-    if (!adc_is_ready_dt(&sBatteryChannel) || !gpio_is_ready_dt(&sBatteryEnable) ||
-        !gpio_is_ready_dt(&sChargeStatus) || !gpio_is_ready_dt(&sChargeDisable)) {
+    if (!adc_is_ready_dt(&sBatteryChannel) || !gpio_is_ready_dt(&sBatteryEnable) || !gpio_is_ready_dt(&sChargeStatus) ||
+        !gpio_is_ready_dt(&sChargeDisable)) {
         return -ENODEV;
     }
 
@@ -249,4 +255,4 @@ int Init(Callback callback)
 
     return 0;
 }
-}
+} // namespace Battery

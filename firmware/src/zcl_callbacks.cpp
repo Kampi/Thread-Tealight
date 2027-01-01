@@ -61,7 +61,8 @@ void emberAfOnOffClusterInitCallback(EndpointId endpoint)
         app::DataModel::Nullable<uint8_t> level;
 
         if ((LevelControl::Attributes::CurrentLevel::Get(endpoint, level) ==
-             Protocols::InteractionModel::Status::Success) && !level.IsNull()) {
+             Protocols::InteractionModel::Status::Success) &&
+            !level.IsNull()) {
             Light::SetLevel(level.Value());
         }
 
