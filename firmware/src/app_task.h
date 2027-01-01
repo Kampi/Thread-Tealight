@@ -41,6 +41,11 @@ public:
      */
     CHIP_ERROR Run();
 
+    /** @brief Must be called when the light was switched on. Switches it off again if the cell is empty. Only call it
+     * from the Matter thread.
+     */
+    static void OnLightOn();
+
 private:
     /** @brief  Initialize the light, the Matter server, the button and the battery measurement.
      *  @return Error code

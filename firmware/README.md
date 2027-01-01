@@ -90,7 +90,8 @@ controller reports an uncertified device.
 | Hold for 3 s, then release | Start the pairing mode (only without a network) |
 | Hold for 10 s | Factory reset. The LED blinks fast after 7 s, release the button to cancel |
 
-Three short and dim flashes after a press mean that the battery is empty.
+Three short and dim flashes after a press mean that the battery is empty. A controller can't switch the light on either,
+it reports "off" again right away.
 
 ## Matter Data Model
 

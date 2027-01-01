@@ -165,6 +165,19 @@ void OnButton(Button::Event event)
     SystemLayer().ScheduleLambda([event] { HandleButton(event); });
 }
 
+/** @brief Switch the light off if the cell is empty, so the reported state matches the LED. Runs in the Matter thread.
+ */
+void KeepOffIfEmpty()
+{
+    bool on = false;
+
+    OnOff::Attributes::OnOff::Get(AppTask::kLightEndpoint, &on);
+    if (sBatteryEmpty && on) {
+        LOG_WRN("Battery empty, light switched off");
+        OnOffServer::Instance().setOnOffValue(AppTask::kLightEndpoint, OnOff::Commands::Off::Id, false);
+    }
+}
+
 /** @brief        Update the power source cluster and switch the light off if the cell is empty. Runs in the Matter
  * thread.
  *  @param status New battery status
@@ -200,12 +213,7 @@ void HandleBattery(const Battery::Status &status)
     }
 
     /* Keeps the light off after the next charge, too */
-    bool on = false;
-    OnOff::Attributes::OnOff::Get(AppTask::kLightEndpoint, &on);
-    if (sBatteryEmpty && on) {
-        LOG_WRN("Battery empty, light switched off");
-        OnOffServer::Instance().setOnOffValue(AppTask::kLightEndpoint, OnOff::Commands::Off::Id, false);
-    }
+    KeepOffIfEmpty();
 }
 
 /** @brief        Battery callback (system work queue), passes the status to the Matter thread.
@@ -216,6 +224,14 @@ void OnBattery(const Battery::Status &status)
     SystemLayer().ScheduleLambda([status] { HandleBattery(status); });
 }
 } // namespace
+
+void AppTask::OnLightOn()
+{
+    /* The server is still processing the command, so switch off afterwards */
+    if (sBatteryEmpty) {
+        SystemLayer().ScheduleLambda([] { KeepOffIfEmpty(); });
+    }
+}
 
 CHIP_ERROR AppTask::Init()
 {

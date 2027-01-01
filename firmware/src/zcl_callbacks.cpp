@@ -39,6 +39,9 @@ void MatterPostAttributeChangeCallback(const app::ConcreteAttributePath &path, u
     if ((path.mClusterId == OnOff::Id) && (path.mAttributeId == OnOff::Attributes::OnOff::Id)) {
         if (path.mEndpointId == AppTask::kLightEndpoint) {
             Light::SetOn(*value != 0);
+            if (*value != 0) {
+                AppTask::OnLightOn();
+            }
         } else if (path.mEndpointId == AppTask::kCandleEndpoint) {
             Light::SetCandle(*value != 0);
         }
