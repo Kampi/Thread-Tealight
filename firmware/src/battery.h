@@ -23,6 +23,8 @@
  */
 namespace Battery
 {
+/** @brief State of the charger.
+ */
 enum class Charge : uint8_t {
     NotCharging, /**< The tealight is not on the pad or the charger is off */
     Charging, /**< The charger is active */
@@ -30,12 +32,14 @@ enum class Charge : uint8_t {
     Fault, /**< The charger or the firmware detected a fault */
 };
 
+/** @brief Result of a measurement.
+ */
 struct Status {
     uint16_t voltage; /**< Cell voltage in mV */
     uint8_t percent; /**< Estimated state of charge */
     bool empty; /**< The cell is empty, the light must be off */
     bool onPad; /**< The tealight is on the charging pad */
-    Charge charge;
+    Charge charge; /**< State of the charger */
 };
 
 /** @brief          Called by the system work queue after each measurement.

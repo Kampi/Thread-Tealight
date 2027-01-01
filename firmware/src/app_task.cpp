@@ -42,11 +42,20 @@ using namespace ::chip::DeviceLayer;
 
 namespace
 {
-/* Only used by the Matter thread */
+/** @brief The cell is empty, so the light stays off. Only used by the Matter thread.
+ */
 bool sBatteryEmpty;
+
+/** @brief The controller identifies the tealight. Only used by the Matter thread.
+ */
 bool sIdentify;
+
+/** @brief The button is held and the factory reset follows. Only used by the Matter thread.
+ */
 bool sResetWarning;
 
+/** @brief Identify cluster of the light, the LED blinks until the controller stops it.
+ */
 ::Identify sIdentifyLight = {
     AppTask::kLightEndpoint,
     [](::Identify *) {
@@ -60,13 +69,19 @@ bool sResetWarning;
     Clusters::Identify::IdentifyTypeEnum::kLightOutput,
 };
 
-/* Saves the brightness 5 s after the last change, so a fade doesn't wear the memory */
+/** @brief Brightness that is saved with a delay.
+ */
 DeferredAttribute sCurrentLevel(ConcreteAttributePath(AppTask::kLightEndpoint, LevelControl::Id,
                                                       LevelControl::Attributes::CurrentLevel::Id));
+
+/** @brief Saves the brightness 5 s after the last change, so a fade doesn't wear the memory.
+ */
 DeferredAttributePersistenceProvider sPersistenceProvider(Server::GetInstance().GetDefaultAttributePersister(),
                                                           Span<DeferredAttribute>(&sCurrentLevel, 1),
                                                           System::Clock::Milliseconds32(5000));
 
+/** @brief Show the indication with the highest priority: factory reset, identify, pairing mode, none.
+ */
 void UpdateIndication()
 {
     if (sResetWarning) {
@@ -80,6 +95,9 @@ void UpdateIndication()
     }
 }
 
+/** @brief       Event handler of the Matter stack, shows the pairing mode while BLE advertising is active.
+ *  @param event Event of the Matter stack
+ */
 void OnMatterEvent(const ChipDeviceEvent *event, intptr_t)
 {
     if (event->Type == DeviceEventType::kCHIPoBLEAdvertisingChange) {
@@ -87,6 +105,8 @@ void OnMatterEvent(const ChipDeviceEvent *event, intptr_t)
     }
 }
 
+/** @brief Start the pairing mode. Does nothing if the tealight is already part of a network.
+ */
 void OpenPairingWindow()
 {
     if (Server::GetInstance().GetFabricTable().FabricCount() != 0) {
@@ -103,7 +123,9 @@ void OpenPairingWindow()
     }
 }
 
-/* Runs in the Matter thread */
+/** @brief       Execute the function of a button event. Runs in the Matter thread.
+ *  @param event Button event
+ */
 void HandleButton(Button::Event event)
 {
     switch (event) {
@@ -135,12 +157,18 @@ void HandleButton(Button::Event event)
     }
 }
 
+/** @brief       Button callback (system work queue), passes the event to the Matter thread.
+ *  @param event Button event
+ */
 void OnButton(Button::Event event)
 {
     SystemLayer().ScheduleLambda([event] { HandleButton(event); });
 }
 
-/* Runs in the Matter thread */
+/** @brief        Update the power source cluster and switch the light off if the cell is empty. Runs in the Matter
+ * thread.
+ *  @param status New battery status
+ */
 void HandleBattery(const Battery::Status &status)
 {
     using namespace PowerSource;
@@ -180,6 +208,9 @@ void HandleBattery(const Battery::Status &status)
     }
 }
 
+/** @brief        Battery callback (system work queue), passes the status to the Matter thread.
+ *  @param status New battery status
+ */
 void OnBattery(const Battery::Status &status)
 {
     SystemLayer().ScheduleLambda([status] { HandleBattery(status); });

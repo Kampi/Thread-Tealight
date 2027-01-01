@@ -23,6 +23,9 @@
 
 LOG_MODULE_REGISTER(app, CONFIG_CHIP_APP_LOG_LEVEL);
 
+/** @brief  Entry point, runs the application.
+ *  @return EXIT_FAILURE in case of an error, otherwise it doesn't return
+ */
 int main()
 {
     CHIP_ERROR error = AppTask::Instance().Run();

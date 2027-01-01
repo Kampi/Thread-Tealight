@@ -31,69 +31,137 @@ LOG_MODULE_DECLARE(app, CONFIG_CHIP_APP_LOG_LEVEL);
 
 namespace
 {
+/** @brief Interval of the LED updates in milliseconds.
+ */
 constexpr uint32_t kTickMs = 25;
 
-/** Brightness with 16 bit resolution, as seen by the eye */
+/** @brief Maximum brightness, 16 bit resolution as seen by the eye.
+ */
 constexpr int32_t kBrightnessMax = 65535;
 
-/** Brightness of the lowest level: a duty cycle of 0.5 %, otherwise the LED looks like it is off */
+/** @brief Brightness of the lowest level: a duty cycle of 0.5 %, otherwise the LED looks like it is off.
+ */
 constexpr int32_t kBrightnessMin = 4634;
 
-/** Brightness levels of the indications */
+/** @brief Maximum brightness of the pairing mode.
+ */
 constexpr int32_t kPairingMax = kBrightnessMax / 4;
+
+/** @brief Brightness of the flashes for an empty battery.
+ */
 constexpr int32_t kBatteryEmptyMax = kBrightnessMax / 5;
+
+/** @brief Brightness of the blinking for identify and the factory reset.
+ */
 constexpr int32_t kBlinkMax = kBrightnessMax / 2;
 
+/** @brief Period of the breathing in ticks.
+ */
 constexpr uint32_t kBreathingTicks = 3000 / kTickMs;
+
+/** @brief Period of the identify blinking in ticks.
+ */
 constexpr uint32_t kIdentifyTicks = 1000 / kTickMs;
+
+/** @brief Period of the factory reset blinking in ticks.
+ */
 constexpr uint32_t kResetTicks = 200 / kTickMs;
+
+/** @brief Period of the flashes for an empty battery in ticks.
+ */
 constexpr uint32_t kBatteryEmptyTicks = 300 / kTickMs;
+
+/** @brief Number of flashes for an empty battery.
+ */
 constexpr uint32_t kBatteryEmptyFlashes = 3;
 
+/** @brief Highest level of the Matter cluster, 255 is reserved.
+ */
 constexpr uint8_t kLevelMax = 254;
 
+/** @brief PWM channels of the LED.
+ */
 const pwm_dt_spec sChannels[] = {
     PWM_DT_SPEC_GET(DT_ALIAS(led_r)),
     PWM_DT_SPEC_GET(DT_ALIAS(led_g)),
     PWM_DT_SPEC_GET(DT_ALIAS(led_b)),
 };
 
-/** Share of each channel in percent. The RGB LED is mixed to the color of a candle */
+/** @brief Share of each channel in percent. The RGB LED is mixed to the color of a candle.
+ */
 #ifdef CONFIG_TEALIGHT_RGB_LED
 constexpr std::array<uint32_t, 3> kChannelScale = { 100, 32, 3 };
 #else
 constexpr std::array<uint32_t, 3> kChannelScale = { 100, 100, 100 };
 #endif
 
-/** One flickering flame. The factor is the brightness in permille */
+/** @brief One flickering flame.
+ */
 struct Flame {
-    int32_t factor = 1000;
-    int32_t target = 1000;
-    uint32_t ticks = 0;
+    int32_t factor = 1000; /**< Current brightness in permille */
+    int32_t target = 1000; /**< Brightness in permille that the flame moves to */
+    uint32_t ticks = 0; /**< Remaining ticks until the next target */
 };
 
-/* Requested state, written by all threads */
+/** @brief Requested state of the light, written by all threads.
+ */
 atomic_t sOn;
+
+/** @brief Requested state of the candle effect, written by all threads.
+ */
 atomic_t sCandle;
+
+/** @brief The light is blocked, written by all threads.
+ */
 atomic_t sBlocked;
+
+/** @brief Requested level from 1 to 254, written by all threads.
+ */
 atomic_t sLevel = ATOMIC_INIT(kLevelMax);
+
+/** @brief Requested indication, written by all threads.
+ */
 atomic_t sIndication;
 
-/* State of the work queue */
+/** @brief Flames of the three channels. Only used by the work queue.
+ */
 std::array<Flame, 3> sFlames;
+
+/** @brief Current pulse width of each channel in nanoseconds. Only used by the work queue.
+ */
 std::array<uint32_t, 3> sPulses;
+
+/** @brief Current brightness without the candle effect. Only used by the work queue.
+ */
 int32_t sBrightness;
+
+/** @brief Ticks since the start of the indication. Only used by the work queue.
+ */
 uint32_t sIndicationTick;
+
+/** @brief Indication of the last update. Only used by the work queue.
+ */
 Light::Indication sLastIndication = Light::Indication::None;
 
 void UpdateHandler(k_work *work);
+
+/** @brief Updates the LED, runs periodically as long as the light changes.
+ */
 K_WORK_DELAYABLE_DEFINE(sUpdateWork, UpdateHandler);
 
+/** @brief     Get a random number.
+ *  @param min Lowest number
+ *  @param max Highest number
+ *  @return    Random number from min to max
+ */
 uint32_t Random(uint32_t min, uint32_t max)
 {
     return min + (sys_rand32_get() % (max - min + 1));
 }
 
+/** @brief       Calculate the next step of a flame.
+ *  @param flame Flame to update
+ */
 void UpdateFlame(Flame &flame)
 {
     if (flame.ticks == 0) {
@@ -111,6 +179,10 @@ void UpdateFlame(Flame &flame)
     flame.factor += (flame.target - flame.factor) / 3;
 }
 
+/** @brief            Set the brightness of a channel.
+ *  @param channel    Index of the channel
+ *  @param brightness Brightness from 0 to kBrightnessMax
+ */
 void Write(size_t channel, int32_t brightness)
 {
     /* The eye has a nonlinear sensitivity: square the brightness to get the duty cycle */
@@ -131,6 +203,9 @@ void Write(size_t channel, int32_t brightness)
     sPulses[channel] = pulse;
 }
 
+/** @brief            Set the brightness of all channels.
+ *  @param brightness Brightness from 0 to kBrightnessMax
+ */
 void WriteAll(int32_t brightness)
 {
     for (size_t i = 0; i < ARRAY_SIZE(sChannels); i++) {
@@ -138,7 +213,10 @@ void WriteAll(int32_t brightness)
     }
 }
 
-/* Returns false when the indication is finished */
+/** @brief            Calculate the next step of an indication.
+ *  @param indication Indication to show
+ *  @return           false when the indication is finished
+ */
 bool UpdateIndication(Light::Indication indication)
 {
     const uint32_t tick = sIndicationTick++;
@@ -165,7 +243,10 @@ bool UpdateIndication(Light::Indication indication)
     }
 }
 
-/* Returns false when the LED doesn't change any more */
+/** @brief    Calculate the next step of the normal light with fading and candle effect.
+ *  @param on true when the light is on
+ *  @return   false when the LED doesn't change any more
+ */
 bool UpdateLight(bool on)
 {
     const int32_t level = atomic_get(&sLevel);
@@ -196,6 +277,9 @@ bool UpdateLight(bool on)
     return true;
 }
 
+/** @brief      Update the LED and schedule the next update if it is needed.
+ *  @param work Unused
+ */
 void UpdateHandler(k_work *work)
 {
     const bool on = atomic_get(&sOn) && !atomic_get(&sBlocked);
@@ -229,6 +313,8 @@ void UpdateHandler(k_work *work)
     }
 }
 
+/** @brief Apply a new request at once.
+ */
 void Update()
 {
     k_work_reschedule(&sUpdateWork, K_NO_WAIT);

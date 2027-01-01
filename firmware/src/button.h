@@ -23,6 +23,8 @@
  */
 namespace Button
 {
+/** @brief Events of the button.
+ */
 enum class Event : uint8_t {
     Click, /**< Short press */
     DoubleClick, /**< Two short presses */

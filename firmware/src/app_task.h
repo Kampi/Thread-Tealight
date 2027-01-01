@@ -23,10 +23,13 @@
  */
 class AppTask {
 public:
-    static constexpr chip::EndpointId kRootEndpoint = 0;
-    static constexpr chip::EndpointId kLightEndpoint = 1;
-    static constexpr chip::EndpointId kCandleEndpoint = 2;
+    static constexpr chip::EndpointId kRootEndpoint = 0; /**< Root node and power source */
+    static constexpr chip::EndpointId kLightEndpoint = 1; /**< Dimmable light */
+    static constexpr chip::EndpointId kCandleEndpoint = 2; /**< Switch for the candle effect */
 
+    /** @brief  Get the only instance of the application.
+     *  @return Application
+     */
     static AppTask &Instance()
     {
         static AppTask sInstance;
@@ -39,5 +42,8 @@ public:
     CHIP_ERROR Run();
 
 private:
+    /** @brief  Initialize the light, the Matter server, the button and the battery measurement.
+     *  @return Error code
+     */
     CHIP_ERROR Init();
 };

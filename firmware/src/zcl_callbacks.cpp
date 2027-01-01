@@ -26,7 +26,13 @@
 using namespace ::chip;
 using namespace ::chip::app::Clusters;
 
-/* Called by the Matter stack for each changed attribute */
+/** @brief       Called by the Matter stack for each changed attribute. Passes on/off, brightness and candle effect to
+ * the LED.
+ *  @param path  Endpoint, cluster and attribute
+ *  @param type  Type of the attribute
+ *  @param size  Size of the value in bytes
+ *  @param value New value
+ */
 void MatterPostAttributeChangeCallback(const app::ConcreteAttributePath &path, uint8_t type, uint16_t size,
                                        uint8_t *value)
 {
@@ -46,7 +52,9 @@ void MatterPostAttributeChangeCallback(const app::ConcreteAttributePath &path, u
     }
 }
 
-/* Called during the initialization of the server: restore the saved state */
+/** @brief          Called during the initialization of the server, restores the saved state.
+ *  @param endpoint Endpoint of the on/off cluster
+ */
 void emberAfOnOffClusterInitCallback(EndpointId endpoint)
 {
     bool on = false;
