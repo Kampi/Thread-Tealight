@@ -1,4 +1,4 @@
-= Thread-Tealight Documentation
+= Software documentation
 Daniel Kampert <DanielKampert@kampis-elektroecke.de>
 v1.0, 2026-12-31
 :toc: left
