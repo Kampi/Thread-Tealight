@@ -137,7 +137,7 @@ void DebounceHandler(k_work *work)
 
     if (pressed && (sHold == Hold::Released)) {
         OnPress();
-    } else if (!pressed && (sHold != Hold::Released)) {
+    } else if ((pressed == false) && (sHold != Hold::Released)) {
         OnRelease();
     }
 }
@@ -185,7 +185,7 @@ int Init(Callback callback)
 {
     sCallback = callback;
 
-    if (!gpio_is_ready_dt(&sButton)) {
+    if (gpio_is_ready_dt(&sButton) == false) {
         return -ENODEV;
     }
 

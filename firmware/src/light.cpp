@@ -261,7 +261,7 @@ bool UpdateLight(bool on)
         sBrightness += difference / 6;
     }
 
-    if ((sBrightness == 0) || !atomic_get(&sCandle)) {
+    if ((sBrightness == 0) || (atomic_get(&sCandle) == 0)) {
         WriteAll(sBrightness);
         return sBrightness != target;
     }
@@ -282,7 +282,7 @@ bool UpdateLight(bool on)
  */
 void UpdateHandler(k_work *work)
 {
-    const bool on = atomic_get(&sOn) && !atomic_get(&sBlocked);
+    const bool on = atomic_get(&sOn) && (atomic_get(&sBlocked) == 0);
     const auto requested = static_cast<Light::Indication>(atomic_get(&sIndication));
     Light::Indication indication = requested;
 
@@ -298,7 +298,7 @@ void UpdateHandler(k_work *work)
     bool active;
     if (indication != Light::Indication::None) {
         active = UpdateIndication(indication);
-        if (!active) {
+        if (active == false) {
             /* Keep an indication that was requested in the meantime */
             atomic_cas(&sIndication, static_cast<atomic_val_t>(requested),
                        static_cast<atomic_val_t>(Light::Indication::None));
@@ -326,7 +326,7 @@ namespace Light
 int Init()
 {
     for (const pwm_dt_spec &channel : sChannels) {
-        if (!pwm_is_ready_dt(&channel)) {
+        if (pwm_is_ready_dt(&channel) == false) {
             LOG_ERR("PWM is not ready");
             return -ENODEV;
         }

@@ -70,7 +70,7 @@ void emberAfOnOffClusterInitCallback(EndpointId endpoint)
 
         if ((LevelControl::Attributes::CurrentLevel::Get(endpoint, level) ==
              Protocols::InteractionModel::Status::Success) &&
-            !level.IsNull()) {
+            (level.IsNull() == false)) {
             Light::SetLevel(level.Value());
         }
 

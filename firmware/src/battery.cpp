@@ -196,18 +196,18 @@ int Read(const adc_dt_spec &channel, uint32_t fullOhms, uint32_t outputOhms, int
  */
 void UpdateCharger()
 {
-    if (!sStatus.onPad) {
+    if (sStatus.onPad == false) {
         /* Allow the next charge cycle */
         sChargerStopped = false;
         sFault = false;
-    } else if (!sChargerStopped && (sStatus.voltage > CONFIG_TEALIGHT_BATTERY_CHARGE_LIMIT_MV)) {
+    } else if ((sChargerStopped == false) && (sStatus.voltage > CONFIG_TEALIGHT_BATTERY_CHARGE_LIMIT_MV)) {
         LOG_ERR("Cell voltage is too high, charger stopped");
         sChargerStopped = true;
     }
 
     gpio_pin_set_dt(&sChargeDisable, sChargerStopped);
 
-    if (!sStatus.onPad) {
+    if (sStatus.onPad == false) {
         sStatus.charge = Battery::Charge::NotCharging;
     } else if (sChargerStopped || sFault) {
         sStatus.charge = Battery::Charge::Fault;
@@ -225,7 +225,7 @@ void UpdatePercent()
     /* The voltage is too high for the curve while the cell is charged: keep the last value */
     if (sStatus.charge == Battery::Charge::Full) {
         sStatus.percent = 100;
-    } else if ((sStatus.charge == Battery::Charge::NotCharging) || !sHasPercent) {
+    } else if ((sStatus.charge == Battery::Charge::NotCharging) || (sHasPercent == false)) {
         sStatus.percent = GetPercent(sStatus.voltage);
     }
     sHasPercent = true;
@@ -257,7 +257,7 @@ void MeasureHandler(k_work *work)
     int error = Read(sBatteryChannel, DT_PROP(BATTERY_NODE, full_ohms), DT_PROP(BATTERY_NODE, output_ohms), battery);
     gpio_pin_set_dt(&sBatteryEnable, 0);
 
-    if (!error) {
+    if (error == 0) {
         error = Read(sPadChannel, DT_PROP(PAD_NODE, full_ohms), DT_PROP(PAD_NODE, output_ohms), pad);
     }
 
@@ -309,29 +309,29 @@ int Init(Callback callback)
 {
     sCallback = callback;
 
-    if (!adc_is_ready_dt(&sBatteryChannel) || !gpio_is_ready_dt(&sBatteryEnable) || !gpio_is_ready_dt(&sChargeStatus) ||
-        !gpio_is_ready_dt(&sChargeDisable)) {
+    if ((adc_is_ready_dt(&sBatteryChannel) == false) || (gpio_is_ready_dt(&sBatteryEnable) == false) ||
+        (gpio_is_ready_dt(&sChargeStatus) == false) || (gpio_is_ready_dt(&sChargeDisable) == false)) {
         return -ENODEV;
     }
 
     int error = gpio_pin_configure_dt(&sBatteryEnable, GPIO_OUTPUT_INACTIVE);
-    if (!error) {
+    if (error == 0) {
         error = gpio_pin_configure_dt(&sChargeDisable, GPIO_OUTPUT_INACTIVE);
     }
-    if (!error) {
+    if (error == 0) {
         error = gpio_pin_configure_dt(&sChargeStatus, GPIO_INPUT);
     }
-    if (!error) {
+    if (error == 0) {
         error = adc_channel_setup_dt(&sBatteryChannel);
     }
-    if (!error) {
+    if (error == 0) {
         error = adc_channel_setup_dt(&sPadChannel);
     }
-    if (!error) {
+    if (error == 0) {
         gpio_init_callback(&sStatusCallback, OnStatusEdge, BIT(sChargeStatus.pin));
         error = gpio_add_callback_dt(&sChargeStatus, &sStatusCallback);
     }
-    if (!error) {
+    if (error == 0) {
         error = gpio_pin_interrupt_configure_dt(&sChargeStatus, GPIO_INT_EDGE_BOTH);
     }
     if (error) {
