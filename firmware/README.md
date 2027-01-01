@@ -8,6 +8,8 @@ Matter over Thread firmware for the Thread-Tealight (Fanstel BM15C with the nRF5
   - [Table of Contents](#table-of-contents)
   - [Features](#features)
   - [Build and Flash](#build-and-flash)
+    - [Command Line](#command-line)
+    - [Visual Studio Code](#visual-studio-code)
   - [Pairing](#pairing)
   - [Operation](#operation)
   - [Matter Data Model](#matter-data-model)
@@ -29,10 +31,28 @@ Matter over Thread firmware for the Thread-Tealight (Fanstel BM15C with the nRF5
 Requirements:
 
 - nRF Connect SDK v3.0.0 with its toolchain
-- Visual Studio Code with the *nRF Connect for VS Code Extension Pack*
 - J-Link or another programmer with SWD, connected to `X801`
+- Visual Studio Code with the *nRF Connect for VS Code Extension Pack* (only for the build in the editor)
 
-Steps:
+### Command Line
+
+Copy `toolchain.mk.example` to `toolchain.mk` and set the path of the toolchain v3.0.0. Then:
+
+```bash
+make build                  # release, output in build_release
+make build VARIANT=debug    # debug, output in build_debug
+make erase-flash            # first flash, removes the test firmware of the module
+make flash                  # later flashes, keeps the pairing and the Thread network
+make qrcode                 # QR code for the pairing
+```
+
+| Variable | Default | Description |
+| -------- | ------- | ----------- |
+| `NCS_DIR` | `~/ncs/v3.0.0` | nRF Connect SDK |
+| `VARIANT` | `release` | `release` or `debug` |
+| `SNR` | - | Serial number of the J-Link, needed with several programmers |
+
+### Visual Studio Code
 
 1. Open the directory `firmware` in Visual Studio Code
 2. Select the SDK and the toolchain v3.0.0 in the *nRF Connect* view
@@ -121,6 +141,7 @@ The options are in the menu *Tealight* of the Kconfig editor.
   - **`button`**: Button events
   - **`zap`**: Matter data model
 - **`sysbuild/mcuboot`**: Configuration of the bootloader
+- **`Makefile`**, **`toolchain.mk.example`**: Build on the command line
 - **`CMakePresets.json`**: Build configurations for the nRF Connect extension
 - **`pm_static.yml`**: Memory layout
 - **`prj.conf`**, **`debug.conf`**: Configuration of the firmware
